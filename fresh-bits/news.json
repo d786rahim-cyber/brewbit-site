@@ -1,21 +1,21 @@
 {
-  "updated": "November 26, 2026",
+  "updated": "December 1, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "Attackers exploit a second Drupal site-takeover flaw, Broadcom patches a second critical vCenter bug, and CISA confirms the N-able Mail Assure exploit."
+      "text": "CISA flags an exploited file-server flaw used against Check Point, WP Rocket sites face mass attacks, and Anthropic delays its next model while proposing AI rules."
     },
     {
       "desk": "Coffee",
-      "text": "De'Longhi's La Marzocco division grows 35%, the ICO price edges down, and Kentucky launches a coffee science certificate."
+      "text": "India's crop forecast falls 6.8%, Starbucks preps a possible Japan sale, and World of Coffee Dubai opens the 2027 event season."
     },
     {
       "desk": "Cycling",
-      "text": "Twenty-four teams form the Collective Cycling Group, and San Antonio's Mission to Mission ride is up next on December 5."
+      "text": "Visma confirms a Nike-backed gravel team, Pogačar commits to Paris-Roubaix, and San Antonio's Mission to Mission ride rolls December 5."
     },
     {
       "desk": "Travel",
-      "text": "Experts say Thanksgiving flying is safe after the FAA meltdown, Expedia confirms a supply chain breach, and Black Friday hotel sales begin."
+      "text": "TSA beats its Thanksgiving forecast with 17.8 million screened, 50 new routes launch in December, and the last Cyber Week deals run into mid-month."
     }
   ],
   "desks": [
@@ -31,30 +31,30 @@
           "blurb": "",
           "items": [
             {
-              "date": "Nov 19, 2026",
-              "head": "Anthropic prices its IPO at $83 a share, above the planned range",
-              "text": "The price beat the marketed $70 to $78 range and Anthropic sold more shares than planned. Reports put the valuation near $1.5 trillion, though they differ on the total raised.",
-              "src": "AI News Digest",
-              "url": "https://aienews.org/digest/2026-11-19/"
+              "date": "Nov 30, 2026",
+              "head": "Anthropic delays its next frontier model and proposes rules to slow AI",
+              "text": "CEO Dario Amodei published legislative proposals with enforcement mechanisms, and Anthropic pushed back pre-training of new frontier models by six weeks. The company says the delay did not follow a safety incident.",
+              "src": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
             },
             {
-              "date": "Nov 18, 2026",
-              "head": "Google releases Gemini 4 Neon with a 1M-token context window",
-              "text": "Priced at $3 per million input tokens and $15 per million output, Neon scores 61 on the AA Intelligence Index and ranks first on AA's Coding Agent Index.",
-              "src": "AI News Digest",
-              "url": "https://aienews.org/digest/2026-11-19/"
+              "date": "Nov 30, 2026",
+              "head": "OpenAI proposes limits on superintelligence, with no enforcement plan",
+              "text": "Sam Altman and Greg Brockman suggested capability limits that loosen as safety improves, gated by safeguards at each threshold. TechCrunch notes they named no government role, and their supporting figures can't be checked by outsiders.",
+              "src": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
             },
             {
-              "date": "Nov 19, 2026",
-              "head": "DeepSeek closes a $15.8 billion funding round",
-              "text": "The roughly 105.5 billion yuan round brings DeepSeek's total funding to about $23.5 billion. Tencent and CATL tie as the largest investors at 9.5653% each.",
-              "src": "AI Weekly",
-              "url": "https://aiweekly.co/ai-news-today"
+              "date": "Nov 30, 2026",
+              "head": "Amazon will sell Trainium AI chips for customers' own data centers",
+              "text": "Andy Jassy says Amazon intends to sell Trainium outside AWS late in 2027, taking on Nvidia. Commitments for Trainium and Graviton grew more than 20 times year over year.",
+              "src": "Fox News",
+              "url": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26"
             },
             {
-              "date": "Nov 19, 2026",
-              "head": "California's attorney general subpoenas Nvidia over chips reaching China",
-              "text": "Rob Bonta's investigation covers whether advanced chips or confidential information reached China and whether Nvidia misled investors. CFO Colette Kress is serving as interim CEO.",
+              "date": "Dec 1, 2026",
+              "head": "NYT: Nvidia sold Megaspeed over $800 million in chips after blocking it",
+              "text": "The New York Times reports sales continued after Nvidia added Megaspeed to an internal block list in 2025. Separately, Malaysia asked the US for a list of companies importing Nvidia chips.",
               "src": "AI Weekly",
               "url": "https://aiweekly.co/ai-news-today"
             }
@@ -65,6 +65,34 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 1, 2026",
+              "head": "CISA flags exploited Rejetto HFS flaw used to attack Check Point servers",
+              "text": "CVE-2026-61500 (CVSS 9.3) lets attackers forge an admin session and run code on HFS file servers. GreyNoise says one group used a hijacked HFS server as a relay to target Check Point management servers. Federal deadline: December 3.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+            },
+            {
+              "date": "Dec 1, 2026",
+              "head": "WP Rocket plugin flaw under mass attack: update WordPress sites now",
+              "text": "CVE-2026-125812 (CVSS 9.8) lets attackers run code without logging in. Attacks began November 25. Version 3.24.2 fixes it, but Patchstack warns updating does not remove files attackers already planted, so check for unknown PHP files.",
+              "src": "GazeWire",
+              "url": "https://gazewire.com/technology-innovation/cybersecurity/critical-vulnerability-in-wp-rocket-plugin-triggers-large-scale-exploits"
+            },
+            {
+              "date": "Nov 30, 2026",
+              "head": "Conga keeps products offline after a network breach",
+              "text": "Conga found an unknown actor in its network on November 25 and took affected products offline. Salesforce disabled Conga's connected apps. There is no restoration date yet, and Conga advises customers to reset credentials.",
+              "src": "Conga",
+              "url": "https://conga.com/security-incident-updates-and-customer-resources"
+            },
+            {
+              "date": "Nov 30, 2026",
+              "head": "AI-run campaign stole 50,000 cloud and AI keys from Next.js servers",
+              "text": "CloudSEK says the React2Keys campaign used the React2Shell flaw (CVE-2025-55182) to hit about 19,000 hosts at 400 organizations, taking AWS, Azure, Google Cloud and AI API keys. Patch and rotate keys.",
+              "src": "Chip Dispatch",
+              "url": "https://chipdispatch.com/articles/react2keys-campaign-stole-50-000-cloud-and-ai-keys-from-400-firms"
+            },
             {
               "date": "Nov 26, 2026",
               "head": "Second Drupal takeover flaw now exploited: update to the newest builds",
@@ -78,34 +106,6 @@
               "text": "Broadcom fixed CVE-2026-123903 (CVSS 9.8), separate from the exploited CVE-2026-123890 zero-day. Move to vCenter 8.0 U3m, VCF 5.2.5, or 9.0.2.0300 and 9.1.2 on 9.x lines. The new flaw is not yet exploited.",
               "src": "Aviatrix",
               "url": "https://aviatrix.ai/threat-research-center/vmware-vcenter-critical-auth-bypass-cve-2026-123903-armory-castle/"
-            },
-            {
-              "date": "Nov 24, 2026",
-              "head": "CISA confirms attackers exploited an N-able Mail Assure flaw",
-              "text": "CVE-2026-134624 (CVSS 9.3), an SSRF bug in Mail Assure's LDAP sync check, was behind N-able's breach. N-able says it was confined to one hosted server and fixed; dashboards and APIs were restored November 21.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html"
-            },
-            {
-              "date": "Nov 23, 2026",
-              "head": "Attackers exploit an unpatchable flaw in an old ASP.NET anti-CSRF module",
-              "text": "CVE-2026-131914 (CVSS 9.3) in the abandoned Idunno.AntiCsrf module lets attackers run code on IIS servers through any public .aspx page. Mandiant has seen it exploited. No patch exists, so find and remove the module.",
-              "src": "GBHackers",
-              "url": "https://gbhackers.com/hackers-actively-exploit-critical-asp-net-vulnerability/"
-            },
-            {
-              "date": "Nov 22, 2026",
-              "head": "Attackers read tenant data through a Microsoft Entra Connect Health flaw",
-              "text": "An API flaw exposed admin contact emails, tenant IDs and sync details. Microsoft fixed it November 19; passwords and tokens were not exposed. Check Azure Service Health to see if your tenant is listed.",
-              "src": "Cyber Security News",
-              "url": "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw"
-            },
-            {
-              "date": "Nov 20, 2026",
-              "head": "Hackers exploit critical Cisco Expressway flaw to reach internal networks",
-              "text": "CVE-2026-76466 (CVSS 9.8) gives unauthenticated attackers root. After a public exploit, attackers breached four devices, then went after SMB shares, SQL Server and GitLab credentials. Upgrade to X15.5.20 and check for compromise.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"
             }
           ]
         },
@@ -115,32 +115,32 @@
           "blurb": "",
           "items": [
             {
-              "date": "Nov 19, 2026",
-              "head": "IEA: data centers to produce 70% more carbon emissions by 2030",
-              "text": "An International Energy Agency report warns that emissions from data centers will climb as the US and China turn to fossil fuels to power AI growth.",
-              "src": "AI News Digest",
-              "url": "https://aienews.org/digest/2026-11-19/"
+              "date": "Nov 30, 2026",
+              "head": "Sierra Club: 250 GW of new gas plants are being built for AI",
+              "text": "A new Sierra Club report says nearly 250 gigawatts of gas generation is underway to power AI data centers, which could undo 15 years of emissions progress. At least 30 towns have banned data centers.",
+              "src": "Maine Beacon",
+              "url": "https://mainebeacon.com/report-data-center-growth-could-erase-15-years-of-climate-progress/"
             },
             {
-              "date": "Nov 19, 2026",
-              "head": "University of Michigan weighs a $785 million computing center with Los Alamos",
-              "text": "Regents vote on a high-performance computing center on 144 acres in Ypsilanti Township, capped at 300,000 square feet and $785 million. The township opposes the project.",
+              "date": "Nov 30, 2026",
+              "head": "Ohio township weighs a moratorium as Amazon plans a $10B campus",
+              "text": "Sprigg Township trustees in Adams County are considering a data center moratorium against Amazon's proposed $10 billion, 1.3-gigawatt project. Maui County is also weighing a two-year ban.",
               "src": "Data Centers: Daily Notes",
-              "url": "https://writing.strisker.com/data-centers-daily-notes-november-18-2026/"
+              "url": "https://writing.strisker.com/data-centers-daily-notes-november-30-2026/"
             },
             {
-              "date": "Nov 12, 2026",
-              "head": "Google plans a $17 billion fuel-cell data center in Wyoming",
-              "text": "Google's first Wyoming data center is a planned 702MW development powered by fuel cells with carbon capture and storage, and it uses air cooling, according to Mission Critical News.",
-              "src": "Mission Critical News",
-              "url": "https://missioncriticalconnections.substack.com/p/mission-critical-news-november-12"
+              "date": "Nov 30, 2026",
+              "head": "Nvidia and partners plan 200,000+ GPUs in Israel through 2030",
+              "text": "Crusoe, Highrise AI, Nebius and SDS AI will deploy the GPUs. SDS AI adds 30,240 Rubin GPUs by 2027, scaling to 100,000 by 2029. No deal value was disclosed.",
+              "src": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today"
             },
             {
-              "date": "Nov 12, 2026",
-              "head": "Kraft Group proposes a $16 billion, 900MW campus in Massachusetts",
-              "text": "The Kraft Group's Sutton, Massachusetts project would grow from two buildings to ten by 2033, reaching 900MW, Mission Critical News reports.",
-              "src": "Mission Critical News",
-              "url": "https://missioncriticalconnections.substack.com/p/mission-critical-news-november-12"
+              "date": "Dec 1, 2026",
+              "head": "Nvidia unveils Kyber Galaxy, an orbital AI system SpaceX will launch",
+              "text": "Announced at GTC Washington, the system packs 72 Rubin GPUs with Vera CPUs. SpaceX is set to launch it in 2027. Nvidia also now requires GPU location checks for non-US neoclouds.",
+              "src": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today"
             }
           ]
         }
@@ -159,25 +159,25 @@
           "blurb": "Prices, companies and rules that shape the cup.",
           "items": [
             {
-              "date": "Nov 13, 2026",
-              "head": "De'Longhi revenue rises 7.7% as La Marzocco's division grows 35%",
-              "text": "Third-quarter revenue reached €944.9 million and net income €84.5 million, up 19%. The professional division, home to La Marzocco and Eversys, grew more than 35%.",
+              "date": "Nov 30, 2026",
+              "head": "India's coffee crop forecast to fall 6.8% as arabica drops",
+              "text": "A USDA report forecasts 6.17 million bags for 2026/27, with arabica down nearly 20% after a summer rain deficit. Pesticide residues led to about 75 rejected shipments, mostly in Italy and Switzerland.",
               "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/13/weekly-coffee-news-new-coffee-education-certificate-ico-price-edges-down/"
+              "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines"
             },
             {
-              "date": "Nov 13, 2026",
-              "head": "ICO coffee price edges down to $2.61 a pound in October",
-              "text": "The ICO composite averaged $2.6126 per pound, down 0.3% from September. All three arabica groups rose, while robusta fell 2% to $1.6419.",
+              "date": "Nov 27, 2026",
+              "head": "Starbucks hires banks to prepare a possible sale of Starbucks Japan",
+              "text": "Bloomberg reports Starbucks has hired Citigroup and Morgan Stanley. A Starbucks spokesperson said the company regularly reviews its business structure and called Japan a strong business.",
               "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/13/weekly-coffee-news-new-coffee-education-certificate-ico-price-edges-down/"
+              "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/"
             },
             {
-              "date": "Nov 13, 2026",
-              "head": "University of Kentucky launches a coffee science certificate",
-              "text": "The 12-credit undergraduate certificate in coffee science and culture opens for spring 2027, with core courses including Coffee Sensory Science plus two electives.",
+              "date": "Nov 27, 2026",
+              "head": "Honduras farm wins top Ernesto Illy coffee award",
+              "text": "Finca Piedra Parada won Best of the Best at the 11th Ernesto Illy International Coffee Awards, with 27 finalists from nine countries. A Colombian cooperative grower won Coffee Lovers' Choice.",
               "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/13/weekly-coffee-news-new-coffee-education-certificate-ico-price-edges-down/"
+              "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/"
             }
           ]
         },
@@ -215,11 +215,11 @@
           "blurb": "Trade events worth knowing.",
           "items": [
             {
-              "date": "Entries by Nov 30, 2026",
-              "head": "Roastar packaging design awards",
-              "text": "The third annual awards take up to three designs first printed by Roastar in 2026, plus a new tin-design contest for kids 13 and under. Winners come in early January.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/13/weekly-coffee-news-new-coffee-education-certificate-ico-price-edges-down/"
+              "date": "Jan 26–28, 2027",
+              "head": "World of Coffee Dubai, UAE",
+              "text": "The Specialty Coffee Association's World of Coffee show comes to Dubai, listed on the NCA industry calendar.",
+              "src": "National Coffee Association",
+              "url": "https://www.ncausa.org/Industry-Resources/Industry-Calendar"
             },
             {
               "date": "Mar 4–6, 2027",
@@ -227,6 +227,13 @@
               "text": "The National Coffee Association's annual convention comes to the JW Marriott Austin.",
               "src": "National Coffee Association",
               "url": "https://www.ncausa.org/Convention"
+            },
+            {
+              "date": "Apr 9–11, 2027",
+              "head": "World of Coffee New Orleans",
+              "text": "World of Coffee makes a US stop in New Orleans, listed on the NCA industry calendar.",
+              "src": "National Coffee Association",
+              "url": "https://www.ncausa.org/Industry-Resources/Industry-Calendar"
             }
           ],
           "style": "list"
@@ -267,25 +274,25 @@
           "blurb": "The stories riders are talking about.",
           "items": [
             {
-              "date": "Nov 18, 2026",
-              "head": "24 teams form the Collective Cycling Group after One Cycling's collapse",
-              "text": "The UK company, essentially One Cycling renamed, aims to market pro cycling's commercial rights. EF Education, Canyon-SRAM and Pinarello-Q36.5 confirmed; UAE and Red Bull are reportedly absent.",
-              "src": "Cyclingnews",
-              "url": "https://www.cyclingnews.com/pro-cycling/racing/24-teams-come-together-to-form-collective-cycling-group-the-latest-venture-aiming-to-unlock-the-value-of-pro-cycling/"
-            },
-            {
-              "date": "Nov 7, 2026",
-              "head": "TotalEnergies team finds a three-year title sponsor to survive into 2027",
-              "text": "The French team, which had about a week to find a sponsor before UCI 2027 registration, has reportedly secured three years of title funding, per Ouest France. It will get a new name and colours, with Pardus as bike sponsor.",
+              "date": "Nov 30, 2026",
+              "head": "Visma confirms a Nike-backed gravel team for 2027",
+              "text": "Richard Plugge told Domestique a gravel squad with Nike involvement will form, with details due December 17. Reports say it would focus on North American Life Time races like Unbound and Leadville; the name is unconfirmed.",
               "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/totalenergies-secure-last-minute-sponsorship-to-survive-into-2027/"
+              "url": "https://www.domestiquecycling.com/en/news/nike-expands-cycling-comeback-as-plugge-confirms-plans-for-new-visma-gravel-team/"
             },
             {
-              "date": "Nov 5, 2026",
-              "head": "Unconfirmed: Garmin may share riders' locations with Waze drivers",
-              "text": "Code in Garmin Connect v5.31 hints at an opt-in 'Waze Location Sharing' feature that would use LiveTrack data to show drivers nearby cyclists. Neither Garmin nor Waze has announced it, and there's no timeline.",
-              "src": "9to5Google",
-              "url": "https://9to5google.com/2026/11/05/waze-may-soon-be-able-to-show-cyclists-using-garmin-smartwatches/"
+              "date": "Nov 30, 2026",
+              "head": "Ben O'Connor hit by a hit-and-run driver while training in Andorra",
+              "text": "O'Connor was struck on the La Comella climb and the driver left. He posted a description of a silver Renault Mégane with French plates. He has not said whether he was hurt.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/youre-a-true-coward-ben-oconnor-hits-out-at-driver-after-hit-and-run-in-andorra/"
+            },
+            {
+              "date": "Nov 28, 2026",
+              "head": "Pogačar confirms he'll return to Paris-Roubaix in 2027",
+              "text": "Speaking at the Vélo d'Or ceremony, Pogačar said he'll keep coming back even if he never wins. Roubaix is the only Monument he hasn't won, and he says he's back to normal training.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/tadej-pogacar-confirms-paris-roubaix-return-for-2027-i-will-keep-coming-back/"
             }
           ]
         },
@@ -300,6 +307,13 @@
               "text": "The MTR Charities ride starts at Mission County Park with 17, 24, 48 and 62-mile routes. Registration is $60 and includes a tee and lunch; kids 10 and under ride free with an adult.",
               "src": "Active.com",
               "url": "https://www.active.com/san-antonio-tx/cycling/races/m2msa-2026"
+            },
+            {
+              "date": "Dec 17, 2026",
+              "head": "Visma media day, La Nucía, Spain",
+              "text": "Visma-Lease a Bike plans to reveal full details of its new Nike-backed gravel team at its media day.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/nike-expands-cycling-comeback-as-plugge-confirms-plans-for-new-visma-gravel-team/"
             },
             {
               "date": "Apr 24–25, 2027",
@@ -354,11 +368,18 @@
           "blurb": "Disruptions, routes and rules.",
           "items": [
             {
-              "date": "Nov 18, 2026",
-              "head": "After the FAA meltdown, experts say Thanksgiving flying is safe",
-              "text": "A router swap reportedly set off the outage behind Friday's nationwide ground stop. Every plane landed safely, but understaffed controllers and old systems keep worries alive.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/news/air-travel-back-on-track-thanksgiving-next-meltdown"
+              "date": "Nov 30, 2026",
+              "head": "TSA screened 17.8 million over Thanksgiving, beating its forecast",
+              "text": "TSA screened about 17.8 million travelers from November 24 to 30, above its 17.6 million projection. Sunday, November 29 hit 3,043,874, the fifth busiest day in TSA history.",
+              "src": "PR Newswire",
+              "url": "https://www.prnewswire.com/news-releases/tsa-continues-to-screen-historic-numbers-of-travelers-under-president-trump-exceeds-thanksgiving-travel-projections-302953100.html"
+            },
+            {
+              "date": "Dec 1, 2026",
+              "head": "50 new routes launch in December, from Taipei–Delhi to Vancouver–Sapporo",
+              "text": "Aviation Week highlights EVA Air's Taipei to New Delhi from December 1, WestJet's Calgary to São Paulo, Air Canada's Vancouver to Sapporo, and Korean Air's return to Melbourne.",
+              "src": "Aviation Week",
+              "url": "https://aviationweek.com/air-transport/airports-networks/50-new-routes-launching-december-2026"
             },
             {
               "date": "Nov 14, 2026",
@@ -366,13 +387,6 @@
               "text": "Expedia told Skift that attackers got in through a compromised third-party data platform. Wiz and Sentra link it to a stolen Qubole key. The extortion group n0n claims 830 million loyalty records; Expedia hasn't confirmed those figures.",
               "src": "Security Affairs",
               "url": "https://securityaffairs.com/203062/cyber-crime/extortion-group-claims-theft-of-nearly-one-billion-expedia-traveler-records.html"
-            },
-            {
-              "date": "Oct 30, 2026",
-              "head": "Amadeus breach exposes data from at least five airlines' passengers",
-              "text": "Unauthorized access to the airline booking provider ran from August 2023 to September 2026. Cathay Pacific, Japan Airlines, ANA, Korean Air and Condor are affected. Watch for phishing emails posing as your airline.",
-              "src": "Paddle Your Own Kanoo",
-              "url": "https://www.paddleyourownkanoo.com/2026/10/30/major-software-provider-that-manages-bookings-for-hundreds-of-international-airlines-had-a-data-breach-for-three-years/"
             }
           ]
         },
@@ -460,32 +474,18 @@
           "blurb": "Deadlines shown on the left. Confirm terms before booking.",
           "items": [
             {
-              "date": "Hotel · Oct 15–Dec 31",
-              "head": "Hilton: up to 3,000 bonus points per stay",
-              "text": "3,000 points at resort and upscale hotels, 1,000 elsewhere, on cash or points stays. Register before your first stay.",
-              "src": "Head for Points",
-              "url": "https://www.headforpoints.com/2026/10/07/best-hotel-promos-october-2026/"
+              "date": "Airline · by Dec 3",
+              "head": "British Airways: Europe fares, LA to Rome from $555",
+              "text": "Round-trip sale fares to the UK and Europe for travel through March 2027.",
+              "src": "AFAR",
+              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
             },
             {
-              "date": "Tour operator · by end of 2026",
-              "head": "AmaWaterways: up to $2,500 off per stateroom",
-              "text": "On select 2026 and 2027 river sailings, with free upgrades on some cruises.",
-              "src": "TravelPulse",
-              "url": "https://www.travelpulse.com/news/features/top-travel-deals-for-october-2026"
-            },
-            {
-              "date": "Car rental · pick up by Dec 31",
-              "head": "Hertz: fifth day free on SUV and minivan rentals",
-              "text": "Use promo code 212109 on 4- to 27-day SUV or minivan rentals picked up by December 31 to get the fifth day free.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
-            },
-            {
-              "date": "Hotel · book by Jan 15",
-              "head": "Wyndham Rewards: 4x points",
-              "text": "Book by January 15, 2027 and complete stays by January 19 to earn four times the usual Wyndham Rewards points.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
+              "date": "Airline · by Dec 3",
+              "head": "Icelandair: Reykjavík round trips from $449",
+              "text": "Economy sale fares for 2027 trips to Iceland.",
+              "src": "AFAR",
+              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
             },
             {
               "date": "Hotel · book by Dec 3",
@@ -495,18 +495,32 @@
               "url": "https://thepointsguy.com/hotel/deals/black-friday-cyber-monday-hotel-deals"
             },
             {
-              "date": "Hotel · book Nov 24–Dec 1",
-              "head": "Marriott Bonvoy: up to 25% off in the app",
-              "text": "Members get up to 25% off through the mobile app, and anyone gets 15% on the website, for stays from November 29 to May 2, 2027.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/hotel/deals/black-friday-cyber-monday-hotel-deals"
-            },
-            {
               "date": "Hotel · book Nov 23–Dec 3",
               "head": "Preferred Hotels: 35% off stays of two nights or more",
               "text": "The Black Friday sale covers Preferred Hotels properties, including Beyond Green, for stays through June 30, 2027.",
               "src": "The Points Guy",
               "url": "https://thepointsguy.com/hotel/deals/black-friday-cyber-monday-hotel-deals"
+            },
+            {
+              "date": "Hotel · by Dec 8",
+              "head": "Hyatt: 25% off stays through April 30",
+              "text": "Cyber sale rate for stays through April 30, 2027.",
+              "src": "AFAR",
+              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
+            },
+            {
+              "date": "Rail · by Dec 15",
+              "head": "Interrail: 25% off first and second-class passes",
+              "text": "Passes stay valid for 11 months after activation.",
+              "src": "AFAR",
+              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
+            },
+            {
+              "date": "Hotel · Oct 15–Dec 31",
+              "head": "Hilton: up to 3,000 bonus points per stay",
+              "text": "3,000 points at resort and upscale hotels, 1,000 elsewhere, on cash or points stays. Register before your first stay.",
+              "src": "Head for Points",
+              "url": "https://www.headforpoints.com/2026/10/07/best-hotel-promos-october-2026/"
             }
           ],
           "style": "list"
