@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 2, 2026",
+              "head": "Accenture investigates ransomware gang's claim it stole client data",
+              "text": "INC Ransom claims more than 35GB of internal and client files and set a 21-day deadline. Accenture says the matter appears limited to a single environment, with no evidence of widespread impact. The claim is unverified.",
+              "src": "The Optimist",
+              "url": "https://theoptimist.news/accenture-inc-ransom-claim-35gb-data-breach/"
+            },
+            {
+              "date": "Dec 2, 2026",
               "head": "Juniper Session Smart flaw now exploited: no workaround, patch now",
               "text": "CVE-2026-103406 (CVSS 9.8) lets attackers run commands as root without logging in, hidden in device registration data. HPE Juniper got an exploitation report November 24. Fixed in 7.0.5, 7.1.7 and 7.2.3.",
               "src": "WiseVoter",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-125812 (CVSS 9.8) lets attackers run code without logging in. Attacks began November 25. Version 3.24.2 fixes it, but Patchstack warns updating does not remove files attackers already planted, so check for unknown PHP files.",
               "src": "GazeWire",
               "url": "https://gazewire.com/technology-innovation/cybersecurity/critical-vulnerability-in-wp-rocket-plugin-triggers-large-scale-exploits"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Conga keeps products offline after a network breach",
-              "text": "Conga found an unknown actor in its network on November 25 and took affected products offline. Salesforce disabled Conga's connected apps. There is no restoration date yet, and Conga advises customers to reset credentials.",
-              "src": "Conga",
-              "url": "https://conga.com/security-incident-updates-and-customer-resources"
             }
           ]
         },
