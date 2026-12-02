@@ -1,9 +1,9 @@
 {
-  "updated": "December 1, 2026",
+  "updated": "December 2, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "CISA flags an exploited file-server flaw used against Check Point, WP Rocket sites face mass attacks, and Anthropic delays its next model while proposing AI rules."
+      "text": "A 9.8-rated Juniper flaw is now under attack, a firmware bug can hijack servers before boot, and Amazon releases its first open-weight model."
     },
     {
       "desk": "Coffee",
@@ -31,32 +31,32 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 2, 2026",
+              "head": "Amazon releases Ergo, its first open-weight model, for coding agents",
+              "text": "Ergo has 1.1 trillion parameters with about 55 billion active, targets long-running coding and agent tasks, and runs on Trainium3 or self-hosted. Amazon cites over 400 tokens per second on Bedrock.",
+              "src": "Kill The AI",
+              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+            },
+            {
+              "date": "Dec 2, 2026",
+              "head": "UK AISI: GPT-6.2 Astra cracked its hardest cyber range every run",
+              "text": "The UK AI Security Institute says the model solved its Zero Energy range in all 12 runs, the fastest in 5 hours 18 minutes for about $50. AISI warned AI-assisted research will likely speed AI progress in 2027.",
+              "src": "Kill The AI",
+              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+            },
+            {
+              "date": "Dec 2, 2026",
+              "head": "FT: OpenAI struggles to raise $20 billion at a $1.25 trillion value",
+              "text": "The Financial Times reports OpenAI had sought $30 billion at $1.4 trillion. The roundup cites a roughly $13.5 billion operating loss last quarter and an IPO pushed to the first half of 2027.",
+              "src": "Kill The AI",
+              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+            },
+            {
               "date": "Nov 30, 2026",
               "head": "Anthropic delays its next frontier model and proposes rules to slow AI",
               "text": "CEO Dario Amodei published legislative proposals with enforcement mechanisms, and Anthropic pushed back pre-training of new frontier models by six weeks. The company says the delay did not follow a safety incident.",
               "src": "TechCrunch",
               "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "OpenAI proposes limits on superintelligence, with no enforcement plan",
-              "text": "Sam Altman and Greg Brockman suggested capability limits that loosen as safety improves, gated by safeguards at each threshold. TechCrunch notes they named no government role, and their supporting figures can't be checked by outsiders.",
-              "src": "TechCrunch",
-              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Amazon will sell Trainium AI chips for customers' own data centers",
-              "text": "Andy Jassy says Amazon intends to sell Trainium outside AWS late in 2027, taking on Nvidia. Commitments for Trainium and Graviton grew more than 20 times year over year.",
-              "src": "Fox News",
-              "url": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "NYT: Nvidia sold Megaspeed over $800 million in chips after blocking it",
-              "text": "The New York Times reports sales continued after Nvidia added Megaspeed to an internal block list in 2025. Separately, Malaysia asked the US for a list of companies importing Nvidia chips.",
-              "src": "AI Weekly",
-              "url": "https://aiweekly.co/ai-news-today"
             }
           ]
         },
@@ -65,6 +65,20 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 2, 2026",
+              "head": "Juniper Session Smart flaw now exploited: no workaround, patch now",
+              "text": "CVE-2026-103406 (CVSS 9.8) lets attackers run commands as root without logging in, hidden in device registration data. HPE Juniper got an exploitation report November 24. Fixed in 7.0.5, 7.1.7 and 7.2.3.",
+              "src": "WiseVoter",
+              "url": "https://wisevoter.com/world/2026/12/02/hpe-juniper-session-smart-conductor-flaw-exploited"
+            },
+            {
+              "date": "Dec 2, 2026",
+              "head": "PXECUTE: 18-year-old firmware bug can hijack servers before the OS boots",
+              "text": "CVE-2026-97631 (9.5) in TianoCore EDK II network boot code bypasses Secure Boot when a machine PXE boots. No attacks reported yet. Get your hardware vendor's firmware update and disable PXE where it isn't needed.",
+              "src": "Cyber Security News",
+              "url": "https://cybersecuritynews.com/18-year-old-firmware-vulnerability/"
+            },
             {
               "date": "Dec 1, 2026",
               "head": "CISA flags exploited Rejetto HFS flaw used to attack Check Point servers",
@@ -92,20 +106,6 @@
               "text": "CloudSEK says the React2Keys campaign used the React2Shell flaw (CVE-2025-55182) to hit about 19,000 hosts at 400 organizations, taking AWS, Azure, Google Cloud and AI API keys. Patch and rotate keys.",
               "src": "Chip Dispatch",
               "url": "https://chipdispatch.com/articles/react2keys-campaign-stole-50-000-cloud-and-ai-keys-from-400-firms"
-            },
-            {
-              "date": "Nov 26, 2026",
-              "head": "Second Drupal takeover flaw now exploited: update to the newest builds",
-              "text": "CVE-2026-136716 leaves sites in odd install states open to takeover, even after the first fix. Update to Drupal 10.6.23, 11.3.23 or 11.4.14, run update.php, and check that the user 1 account is still yours.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-            },
-            {
-              "date": "Nov 24, 2026",
-              "head": "Second critical vCenter flaw: patch again to newer builds",
-              "text": "Broadcom fixed CVE-2026-123903 (CVSS 9.8), separate from the exploited CVE-2026-123890 zero-day. Move to vCenter 8.0 U3m, VCF 5.2.5, or 9.0.2.0300 and 9.1.2 on 9.x lines. The new flaw is not yet exploited.",
-              "src": "Aviatrix",
-              "url": "https://aviatrix.ai/threat-research-center/vmware-vcenter-critical-auth-bypass-cve-2026-123903-armory-castle/"
             }
           ]
         },
@@ -115,32 +115,32 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 1, 2026",
+              "head": "Amp Z moves ahead with an $18 billion data center near Lufkin, Texas",
+              "text": "The campus on the former Southland Paper Mill site plans two 200 MW buildings and an onsite gas plant of about 743 MW. Site work starts this month; first operations are targeted for Q3 2028.",
+              "src": "KLTV",
+              "url": "https://www.kltv.com/2026/12/01/data-center-developer-says-18-billion-project-is-moving-forward-lufkin/"
+            },
+            {
+              "date": "Dec 1, 2026",
+              "head": "SpaceX finances $40.2 billion in Nvidia Vera Rubin GPU leases",
+              "text": "The special-purpose vehicle is part of a $44 billion package led by Apollo and Goldman Sachs, with first deliveries in the first half of 2027. CoreWeave is also syndicating a $4.3 billion GPU loan.",
+              "src": "Kill The AI",
+              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
+            },
+            {
+              "date": "Dec 1, 2026",
+              "head": "Arkansas voters decide on $55 billion in bonds for a Serverfarm campus",
+              "text": "Clarksville voters weighed $55 billion in industrial revenue bonds for Serverfarm's data center. Elsewhere, Anthropic's Australian arm is the lessee on a Queensland campus of up to 1,440 MW now paused for review.",
+              "src": "Data Centers: Daily Notes",
+              "url": "https://writing.strisker.com/data-centers-daily-notes-december-01-2026/"
+            },
+            {
               "date": "Nov 30, 2026",
               "head": "Sierra Club: 250 GW of new gas plants are being built for AI",
               "text": "A new Sierra Club report says nearly 250 gigawatts of gas generation is underway to power AI data centers, which could undo 15 years of emissions progress. At least 30 towns have banned data centers.",
               "src": "Maine Beacon",
               "url": "https://mainebeacon.com/report-data-center-growth-could-erase-15-years-of-climate-progress/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Ohio township weighs a moratorium as Amazon plans a $10B campus",
-              "text": "Sprigg Township trustees in Adams County are considering a data center moratorium against Amazon's proposed $10 billion, 1.3-gigawatt project. Maui County is also weighing a two-year ban.",
-              "src": "Data Centers: Daily Notes",
-              "url": "https://writing.strisker.com/data-centers-daily-notes-november-30-2026/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Nvidia and partners plan 200,000+ GPUs in Israel through 2030",
-              "text": "Crusoe, Highrise AI, Nebius and SDS AI will deploy the GPUs. SDS AI adds 30,240 Rubin GPUs by 2027, scaling to 100,000 by 2029. No deal value was disclosed.",
-              "src": "AI Weekly",
-              "url": "https://aiweekly.co/ai-news-today"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "Nvidia unveils Kyber Galaxy, an orbital AI system SpaceX will launch",
-              "text": "Announced at GTC Washington, the system packs 72 Rubin GPUs with Vera CPUs. SpaceX is set to launch it in 2027. Nvidia also now requires GPU location checks for non-US neoclouds.",
-              "src": "AI Weekly",
-              "url": "https://aiweekly.co/ai-news-today"
             }
           ]
         }
