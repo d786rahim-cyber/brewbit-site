@@ -80,6 +80,13 @@
               "url": "https://cybersecuritynews.com/18-year-old-firmware-vulnerability/"
             },
             {
+              "date": "Dec 2, 2026",
+              "head": "Cyberattack on ticketing vendor INIT halts German transit apps for a week",
+              "text": "INIT Cloud Solutions isolated systems after spotting irregularities on November 25, stopping app ticket sales in Berlin-Brandenburg, Dresden, Mainz and other networks. There is no recovery timeline, and ransomware is not confirmed.",
+              "src": "GazeWire",
+              "url": "https://gazewire.com/technology-innovation/cybersecurity/german-transit-ticketing-paralyzed-by-cyberattack-on-init-cloud-solutions"
+            },
+            {
               "date": "Dec 1, 2026",
               "head": "CISA flags exploited Rejetto HFS flaw used to attack Check Point servers",
               "text": "CVE-2026-61500 (CVSS 9.3) lets attackers forge an admin session and run code on HFS file servers. GreyNoise says one group used a hijacked HFS server as a relay to target Check Point management servers. Federal deadline: December 3.",
@@ -99,13 +106,6 @@
               "text": "Conga found an unknown actor in its network on November 25 and took affected products offline. Salesforce disabled Conga's connected apps. There is no restoration date yet, and Conga advises customers to reset credentials.",
               "src": "Conga",
               "url": "https://conga.com/security-incident-updates-and-customer-resources"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "AI-run campaign stole 50,000 cloud and AI keys from Next.js servers",
-              "text": "CloudSEK says the React2Keys campaign used the React2Shell flaw (CVE-2025-55182) to hit about 19,000 hosts at 400 organizations, taking AWS, Azure, Google Cloud and AI API keys. Patch and rotate keys.",
-              "src": "Chip Dispatch",
-              "url": "https://chipdispatch.com/articles/react2keys-campaign-stole-50-000-cloud-and-ai-keys-from-400-firms"
             }
           ]
         },
