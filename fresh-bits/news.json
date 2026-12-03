@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 2, 2026",
+              "head": "Foxconn confirms cyberattack after gang demands $15 million",
+              "text": "Foxconn told stock exchanges some systems were hit, says it secured servers and patched flaws, and found no encryption. WhiteArmor claims 55GB, including 205,512 job candidate records, and threatens release December 19. Data theft is unconfirmed.",
+              "src": "Sulat",
+              "url": "https://news.sulat.com/2026/12/03/foxconn-accenture-breaches/"
+            },
+            {
+              "date": "Dec 2, 2026",
               "head": "Accenture investigates ransomware gang's claim it stole client data",
               "text": "INC Ransom claims more than 35GB of internal and client files and set a 21-day deadline. Accenture says the matter appears limited to a single environment, with no evidence of widespread impact. The claim is unverified.",
               "src": "The Optimist",
@@ -92,13 +99,6 @@
               "text": "INIT Cloud Solutions isolated systems after spotting irregularities on November 25, stopping app ticket sales in Berlin-Brandenburg, Dresden, Mainz and other networks. There is no recovery timeline, and ransomware is not confirmed.",
               "src": "GazeWire",
               "url": "https://gazewire.com/technology-innovation/cybersecurity/german-transit-ticketing-paralyzed-by-cyberattack-on-init-cloud-solutions"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "CISA flags exploited Rejetto HFS flaw used to attack Check Point servers",
-              "text": "CVE-2026-61500 (CVSS 9.3) lets attackers forge an admin session and run code on HFS file servers. GreyNoise says one group used a hijacked HFS server as a relay to target Check Point management servers. Federal deadline: December 3.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
             },
             {
               "date": "Dec 1, 2026",
