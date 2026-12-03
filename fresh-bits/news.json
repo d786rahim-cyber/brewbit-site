@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 3, 2026",
+              "head": "Critical TeamCity flaw lets attackers hijack build agents without logging in",
+              "text": "CVE-2026-136858 (CVSS 9.1) lets anyone who can reach a TeamCity server impersonate a build agent, steal secrets and tamper with builds. Update to 2026.1.7, 2026.2.3 or 2026.3. No attacks reported; Cloud needs no action.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+            },
+            {
+              "date": "Dec 3, 2026",
               "head": "HPE Central On-Premises has two CVSS 10 hard-coded credential flaws",
               "text": "CVE-2026-137285 gives unauthenticated attackers full admin control over the appliance that manages switches, access points and gateways. Changing passwords won't help: upgrade to COP 2.5.8.13. No attacks reported yet.",
               "src": "Malware News",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-103406 (CVSS 9.8) lets attackers run commands as root without logging in, hidden in device registration data. HPE Juniper got an exploitation report November 24. Fixed in 7.0.5, 7.1.7 and 7.2.3.",
               "src": "WiseVoter",
               "url": "https://wisevoter.com/world/2026/12/02/hpe-juniper-session-smart-conductor-flaw-exploited"
-            },
-            {
-              "date": "Dec 2, 2026",
-              "head": "Cyberattack on ticketing vendor INIT halts German transit apps for a week",
-              "text": "INIT Cloud Solutions isolated systems after spotting irregularities on November 25, stopping app ticket sales in Berlin-Brandenburg, Dresden, Mainz and other networks. There is no recovery timeline, and ransomware is not confirmed.",
-              "src": "GazeWire",
-              "url": "https://gazewire.com/technology-innovation/cybersecurity/german-transit-ticketing-paralyzed-by-cyberattack-on-init-cloud-solutions"
             }
           ]
         },
