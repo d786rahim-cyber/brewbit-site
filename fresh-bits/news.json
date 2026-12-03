@@ -1,9 +1,9 @@
 {
-  "updated": "December 2, 2026",
+  "updated": "December 3, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "A 9.8-rated Juniper flaw is now under attack, a firmware bug can hijack servers before boot, and Amazon releases its first open-weight model."
+      "text": "HPE patches two CVSS 10 flaws in its network manager, a vBulletin takeover exploit goes public, and AWS brings Claude into customers' own data centers."
     },
     {
       "desk": "Coffee",
@@ -15,7 +15,7 @@
     },
     {
       "desk": "Travel",
-      "text": "TSA beats its Thanksgiving forecast with 17.8 million screened, 50 new routes launch in December, and the last Cyber Week deals run into mid-month."
+      "text": "TSA beat its Thanksgiving forecast, 50 new routes launch this month, and rail and cruise sales run into mid-December."
     }
   ],
   "desks": [
@@ -31,32 +31,32 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 3, 2026",
+              "head": "AWS will run Anthropic's Claude inside customers' own data centers",
+              "text": "Through AWS AI Factories, customers supply space and power while AWS installs and manages the hardware, a first for Claude. Claude Managed Agents also entered preview on Amazon Bedrock.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
+            },
+            {
+              "date": "Dec 3, 2026",
+              "head": "Reuters: Tencent, Alibaba and ByteDance to shift Nvidia budgets to Chinese chips",
+              "text": "Citing unnamed sources, Reuters says the companies will move part of their 2027 Nvidia spending to domestic chips after new US limits on remote compute access. Tencent is weighing up to half.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
+            },
+            {
+              "date": "Dec 3, 2026",
+              "head": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round",
+              "text": "The startup uses AI to run research experiments. Radical Ventures and Khosla Ventures led the round, with Alphabet among the backers. No valuation was disclosed.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
+            },
+            {
               "date": "Dec 2, 2026",
               "head": "Amazon releases Ergo, its first open-weight model, for coding agents",
               "text": "Ergo has 1.1 trillion parameters with about 55 billion active, targets long-running coding and agent tasks, and runs on Trainium3 or self-hosted. Amazon cites over 400 tokens per second on Bedrock.",
               "src": "Kill The AI",
               "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
-            },
-            {
-              "date": "Dec 2, 2026",
-              "head": "UK AISI: GPT-6.2 Astra cracked its hardest cyber range every run",
-              "text": "The UK AI Security Institute says the model solved its Zero Energy range in all 12 runs, the fastest in 5 hours 18 minutes for about $50. AISI warned AI-assisted research will likely speed AI progress in 2027.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
-            },
-            {
-              "date": "Dec 2, 2026",
-              "head": "FT: OpenAI struggles to raise $20 billion at a $1.25 trillion value",
-              "text": "The Financial Times reports OpenAI had sought $30 billion at $1.4 trillion. The roundup cites a roughly $13.5 billion operating loss last quarter and an IPO pushed to the first half of 2027.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Anthropic delays its next frontier model and proposes rules to slow AI",
-              "text": "CEO Dario Amodei published legislative proposals with enforcement mechanisms, and Anthropic pushed back pre-training of new frontier models by six weeks. The company says the delay did not follow a safety incident.",
-              "src": "TechCrunch",
-              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
             }
           ]
         },
@@ -65,6 +65,20 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 3, 2026",
+              "head": "HPE Central On-Premises has two CVSS 10 hard-coded credential flaws",
+              "text": "CVE-2026-137285 gives unauthenticated attackers full admin control over the appliance that manages switches, access points and gateways. Changing passwords won't help: upgrade to COP 2.5.8.13. No attacks reported yet.",
+              "src": "Malware News",
+              "url": "https://malware.news/t/cve-2026-137285-and-cve-2026-137286-expose-hpe-central-on-premises/127870"
+            },
+            {
+              "date": "Dec 3, 2026",
+              "head": "Public exploit released for critical vBulletin forum takeover flaw",
+              "text": "vBulletin2Shell (CVE-2026-137330, CVSS 9.8) lets anyone run code with one request. A proof of concept is now public, though no attacks are confirmed. Install the November 19 patch level 1 releases for 6.2.2 through 6.2.4.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+            },
             {
               "date": "Dec 2, 2026",
               "head": "Foxconn confirms cyberattack after gang demands $15 million",
@@ -88,24 +102,10 @@
             },
             {
               "date": "Dec 2, 2026",
-              "head": "PXECUTE: 18-year-old firmware bug can hijack servers before the OS boots",
-              "text": "CVE-2026-97631 (9.5) in TianoCore EDK II network boot code bypasses Secure Boot when a machine PXE boots. No attacks reported yet. Get your hardware vendor's firmware update and disable PXE where it isn't needed.",
-              "src": "Cyber Security News",
-              "url": "https://cybersecuritynews.com/18-year-old-firmware-vulnerability/"
-            },
-            {
-              "date": "Dec 2, 2026",
               "head": "Cyberattack on ticketing vendor INIT halts German transit apps for a week",
               "text": "INIT Cloud Solutions isolated systems after spotting irregularities on November 25, stopping app ticket sales in Berlin-Brandenburg, Dresden, Mainz and other networks. There is no recovery timeline, and ransomware is not confirmed.",
               "src": "GazeWire",
               "url": "https://gazewire.com/technology-innovation/cybersecurity/german-transit-ticketing-paralyzed-by-cyberattack-on-init-cloud-solutions"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "WP Rocket plugin flaw under mass attack: update WordPress sites now",
-              "text": "CVE-2026-125812 (CVSS 9.8) lets attackers run code without logging in. Attacks began November 25. Version 3.24.2 fixes it, but Patchstack warns updating does not remove files attackers already planted, so check for unknown PHP files.",
-              "src": "GazeWire",
-              "url": "https://gazewire.com/technology-innovation/cybersecurity/critical-vulnerability-in-wp-rocket-plugin-triggers-large-scale-exploits"
             }
           ]
         },
@@ -115,32 +115,32 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 3, 2026",
+              "head": "Google commits $17 billion to a Georgia data center campus",
+              "text": "The Columbia County campus is expected to create about 450 long-term jobs. Google also added $15 million in energy funding to help with local power bills.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
+            },
+            {
+              "date": "Dec 3, 2026",
+              "head": "Vistra, Diamondback and KKR plan a $2.3 billion West Texas AI campus",
+              "text": "Phase one of the Helix project near Midland includes a 486 MW gas plant that will power an unnamed frontier AI lab under a 15-year agreement.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
+            },
+            {
+              "date": "Dec 3, 2026",
+              "head": "Bloomberg: Meta nears a 375 MW lease of Google TPUs",
+              "text": "Meta is reportedly close to a five-year deal for about 375 MW of Google TPUs from Crux AI, a Blackstone-backed venture, worth tens of billions of dollars. Terms could still change.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
+            },
+            {
               "date": "Dec 1, 2026",
               "head": "Amp Z moves ahead with an $18 billion data center near Lufkin, Texas",
               "text": "The campus on the former Southland Paper Mill site plans two 200 MW buildings and an onsite gas plant of about 743 MW. Site work starts this month; first operations are targeted for Q3 2028.",
               "src": "KLTV",
               "url": "https://www.kltv.com/2026/12/01/data-center-developer-says-18-billion-project-is-moving-forward-lufkin/"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "SpaceX finances $40.2 billion in Nvidia Vera Rubin GPU leases",
-              "text": "The special-purpose vehicle is part of a $44 billion package led by Apollo and Goldman Sachs, with first deliveries in the first half of 2027. CoreWeave is also syndicating a $4.3 billion GPU loan.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-2-2026/"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "Arkansas voters decide on $55 billion in bonds for a Serverfarm campus",
-              "text": "Clarksville voters weighed $55 billion in industrial revenue bonds for Serverfarm's data center. Elsewhere, Anthropic's Australian arm is the lessee on a Queensland campus of up to 1,440 MW now paused for review.",
-              "src": "Data Centers: Daily Notes",
-              "url": "https://writing.strisker.com/data-centers-daily-notes-december-01-2026/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Sierra Club: 250 GW of new gas plants are being built for AI",
-              "text": "A new Sierra Club report says nearly 250 gigawatts of gas generation is underway to power AI data centers, which could undo 15 years of emissions progress. At least 30 towns have banned data centers.",
-              "src": "Maine Beacon",
-              "url": "https://mainebeacon.com/report-data-center-growth-could-erase-15-years-of-climate-progress/"
             }
           ]
         }
@@ -474,32 +474,25 @@
           "blurb": "Deadlines shown on the left. Confirm terms before booking.",
           "items": [
             {
-              "date": "Airline · by Dec 3",
-              "head": "British Airways: Europe fares, LA to Rome from $555",
-              "text": "Round-trip sale fares to the UK and Europe for travel through March 2027.",
+              "date": "Rail · by Dec 5",
+              "head": "Railbookers: up to $800 off per couple",
+              "text": "Savings on customizable train trips departing in 2027 and 2028.",
               "src": "AFAR",
-              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
+              "url": "https://www.afar.com/magazine/travel-tuesday"
             },
             {
-              "date": "Airline · by Dec 3",
-              "head": "Icelandair: Reykjavík round trips from $449",
-              "text": "Economy sale fares for 2027 trips to Iceland.",
+              "date": "Cruise · by Dec 7",
+              "head": "MSC Cruises: up to 40% off plus onboard credit",
+              "text": "Includes up to $1,000 onboard credit, balcony upgrades and kids-sail-free offers.",
               "src": "AFAR",
-              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
+              "url": "https://www.afar.com/magazine/travel-tuesday"
             },
             {
-              "date": "Hotel · book by Dec 3",
-              "head": "IHG Black Friday: up to 30% off for members",
-              "text": "IHG One Rewards members save up to 30% and nonmembers up to 20% on stays from November 21 through April 30, 2027.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/hotel/deals/black-friday-cyber-monday-hotel-deals"
-            },
-            {
-              "date": "Hotel · book Nov 23–Dec 3",
-              "head": "Preferred Hotels: 35% off stays of two nights or more",
-              "text": "The Black Friday sale covers Preferred Hotels properties, including Beyond Green, for stays through June 30, 2027.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/hotel/deals/black-friday-cyber-monday-hotel-deals"
+              "date": "Hotel · by Dec 8",
+              "head": "Outrigger: up to 45% off beach resorts",
+              "text": "Use code CYBER26 when booking.",
+              "src": "AFAR",
+              "url": "https://www.afar.com/magazine/travel-tuesday"
             },
             {
               "date": "Hotel · by Dec 8",
@@ -514,6 +507,13 @@
               "text": "Passes stay valid for 11 months after activation.",
               "src": "AFAR",
               "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
+            },
+            {
+              "date": "Rail · by Dec 15",
+              "head": "Great Rail Journeys: up to $500 off per person",
+              "text": "Savings on select escorted train vacations.",
+              "src": "AFAR",
+              "url": "https://www.afar.com/magazine/travel-tuesday"
             },
             {
               "date": "Hotel · Oct 15–Dec 31",
