@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 4, 2026",
+              "head": "DoorDash discloses breach; Woolworths pulls rewards app offline",
+              "text": "DoorDash says attackers, allegedly using AI-assisted techniques, accessed its servers in November and may have taken customer emails and addresses. Woolworths took its Everyday Rewards app offline after a breach that may affect over 14 million Australians.",
+              "src": "Cybersecurity Insiders",
+              "url": "https://www.cybersecurity-insiders.com/woolworths-doordash-and-roche-hit-by-cyberattacks-raising-concerns-over-data-security/"
+            },
+            {
               "date": "Dec 2, 2026",
               "head": "Canada warns critical Veeam Service Provider Console flaws are exploited",
               "text": "Canada's Cyber Centre says open-source reporting indicates attacks on CVE-2026-58072 (9.0) and CVE-2026-58073 (9.5), which allow code execution and agent impersonation. Patched in August: upgrade to 9.3.0.35057. No victims named.",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-137285 gives unauthenticated attackers full admin control over the appliance that manages switches, access points and gateways. Changing passwords won't help: upgrade to COP 2.5.8.13. No attacks reported yet.",
               "src": "Malware News",
               "url": "https://malware.news/t/cve-2026-137285-and-cve-2026-137286-expose-hpe-central-on-premises/127870"
-            },
-            {
-              "date": "Dec 2, 2026",
-              "head": "Juniper Session Smart flaw now exploited: no workaround, patch now",
-              "text": "CVE-2026-103406 (CVSS 9.8) lets attackers run commands as root without logging in, hidden in device registration data. HPE Juniper got an exploitation report November 24. Fixed in 7.0.5, 7.1.7 and 7.2.3.",
-              "src": "WiseVoter",
-              "url": "https://wisevoter.com/world/2026/12/02/hpe-juniper-session-smart-conductor-flaw-exploited"
             }
           ]
         },
