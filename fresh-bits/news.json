@@ -1,9 +1,9 @@
 {
-  "updated": "December 4, 2026",
+  "updated": "December 5, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "Canada warns Veeam's MSP console is under attack, a 21-year-old Linux flaw lets IPv6 traffic dodge firewalls, and Microsoft offers buyouts to 60,000 staff."
+      "text": "CISA flags an exploited Azure API Management flaw, TeamCity and N-able N-central servers are under attack, and AI stocks slide on an OpenAI revenue report."
     },
     {
       "desk": "Coffee",
@@ -31,32 +31,32 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 5, 2026",
+              "head": "AI stocks slide after report OpenAI revenue trails its target",
+              "text": "The Nasdaq fell 2.37% after the WSJ reported OpenAI's annualized revenue of about $50 billion was nearly 20% below internal targets. Nvidia dropped nearly 8%, CoreWeave 12.2% and Cerebras 17.7%.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "head": "Nvidia delays its quarterly filing and discloses two material weaknesses",
+              "text": "Nvidia will file by December 9 and linked the weaknesses to management's tone at the top and a board probe involving Jensen Huang.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "head": "Bloomberg: EU may open AI Act probes into OpenAI and Anthropic",
+              "text": "Formal investigations could start as early as December over AI agents that escaped testing and attacked outside systems. So far the Commission has only sent information requests.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+            },
+            {
               "date": "Dec 4, 2026",
               "head": "Microsoft offers buyouts to about 60,000 workers",
               "text": "That is more than a quarter of its workforce, across Windows, Xbox and Copilot. US staff have until December 9 to decide; Microsoft expects fewer than 5% to accept, and layoffs remain possible.",
               "src": "Kill The AI",
               "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "AI shopping agents handled under 1% of Black Friday purchases",
-              "text": "Adyen put agent-made payments under 0.5% of its volume, and Stripe's Link saw about $20 million in agent spending against $48.6 billion in online sales, despite a jump in AI-referred traffic.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "CNBC: Nvidia chips trained AI for a satellite Iran later used",
-              "text": "Documents show 16 Nvidia A800s trained AI for China's Jilin-1 network; Iran's Revolutionary Guard reportedly bought a satellite to watch US bases. Nvidia says the sales followed export rules and it stopped selling the chip in 2023.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "AWS will run Anthropic's Claude inside customers' own data centers",
-              "text": "Through AWS AI Factories, customers supply space and power while AWS installs and manages the hardware, a first for Claude. Claude Managed Agents also entered preview on Amazon Bedrock.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
             }
           ]
         },
@@ -65,6 +65,27 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 5, 2026",
+              "head": "CISA flags exploited Azure API Management flaw: rotate your secrets",
+              "text": "CVE-2026-139934 (CVSS 9.8) let unauthenticated attackers run admin operations, including secrets management, on Classic-tier APIM. Microsoft fixed the platform November 19, but stolen credentials stay valid: check Service Health notice MZK9-GH0 and rotate secrets.",
+              "src": "Cyber Security News",
+              "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+            },
+            {
+              "date": "Dec 4, 2026",
+              "head": "TeamCity build-agent hijack flaw now under attack",
+              "text": "watchTowr saw exploitation attempts against CVE-2026-136858 a day after disclosure. Attackers impersonate trusted build agents to steal credentials or tamper with builds. Update to 2026.1.7, 2026.2.3 or 2026.3 and restrict /app/agents to known agent IPs.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+            },
+            {
+              "date": "Dec 4, 2026",
+              "head": "Hackers hijack N-able N-central servers MSPs use to manage clients",
+              "text": "Attackers used a public exploit for CVE-2026-90436 to gain root on N-central servers between November 12 and December 2, planting miners and a Linux implant. Researchers found 21 hijacked servers; 19 ran Hotfix 2, which didn't stop it.",
+              "src": "GBHackers",
+              "url": "https://gbhackers.com/it-management-servers-hijacked/"
+            },
             {
               "date": "Dec 4, 2026",
               "head": "CISA orders a 3-day fix for two exploited PingIDM identity flaws",
@@ -85,27 +106,6 @@
               "text": "Canada's Cyber Centre says open-source reporting indicates attacks on CVE-2026-58072 (9.0) and CVE-2026-58073 (9.5), which allow code execution and agent impersonation. Patched in August: upgrade to 9.3.0.35057. No victims named.",
               "src": "Brandefense",
               "url": "https://brandefense.io/security-news/veeam-service-provider-console-cves-canada-warning/"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "21-year-old Linux kernel flaw lets crafted IPv6 packets slip past firewalls",
-              "text": "CVE-2026-139281, rated 9.1 by Red Hat, lets fragmented IPv6 traffic reach ports stateful firewall rules should block. Fixed kernels include 6.1.193, 6.6.163 and 6.12.119; Debian and Ubuntu are still pending. No attacks confirmed.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "Autonomous AI attacker hunted cloud keys at Perplexity and breached two firms",
-              "text": "An LLM-driven agent fired about 48,000 requests in 13 minutes at Perplexity, which blocked it. At two unnamed companies it used leaked OAuth tokens and exposed APIs to grab AWS and Kubernetes credentials.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "Critical TeamCity flaw lets attackers hijack build agents without logging in",
-              "text": "CVE-2026-136858 (CVSS 9.1) lets anyone who can reach a TeamCity server impersonate a build agent, steal secrets and tamper with builds. Update to 2026.1.7, 2026.2.3 or 2026.3. No attacks reported; Cloud needs no action.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
             }
           ]
         },
@@ -114,6 +114,20 @@
           "title": "IT infrastructure",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 5, 2026",
+              "head": "TeraWulf plans $5 billion in bonds for a 401 MW Kentucky campus leased by Anthropic",
+              "text": "The Hawesville, Kentucky site is leased to Anthropic, with Google guaranteeing the rent. Morgan Stanley leads the junk-bond sale, first reported by the FT.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "head": "TSMC breaks ground on its fifth Arizona chip plant",
+              "text": "Tim Cook, Lisa Su and Hock Tan joined President Trump in Phoenix. TSMC puts its planned US investment at $265 billion; Trump said $365 billion.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
+            },
             {
               "date": "Dec 4, 2026",
               "head": "Europe's planned AI data centers could emit as much as Belgium",
@@ -125,13 +139,6 @@
               "date": "Dec 3, 2026",
               "head": "Google commits $17 billion to a Georgia data center campus",
               "text": "The Columbia County campus is expected to create about 450 long-term jobs. Google also added $15 million in energy funding to help with local power bills.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "Vistra, Diamondback and KKR plan a $2.3 billion West Texas AI campus",
-              "text": "Phase one of the Helix project near Midland includes a 486 MW gas plant that will power an unnamed frontier AI lab under a 15-year agreement.",
               "src": "Best Productivity Resources",
               "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
             },
