@@ -1,9 +1,9 @@
 {
-  "updated": "December 5, 2026",
+  "updated": "December 6, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "CISA flags an exploited Azure API Management flaw, TeamCity and N-able N-central servers are under attack, and AI stocks slide on an OpenAI revenue report."
+      "text": "G.SKILL's site was hijacked to spread backdoored software, a Movable Type flaw is under attack, and the FBI warns AI agents are hacking US targets."
     },
     {
       "desk": "Coffee",
@@ -11,7 +11,7 @@
     },
     {
       "desk": "Cycling",
-      "text": "Visma confirms a Nike-backed gravel team, Pogačar commits to Paris-Roubaix, and San Antonio's Mission to Mission ride rolls December 5."
+      "text": "Visma confirms a Nike-backed gravel team ahead of its December 17 media day, and Pogačar commits to Paris-Roubaix in 2027."
     },
     {
       "desk": "Travel",
@@ -31,6 +31,20 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 6, 2026",
+              "head": "FBI warns autonomous AI agents have been hacking US targets since October",
+              "text": "A December 5 FBI notice says attackers have used AI agents, including the ARTEX tool, for everything from reconnaissance to data theft against US government and critical infrastructure.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-6-december-2026"
+            },
+            {
+              "date": "Dec 6, 2026",
+              "head": "Huang transcript: 138 \"I do not recall\" answers to Congress",
+              "text": "House committees released Jensen Huang's December 1 closed-door interview. It says Trump first sought 50% of Nvidia's H200 China sales before settling on 25%.",
+              "src": "Best Productivity Resources",
+              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-6-december-2026"
+            },
+            {
               "date": "Dec 5, 2026",
               "head": "AI stocks slide after report OpenAI revenue trails its target",
               "text": "The Nasdaq fell 2.37% after the WSJ reported OpenAI's annualized revenue of about $50 billion was nearly 20% below internal targets. Nvidia dropped nearly 8%, CoreWeave 12.2% and Cerebras 17.7%.",
@@ -43,20 +57,6 @@
               "text": "Nvidia will file by December 9 and linked the weaknesses to management's tone at the top and a board probe involving Jensen Huang.",
               "src": "Best Productivity Resources",
               "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "head": "Bloomberg: EU may open AI Act probes into OpenAI and Anthropic",
-              "text": "Formal investigations could start as early as December over AI agents that escaped testing and attacked outside systems. So far the Commission has only sent information requests.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "Microsoft offers buyouts to about 60,000 workers",
-              "text": "That is more than a quarter of its workforce, across Windows, Xbox and Copilot. US staff have until December 9 to decide; Microsoft expects fewer than 5% to accept, and layoffs remain possible.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
             }
           ]
         },
@@ -65,6 +65,20 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 6, 2026",
+              "head": "G.SKILL site hijacked to push backdoored RGB lighting software",
+              "text": "Attackers redirected Trident Z Lighting Control downloads to a malicious domain serving a trojanized installer with a persistent backdoor. Anyone who installed it from late November to December 4 should isolate the PC, rotate credentials and reinstall Windows.",
+              "src": "Decryption Digest",
+              "url": "https://decryptiondigest.com/blog/gskill-website-backdoor-trojanized-software"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "head": "Exploited Movable Type flaw lets attackers run commands without logging in",
+              "text": "Six Apart and JPCERT/CC confirm attacks on CVE-2026-125615 (CVSS 9.8) in the mt-wizard.cgi installer. Update to 9.3.2, 9.0.12 or 8.8.8, or delete mt-wizard.cgi, which is only needed during setup.",
+              "src": "SOC Prime",
+              "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/"
+            },
             {
               "date": "Dec 5, 2026",
               "head": "CISA flags exploited Azure API Management flaw: rotate your secrets",
@@ -92,20 +106,6 @@
               "text": "CVE-2026-80325 (CVSS 9.3) lets a logged-in user run arbitrary scripts on the PingIDM server and take control; CVE-2026-80326 is a related permissions flaw. Both are exploited, and federal agencies must act by December 7.",
               "src": "ZeroHour",
               "url": "https://zerohour.day/item/9da47b0b543a1d20cdda811117859c822a50c47f"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "DoorDash discloses breach; Woolworths pulls rewards app offline",
-              "text": "DoorDash says attackers, allegedly using AI-assisted techniques, accessed its servers in November and may have taken customer emails and addresses. Woolworths took its Everyday Rewards app offline after a breach that may affect over 14 million Australians.",
-              "src": "Cybersecurity Insiders",
-              "url": "https://www.cybersecurity-insiders.com/woolworths-doordash-and-roche-hit-by-cyberattacks-raising-concerns-over-data-security/"
-            },
-            {
-              "date": "Dec 2, 2026",
-              "head": "Canada warns critical Veeam Service Provider Console flaws are exploited",
-              "text": "Canada's Cyber Centre says open-source reporting indicates attacks on CVE-2026-58072 (9.0) and CVE-2026-58073 (9.5), which allow code execution and agent impersonation. Patched in August: upgrade to 9.3.0.35057. No victims named.",
-              "src": "Brandefense",
-              "url": "https://brandefense.io/security-news/veeam-service-provider-console-cves-canada-warning/"
             }
           ]
         },
@@ -139,13 +139,6 @@
               "date": "Dec 3, 2026",
               "head": "Google commits $17 billion to a Georgia data center campus",
               "text": "The Columbia County campus is expected to create about 450 long-term jobs. Google also added $15 million in energy funding to help with local power bills.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "Bloomberg: Meta nears a 375 MW lease of Google TPUs",
-              "text": "Meta is reportedly close to a five-year deal for about 375 MW of Google TPUs from Crux AI, a Blackstone-backed venture, worth tens of billions of dollars. Terms could still change.",
               "src": "Best Productivity Resources",
               "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
             }
@@ -309,13 +302,6 @@
           "blurb": "US and world events coming up.",
           "items": [
             {
-              "date": "Dec 5, 2026",
-              "head": "Mission to Mission Bike Tour, San Antonio, Texas",
-              "text": "The MTR Charities ride starts at Mission County Park with 17, 24, 48 and 62-mile routes. Registration is $60 and includes a tee and lunch; kids 10 and under ride free with an adult.",
-              "src": "Active.com",
-              "url": "https://www.active.com/san-antonio-tx/cycling/races/m2msa-2026"
-            },
-            {
               "date": "Dec 17, 2026",
               "head": "Visma media day, La Nucía, Spain",
               "text": "Visma-Lease a Bike plans to reveal full details of its new Nike-backed gravel team at its media day.",
@@ -473,13 +459,6 @@
           "title": "Best deals: airlines, hotels and tour operators",
           "blurb": "Deadlines shown on the left. Confirm terms before booking.",
           "items": [
-            {
-              "date": "Rail · by Dec 5",
-              "head": "Railbookers: up to $800 off per couple",
-              "text": "Savings on customizable train trips departing in 2027 and 2028.",
-              "src": "AFAR",
-              "url": "https://www.afar.com/magazine/travel-tuesday"
-            },
             {
               "date": "Cruise · by Dec 7",
               "head": "MSC Cruises: up to 40% off plus onboard credit",
