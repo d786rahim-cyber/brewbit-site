@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "G.SKILL's site was hijacked to spread backdoored software, a Movable Type flaw is under attack, and the FBI warns AI agents are hacking US targets."
+      "text": "An Exchange Server zero-day is under attack with no patch, LG Energy Solution halts every plant after a cyberattack, and Principal Financial restores systems."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 7, 2026",
+              "head": "Exchange Server zero-day under attack with no patch yet",
+              "text": "CVE-2026-145693 (CVSS 9.3) lets a crafted email run scripts in Outlook Web Access to read or send mail as the user. Microsoft confirms attacks. Its emergency mitigation service applies a fix; Exchange 2016 and 2019 stay vulnerable. Exchange Online is unaffected.",
+              "src": "SecurityOnline",
+              "url": "https://securityonline.info/exchange-server-zero-day-cve-2026-145693/"
+            },
+            {
               "date": "Dec 6, 2026",
               "head": "Principal Financial confirms cyberattack behind multi-day outage",
               "text": "The retirement and benefits provider spotted suspicious activity late December 2 and took its website, customer portals, app and call centers offline. Systems are returning in stages; no impact on customer data has been found so far.",
@@ -73,11 +80,11 @@
               "url": "https://techbytes.app/posts/principal-financial-group-cyberattack-forces-systems-offline/"
             },
             {
-              "date": "Dec 6, 2026",
-              "head": "LG Energy Solution shuts down global IT systems after a cyberattack",
-              "text": "The EV battery maker confirmed an external attack and powered down systems in Korea and overseas, with plants in China, Poland and Michigan. Ransomware is suspected but unconfirmed, and there is no restoration timeline.",
-              "src": "BreachNews",
-              "url": "https://breachnews.com/cyber-attacks/lg-energy-solution-cyberattack/"
+              "date": "Dec 7, 2026",
+              "head": "LG Energy Solution halts production at every plant after a cyberattack",
+              "text": "A regulatory filing says the battery maker shut down its networks on December 6 and stopped output at all sites in Korea and abroad. It will restart plant by plant after security checks, with no date set and no claim of responsibility.",
+              "src": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261207104035914"
             },
             {
               "date": "Dec 6, 2026",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-139934 (CVSS 9.8) let unauthenticated attackers run admin operations, including secrets management, on Classic-tier APIM. Microsoft fixed the platform November 19, but stolen credentials stay valid: check Service Health notice MZK9-GH0 and rotate secrets.",
               "src": "Cyber Security News",
               "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "TeamCity build-agent hijack flaw now under attack",
-              "text": "watchTowr saw exploitation attempts against CVE-2026-136858 a day after disclosure. Attackers impersonate trusted build agents to steal credentials or tamper with builds. Update to 2026.1.7, 2026.2.3 or 2026.3 and restrict /app/agents to known agent IPs.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
             }
           ]
         },
