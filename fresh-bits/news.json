@@ -1,17 +1,17 @@
 {
-  "updated": "December 6, 2026",
+  "updated": "December 7, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "An Exchange Server zero-day is under attack with no patch, LG Energy Solution halts every plant after a cyberattack, and Principal Financial restores systems."
+      "text": "An Exchange Server zero-day is under attack with no patch, TeamViewer fixes a max-severity takeover flaw, and LG Energy Solution halts every plant."
     },
     {
       "desk": "Coffee",
-      "text": "India's crop forecast falls 6.8%, Starbucks preps a possible Japan sale, and World of Coffee Dubai opens the 2027 event season."
+      "text": "Julius Meinl makes its biggest acquisition, the EU clears Lavazza's vending takeover, and India's crop forecast falls 6.8%."
     },
     {
       "desk": "Cycling",
-      "text": "Visma confirms a Nike-backed gravel team ahead of its December 17 media day, and Pogačar commits to Paris-Roubaix in 2027."
+      "text": "Colnago unveils McNulty's world champion bike, the Cyclocross World Cup eyes a US return, and Glasgow hosts the next round December 13."
     },
     {
       "desk": "Travel",
@@ -73,6 +73,13 @@
               "url": "https://securityonline.info/exchange-server-zero-day-cve-2026-145693/"
             },
             {
+              "date": "Dec 7, 2026",
+              "head": "TeamViewer patches a max-severity flaw that lets attackers take over clients",
+              "text": "CVE-2026-125690 lets unauthenticated attackers run code on TeamViewer Remote, Tensor and ONE devices with no user action. No attacks are known. Install the latest release, or stop TeamViewer services until you can.",
+              "src": "Tech Bytes",
+              "url": "https://techbytes.app/posts/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+            },
+            {
               "date": "Dec 6, 2026",
               "head": "Principal Financial confirms cyberattack behind multi-day outage",
               "text": "The retirement and benefits provider spotted suspicious activity late December 2 and took its website, customer portals, app and call centers offline. Systems are returning in stages; no impact on customer data has been found so far.",
@@ -99,13 +106,6 @@
               "text": "Six Apart and JPCERT/CC confirm attacks on CVE-2026-125615 (CVSS 9.8) in the mt-wizard.cgi installer. Update to 9.3.2, 9.0.12 or 8.8.8, or delete mt-wizard.cgi, which is only needed during setup.",
               "src": "SOC Prime",
               "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "head": "CISA flags exploited Azure API Management flaw: rotate your secrets",
-              "text": "CVE-2026-139934 (CVSS 9.8) let unauthenticated attackers run admin operations, including secrets management, on Classic-tier APIM. Microsoft fixed the platform November 19, but stolen credentials stay valid: check Service Health notice MZK9-GH0 and rotate secrets.",
-              "src": "Cyber Security News",
-              "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
             }
           ]
         },
@@ -159,25 +159,25 @@
           "blurb": "Prices, companies and rules that shape the cup.",
           "items": [
             {
+              "date": "Dec 4, 2026",
+              "head": "Julius Meinl makes its largest acquisition, buying two Italian coffee firms",
+              "text": "The Austrian roaster bought hospitality roaster Daroma and capsule specialist Neronobile from Mindful Capital Partners, adding about 1.5 million kilograms of annual coffee volume.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
+            },
+            {
+              "date": "Dec 4, 2026",
+              "head": "EU clears Lavazza's takeover of vending operator IVS Group",
+              "text": "The European Commission found no competition concerns in Lavazza taking sole control of the Luxembourg-based vending machine operator. Lavazza had held a 49% stake since 2024.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
+            },
+            {
               "date": "Nov 30, 2026",
               "head": "India's coffee crop forecast to fall 6.8% as arabica drops",
               "text": "A USDA report forecasts 6.17 million bags for 2026/27, with arabica down nearly 20% after a summer rain deficit. Pesticide residues led to about 75 rejected shipments, mostly in Italy and Switzerland.",
               "src": "Daily Coffee News",
               "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines"
-            },
-            {
-              "date": "Nov 27, 2026",
-              "head": "Starbucks hires banks to prepare a possible sale of Starbucks Japan",
-              "text": "Bloomberg reports Starbucks has hired Citigroup and Morgan Stanley. A Starbucks spokesperson said the company regularly reviews its business structure and called Japan a strong business.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/"
-            },
-            {
-              "date": "Nov 27, 2026",
-              "head": "Honduras farm wins top Ernesto Illy coffee award",
-              "text": "Finca Piedra Parada won Best of the Best at the 11th Ernesto Illy International Coffee Awards, with 27 finalists from nine countries. A Colombian cooperative grower won Coffee Lovers' Choice.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/27/weekly-coffee-news-coffee-barometer-germany-the-lefty-pourover/"
             }
           ]
         },
@@ -274,25 +274,25 @@
           "blurb": "The stories riders are talking about.",
           "items": [
             {
+              "date": "Dec 6, 2026",
+              "head": "Colnago unveils Brandon McNulty's world champion bike for 2027",
+              "text": "The Y1Rs special edition marks his Montréal win, the first US elite men's road title since 1993, with a maple leaf and Arizona flag on the fork. Customers can buy it; pricing isn't set.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/colnago-unveils-brandon-mcnultys-world-champion-y1rs-for-2027/"
+            },
+            {
+              "date": "Dec 6, 2026",
+              "head": "Cyclocross World Cup may return to the US, says Flanders Classics",
+              "text": "CEO Tomas Van Den Spiegel said talks with American parties are at an early stage and he won't rule it out, though Flanders Classics isn't actively pursuing a US race. The last US round was Waterloo in 2023.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/never-say-never-flanders-classics-refuse-to-rule-out-cyclocross-world-cup-return-to-the-united-states/"
+            },
+            {
               "date": "Nov 30, 2026",
               "head": "Visma confirms a Nike-backed gravel team for 2027",
               "text": "Richard Plugge told Domestique a gravel squad with Nike involvement will form, with details due December 17. Reports say it would focus on North American Life Time races like Unbound and Leadville; the name is unconfirmed.",
               "src": "Domestique",
               "url": "https://www.domestiquecycling.com/en/news/nike-expands-cycling-comeback-as-plugge-confirms-plans-for-new-visma-gravel-team/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Ben O'Connor hit by a hit-and-run driver while training in Andorra",
-              "text": "O'Connor was struck on the La Comella climb and the driver left. He posted a description of a silver Renault Mégane with French plates. He has not said whether he was hurt.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/youre-a-true-coward-ben-oconnor-hits-out-at-driver-after-hit-and-run-in-andorra/"
-            },
-            {
-              "date": "Nov 28, 2026",
-              "head": "Pogačar confirms he'll return to Paris-Roubaix in 2027",
-              "text": "Speaking at the Vélo d'Or ceremony, Pogačar said he'll keep coming back even if he never wins. Roubaix is the only Monument he hasn't won, and he says he's back to normal training.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/tadej-pogacar-confirms-paris-roubaix-return-for-2027-i-will-keep-coming-back/"
             }
           ]
         },
@@ -301,6 +301,13 @@
           "title": "Ride and race calendar",
           "blurb": "US and world events coming up.",
           "items": [
+            {
+              "date": "Dec 13, 2026",
+              "head": "Cyclocross World Cup, Glasgow",
+              "text": "The next round of the 2026-27 UCI Cyclocross World Cup, after the season opened in Ostrava on November 27.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/never-say-never-flanders-classics-refuse-to-rule-out-cyclocross-world-cup-return-to-the-united-states/"
+            },
             {
               "date": "Dec 17, 2026",
               "head": "Visma media day, La Nucía, Spain",
