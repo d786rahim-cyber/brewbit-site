@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "CISA sets a December 10 deadline for the unpatched Exchange zero-day, HashiCorp is reportedly hit by a supply-chain attack, and Nestlé faces an $80 million ransom demand."
+      "text": "HashiCorp confirms a CI breach and pauses releases, Munich Re takes systems offline after cyberattacks, and CISA sets a December 10 deadline for the unpatched Exchange zero-day."
     },
     {
       "desk": "Coffee",
@@ -67,17 +67,24 @@
           "items": [
             {
               "date": "Dec 8, 2026",
+              "head": "HashiCorp confirms CI breach and pauses new software releases",
+              "text": "Attackers used two GitHub bot accounts to plant credential-stealing code in 12 repositories, possibly exposing signing keys. HashiCorp found no compromised releases yet; it advises avoiding automated upgrades, pinning Terraform dependencies and reviewing logs.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "Munich Re took internet-facing systems offline after cyberattacks",
+              "text": "The world's largest reinsurer says attacks hit several group entities last week. A controlled restart began December 7, but full recovery may take considerable time. It is still checking whether data was stolen.",
+              "src": "The Record",
+              "url": "https://therecord.media/munich-re-cyber-insurance-offline"
+            },
+            {
+              "date": "Dec 8, 2026",
               "head": "CISA orders a December 10 fix for the exploited Exchange zero-day",
               "text": "There is still no patch for CVE-2026-145693. Exchange SE servers get Microsoft's emergency mitigation automatically; others can use the on-premises mitigation tool. It doesn't protect OWA opened in Internet Explorer or Edge IE mode.",
               "src": "BleepingComputer",
               "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "Report: HashiCorp hit by a GitHub supply-chain attack",
-              "text": "SlowMist says two compromised GitHub bot accounts and malicious CI/CD workflows touched 12 repositories, possibly exposing signing keys and cloud credentials. HashiCorp hasn't confirmed it. SlowMist advises pinning Terraform and Vault to versions released before December 5.",
-              "src": "KuCoin News",
-              "url": "https://kucoin.com/news/flash/slowmist-reports-hashicorp-supply-chain-attack-sensitive-credentials-possibly-stolen"
             },
             {
               "date": "Dec 8, 2026",
@@ -99,13 +106,6 @@
               "text": "All seven restarted sites are in the US, including Michigan and partner plants with GM, Honda and Hyundai; Korea, China and Poland remain offline. Ransomware is suspected but unconfirmed, and no data theft has been found so far.",
               "src": "Political.org",
               "url": "https://political.org/2026/12/07/lg-energy-solution-restarts-7-of-15-plants-after-cyberattack-halted-global-battery-production/"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "head": "Principal Financial confirms cyberattack behind multi-day outage",
-              "text": "The retirement and benefits provider spotted suspicious activity late December 2 and took its website, customer portals, app and call centers offline. Systems are returning in stages; no impact on customer data has been found so far.",
-              "src": "Tech Bytes",
-              "url": "https://techbytes.app/posts/principal-financial-group-cyberattack-forces-systems-offline/"
             }
           ]
         },
