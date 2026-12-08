@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "HashiCorp confirms a CI breach and pauses releases, cloud provider Latitude.sh shuts down VMs after a security incident, and Munich Re takes systems offline after cyberattacks."
+      "text": "Patch Tuesday leaves the exploited Exchange zero-day unfixed, a supply-chain attack hits WordPress plugins with 225,000 installs, and HashiCorp confirms a CI breach and pauses releases."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 8, 2026",
+              "head": "ExtendThemes supply-chain attack creates rogue WordPress admins",
+              "text": "Attackers abused the notice feeds of eight ExtendThemes plugins, about 225,000 installs, to add admin accounts and a fake \"WP Object Cache Extension\" plugin. Exploitation is confirmed in Kubio AI Page Builder; WordPress.org removed all eight plugins.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "December Patch Tuesday fixes 1,329 flaws but not the Exchange zero-day",
+              "text": "Exploited Exchange flaw CVE-2026-145693 still has no patch, so keep Microsoft's mitigation in place. Two of this month's fixes were publicly disclosed early: a Windows Narrator lock-screen bypass and an Entra Connect privilege escalation.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+            },
+            {
+              "date": "Dec 8, 2026",
               "head": "Cloud provider Latitude.sh shuts down VMs after a security incident",
               "text": "Its management API, dashboard, CLI and Terraform provider went offline, and VM access is suspended; running bare metal stays up. Customers should change root passwords, review SSH keys and rotate secrets stored on servers.",
               "src": "The Hacker News",
@@ -88,24 +102,10 @@
             },
             {
               "date": "Dec 8, 2026",
-              "head": "CISA orders a December 10 fix for the exploited Exchange zero-day",
-              "text": "There is still no patch for CVE-2026-145693. Exchange SE servers get Microsoft's emergency mitigation automatically; others can use the on-premises mitigation tool. It doesn't protect OWA opened in Internet Explorer or Edge IE mode.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
-            },
-            {
-              "date": "Dec 8, 2026",
               "head": "Nestlé investigates a cyber incident after an $80 million ransom demand",
               "text": "The Emperador group claims hundreds of thousands of internal documents and set a deadline around December 26. Nestlé says it is investigating with outside specialists and has seen no operational impact so far. The claims are unverified.",
               "src": "GazeWire",
               "url": "https://gazewire.com/technology-innovation/cybersecurity/nestl%C3%A9-investigates-cyber-breach-as-emperador-group-demands-80-million-ransom"
-            },
-            {
-              "date": "Dec 7, 2026",
-              "head": "TeamViewer patches a max-severity flaw that lets attackers take over clients",
-              "text": "CVE-2026-125690 lets unauthenticated attackers run code on TeamViewer Remote, Tensor and ONE devices with no user action. No attacks are known. Install the latest release, or stop TeamViewer services until you can.",
-              "src": "Tech Bytes",
-              "url": "https://techbytes.app/posts/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
             }
           ]
         },
