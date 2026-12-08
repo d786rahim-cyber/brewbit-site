@@ -1,9 +1,9 @@
 {
-  "updated": "December 7, 2026",
+  "updated": "December 8, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "An Exchange Server zero-day is under attack with no patch, TeamViewer fixes a max-severity takeover flaw, and LG Energy Solution halts every plant."
+      "text": "CISA sets a December 10 deadline for the unpatched Exchange zero-day, HashiCorp is reportedly hit by a supply-chain attack, and Nestlé faces an $80 million ransom demand."
     },
     {
       "desk": "Coffee",
@@ -15,7 +15,7 @@
     },
     {
       "desk": "Travel",
-      "text": "TSA beat its Thanksgiving forecast, 50 new routes launch this month, and rail and cruise sales run into mid-December."
+      "text": "TSA beat its Thanksgiving forecast, 50 new routes launch this month, and hotel points deals from Hyatt, IHG and Wyndham run into the new year."
     }
   ],
   "desks": [
@@ -31,6 +31,20 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 8, 2026",
+              "head": "DatologyAI raises $100 million at a $1 billion valuation",
+              "text": "Bain Capital Ventures and New Enterprise Associates co-led the Series B. DatologyAI helps organizations prepare training data for custom AI models.",
+              "src": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "Cohere releases open speech-recognition models in 14 languages",
+              "text": "Transcribe 2 and Nano ship under the Apache 2.0 license. Cohere reports a 4.39% word error rate for Transcribe 2 across seven English test sets.",
+              "src": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+            },
+            {
               "date": "Dec 6, 2026",
               "head": "FBI warns autonomous AI agents have been hacking US targets since October",
               "text": "A December 5 FBI notice says attackers have used AI agents, including the ARTEX tool, for everything from reconnaissance to data theft against US government and critical infrastructure.",
@@ -43,20 +57,6 @@
               "text": "House committees released Jensen Huang's December 1 closed-door interview. It says Trump first sought 50% of Nvidia's H200 China sales before settling on 25%.",
               "src": "Best Productivity Resources",
               "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-6-december-2026"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "head": "AI stocks slide after report OpenAI revenue trails its target",
-              "text": "The Nasdaq fell 2.37% after the WSJ reported OpenAI's annualized revenue of about $50 billion was nearly 20% below internal targets. Nvidia dropped nearly 8%, CoreWeave 12.2% and Cerebras 17.7%.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "head": "Nvidia delays its quarterly filing and discloses two material weaknesses",
-              "text": "Nvidia will file by December 9 and linked the weaknesses to management's tone at the top and a board probe involving Jensen Huang.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
             }
           ]
         },
@@ -66,11 +66,25 @@
           "blurb": "",
           "items": [
             {
-              "date": "Dec 7, 2026",
-              "head": "Exchange Server zero-day under attack with no patch yet",
-              "text": "CVE-2026-145693 (CVSS 9.3) lets a crafted email run scripts in Outlook Web Access to read or send mail as the user. Microsoft confirms attacks. Its emergency mitigation service applies a fix; Exchange 2016 and 2019 stay vulnerable. Exchange Online is unaffected.",
-              "src": "SecurityOnline",
-              "url": "https://securityonline.info/exchange-server-zero-day-cve-2026-145693/"
+              "date": "Dec 8, 2026",
+              "head": "CISA orders a December 10 fix for the exploited Exchange zero-day",
+              "text": "There is still no patch for CVE-2026-145693. Exchange SE servers get Microsoft's emergency mitigation automatically; others can use the on-premises mitigation tool. It doesn't protect OWA opened in Internet Explorer or Edge IE mode.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "Report: HashiCorp hit by a GitHub supply-chain attack",
+              "text": "SlowMist says two compromised GitHub bot accounts and malicious CI/CD workflows touched 12 repositories, possibly exposing signing keys and cloud credentials. HashiCorp hasn't confirmed it. SlowMist advises pinning Terraform and Vault to versions released before December 5.",
+              "src": "KuCoin News",
+              "url": "https://kucoin.com/news/flash/slowmist-reports-hashicorp-supply-chain-attack-sensitive-credentials-possibly-stolen"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "Nestlé investigates a cyber incident after an $80 million ransom demand",
+              "text": "The Emperador group claims hundreds of thousands of internal documents and set a deadline around December 26. Nestlé says it is investigating with outside specialists and has seen no operational impact so far. The claims are unverified.",
+              "src": "GazeWire",
+              "url": "https://gazewire.com/technology-innovation/cybersecurity/nestl%C3%A9-investigates-cyber-breach-as-emperador-group-demands-80-million-ransom"
             },
             {
               "date": "Dec 7, 2026",
@@ -78,13 +92,6 @@
               "text": "CVE-2026-125690 lets unauthenticated attackers run code on TeamViewer Remote, Tensor and ONE devices with no user action. No attacks are known. Install the latest release, or stop TeamViewer services until you can.",
               "src": "Tech Bytes",
               "url": "https://techbytes.app/posts/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "head": "Principal Financial confirms cyberattack behind multi-day outage",
-              "text": "The retirement and benefits provider spotted suspicious activity late December 2 and took its website, customer portals, app and call centers offline. Systems are returning in stages; no impact on customer data has been found so far.",
-              "src": "Tech Bytes",
-              "url": "https://techbytes.app/posts/principal-financial-group-cyberattack-forces-systems-offline/"
             },
             {
               "date": "Dec 7, 2026",
@@ -95,17 +102,10 @@
             },
             {
               "date": "Dec 6, 2026",
-              "head": "G.SKILL site hijacked to push backdoored RGB lighting software",
-              "text": "Attackers redirected Trident Z Lighting Control downloads to a malicious domain serving a trojanized installer with a persistent backdoor. Anyone who installed it from late November to December 4 should isolate the PC, rotate credentials and reinstall Windows.",
-              "src": "Decryption Digest",
-              "url": "https://decryptiondigest.com/blog/gskill-website-backdoor-trojanized-software"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "head": "Exploited Movable Type flaw lets attackers run commands without logging in",
-              "text": "Six Apart and JPCERT/CC confirm attacks on CVE-2026-125615 (CVSS 9.8) in the mt-wizard.cgi installer. Update to 9.3.2, 9.0.12 or 8.8.8, or delete mt-wizard.cgi, which is only needed during setup.",
-              "src": "SOC Prime",
-              "url": "https://socprime.com/blog/cve-2026-125615-critical-movable-type-rce-vulnerability-exploited-in-the-wild/"
+              "head": "Principal Financial confirms cyberattack behind multi-day outage",
+              "text": "The retirement and benefits provider spotted suspicious activity late December 2 and took its website, customer portals, app and call centers offline. Systems are returning in stages; no impact on customer data has been found so far.",
+              "src": "Tech Bytes",
+              "url": "https://techbytes.app/posts/principal-financial-group-cyberattack-forces-systems-offline/"
             }
           ]
         },
@@ -114,6 +114,13 @@
           "title": "IT infrastructure",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 8, 2026",
+              "head": "China Telecom opens a Hong Kong AI data center planned at over 100 MW",
+              "text": "It is the carrier's first large self-built AI data center outside mainland China, launched alongside new international AI services.",
+              "src": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+            },
             {
               "date": "Dec 5, 2026",
               "head": "TeraWulf plans $5 billion in bonds for a 401 MW Kentucky campus leased by Anthropic",
@@ -134,13 +141,6 @@
               "text": "An analysis of nearly 2,900 sites in 32 countries estimates emissions could rise from about 17 million to 116 million tonnes a year if roughly 800 planned sites run at full capacity.",
               "src": "Kill The AI",
               "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
-            },
-            {
-              "date": "Dec 3, 2026",
-              "head": "Google commits $17 billion to a Georgia data center campus",
-              "text": "The Columbia County campus is expected to create about 450 long-term jobs. Google also added $15 million in energy funding to help with local power bills.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026"
             }
           ]
         }
@@ -467,25 +467,11 @@
           "blurb": "Deadlines shown on the left. Confirm terms before booking.",
           "items": [
             {
-              "date": "Cruise · by Dec 7",
-              "head": "MSC Cruises: up to 40% off plus onboard credit",
-              "text": "Includes up to $1,000 onboard credit, balcony upgrades and kids-sail-free offers.",
-              "src": "AFAR",
-              "url": "https://www.afar.com/magazine/travel-tuesday"
-            },
-            {
-              "date": "Hotel · by Dec 8",
-              "head": "Outrigger: up to 45% off beach resorts",
-              "text": "Use code CYBER26 when booking.",
-              "src": "AFAR",
-              "url": "https://www.afar.com/magazine/travel-tuesday"
-            },
-            {
-              "date": "Hotel · by Dec 8",
-              "head": "Hyatt: 25% off stays through April 30",
-              "text": "Cyber sale rate for stays through April 30, 2027.",
-              "src": "AFAR",
-              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
+              "date": "Hotel · by Dec 15",
+              "head": "World of Hyatt: 3,000 bonus points per three nights",
+              "text": "Earn up to 36,000 points; stays must be completed by December 15.",
+              "src": "The Points Guy",
+              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
             },
             {
               "date": "Rail · by Dec 15",
@@ -502,11 +488,32 @@
               "url": "https://www.afar.com/magazine/travel-tuesday"
             },
             {
+              "date": "Airline · by Dec 31",
+              "head": "Flying Blue: Promo Rewards award fares",
+              "text": "Discounted Air France-KLM award fares booked by December 31 for travel through May 2027.",
+              "src": "The Points Guy",
+              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
+            },
+            {
+              "date": "Hotel · by Dec 31",
+              "head": "IHG One Rewards: 5,000 points per two nights",
+              "text": "Bonus at select IHG brands for stays by December 31.",
+              "src": "The Points Guy",
+              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
+            },
+            {
               "date": "Hotel · Oct 15–Dec 31",
               "head": "Hilton: up to 3,000 bonus points per stay",
               "text": "3,000 points at resort and upscale hotels, 1,000 elsewhere, on cash or points stays. Register before your first stay.",
               "src": "Head for Points",
               "url": "https://www.headforpoints.com/2026/10/07/best-hotel-promos-october-2026/"
+            },
+            {
+              "date": "Hotel · by Jan 15",
+              "head": "Wyndham Rewards: up to 25,000 bonus points",
+              "text": "Book by January 15, 2027.",
+              "src": "The Points Guy",
+              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
             }
           ],
           "style": "list"
