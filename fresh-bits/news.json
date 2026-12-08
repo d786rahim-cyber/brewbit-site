@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "HashiCorp confirms a CI breach and pauses releases, Munich Re takes systems offline after cyberattacks, and CISA sets a December 10 deadline for the unpatched Exchange zero-day."
+      "text": "HashiCorp confirms a CI breach and pauses releases, cloud provider Latitude.sh shuts down VMs after a security incident, and Munich Re takes systems offline after cyberattacks."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 8, 2026",
+              "head": "Cloud provider Latitude.sh shuts down VMs after a security incident",
+              "text": "Its management API, dashboard, CLI and Terraform provider went offline, and VM access is suspended; running bare metal stays up. Customers should change root passwords, review SSH keys and rotate secrets stored on servers.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+            },
+            {
+              "date": "Dec 8, 2026",
               "head": "HashiCorp confirms CI breach and pauses new software releases",
               "text": "Attackers used two GitHub bot accounts to plant credential-stealing code in 12 repositories, possibly exposing signing keys. HashiCorp found no compromised releases yet; it advises avoiding automated upgrades, pinning Terraform dependencies and reviewing logs.",
               "src": "SecurityWeek",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-125690 lets unauthenticated attackers run code on TeamViewer Remote, Tensor and ONE devices with no user action. No attacks are known. Install the latest release, or stop TeamViewer services until you can.",
               "src": "Tech Bytes",
               "url": "https://techbytes.app/posts/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-            },
-            {
-              "date": "Dec 7, 2026",
-              "head": "LG Energy Solution restarts 7 of 15 plants after cyberattack",
-              "text": "All seven restarted sites are in the US, including Michigan and partner plants with GM, Honda and Hyundai; Korea, China and Poland remain offline. Ransomware is suspected but unconfirmed, and no data theft has been found so far.",
-              "src": "Political.org",
-              "url": "https://political.org/2026/12/07/lg-energy-solution-restarts-7-of-15-plants-after-cyberattack-halted-global-battery-production/"
             }
           ]
         },
