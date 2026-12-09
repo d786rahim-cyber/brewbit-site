@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 8, 2026",
+              "head": "Ivanti fixes a CVSS 10 remote code flaw in IT Service Management",
+              "text": "CVE-2026-126124 lets attackers run code without logging in. Cloud customers were auto-updated; on-prem versions 2025.3 through 2026.2 need the November 2026 Security Patches. Ivanti says it knows of no exploitation.",
+              "src": "SecurityOnline",
+              "url": "https://securityonline.info/ivanti-itsm-rce-vulnerability-cve-2026-126124/"
+            },
+            {
+              "date": "Dec 8, 2026",
               "head": "ExtendThemes supply-chain attack creates rogue WordPress admins",
               "text": "Attackers abused the notice feeds of eight ExtendThemes plugins, about 225,000 installs, to add admin accounts and a fake \"WP Object Cache Extension\" plugin. Exploitation is confirmed in Kubio AI Page Builder; WordPress.org removed all eight plugins.",
               "src": "BleepingComputer",
@@ -99,13 +106,6 @@
               "text": "The world's largest reinsurer says attacks hit several group entities last week. A controlled restart began December 7, but full recovery may take considerable time. It is still checking whether data was stolen.",
               "src": "The Record",
               "url": "https://therecord.media/munich-re-cyber-insurance-offline"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "Nestlé investigates a cyber incident after an $80 million ransom demand",
-              "text": "The Emperador group claims hundreds of thousands of internal documents and set a deadline around December 26. Nestlé says it is investigating with outside specialists and has seen no operational impact so far. The claims are unverified.",
-              "src": "GazeWire",
-              "url": "https://gazewire.com/technology-innovation/cybersecurity/nestl%C3%A9-investigates-cyber-breach-as-emperador-group-demands-80-million-ransom"
             }
           ]
         },
