@@ -80,18 +80,18 @@
               "url": "https://abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
             },
             {
+              "date": "Dec 9, 2026",
+              "head": "Hackers probe Ivanti ITSM a day after its CVSS 10 flaw surfaced",
+              "text": "Previdian's honeypots caught attempts to run PowerShell commands, possibly targeting CVE-2026-126124 or two older 9.8 flaws. Exploitation isn't confirmed. Patch to ITSM 2026.3.1.3 or apply the November 2026 on-prem update.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+            },
+            {
               "date": "Dec 8, 2026",
               "head": "State Department investigates a breach of its SHIFTS payments system",
               "text": "SHIFTS processes payments to foreign companies serving overseas personnel. A spokesperson says the department \"proactively protected sensitive information\" and is using a workaround while it patches. It hasn't named the flaw or the attackers.",
               "src": "Federal News Network",
               "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "Ivanti fixes a CVSS 10 remote code flaw in IT Service Management",
-              "text": "CVE-2026-126124 lets attackers run code without logging in. Cloud customers were auto-updated; on-prem versions 2025.3 through 2026.2 need the November 2026 Security Patches. Ivanti says it knows of no exploitation.",
-              "src": "SecurityOnline",
-              "url": "https://securityonline.info/ivanti-itsm-rce-vulnerability-cve-2026-126124/"
             },
             {
               "date": "Dec 8, 2026",
