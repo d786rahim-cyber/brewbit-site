@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "An exploited ASP.NET flaw called NemesIIS puts unpatched IIS and Exchange servers at risk, cyberattacks knock Woolworths' online shopping offline, and a16z expects US data center capacity to at least double by 2028."
+      "text": "Exploited flaws in Microsoft's IIS (NemesIIS) and F5 BIG-IP need patching now, cyberattacks knock Woolworths' online shopping offline, and a16z expects US data center capacity to at least double by 2028."
     },
     {
       "desk": "Coffee",
@@ -74,6 +74,13 @@
             },
             {
               "date": "Dec 9, 2026",
+              "head": "F5 BIG-IP APM flaw exploited; CISA sets a December 12 deadline",
+              "text": "CVE-2026-145717 (CVSS 9.8) lets unauthenticated attackers run code when APM uses a VDI profile. F5 says it has been exploited, and CISA added it to KEV. Install F5's December hotfix builds or its iRule mitigation.",
+              "src": "Pasquale Pillitteri",
+              "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
+            },
+            {
+              "date": "Dec 9, 2026",
               "head": "Woolworths shuts online shopping after a second cyberattack in days",
               "text": "Australia's biggest grocer has no timeframe to restore online services; JP Morgan says 11 IT systems are offline or manual. Separately, Australia Post confirmed a breach affecting over 5 million customers and 300,000 staff.",
               "src": "ABC News",
@@ -92,13 +99,6 @@
               "text": "SHIFTS processes payments to foreign companies serving overseas personnel. A spokesperson says the department \"proactively protected sensitive information\" and is using a workaround while it patches. It hasn't named the flaw or the attackers.",
               "src": "Federal News Network",
               "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "ExtendThemes supply-chain attack creates rogue WordPress admins",
-              "text": "Attackers abused the notice feeds of eight ExtendThemes plugins, about 225,000 installs, to add admin accounts and a fake \"WP Object Cache Extension\" plugin. Exploitation is confirmed in Kubio AI Page Builder; WordPress.org removed all eight plugins.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
             },
             {
               "date": "Dec 8, 2026",
