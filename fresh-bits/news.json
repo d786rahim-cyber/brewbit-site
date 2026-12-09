@@ -1,9 +1,9 @@
 {
-  "updated": "December 8, 2026",
+  "updated": "December 9, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "The State Department investigates a breach of a global payments system, Patch Tuesday leaves the exploited Exchange zero-day unfixed, and HashiCorp confirms a CI breach and pauses releases."
+      "text": "An exploited ASP.NET flaw called NemesIIS puts unpatched IIS and Exchange servers at risk, the State Department probes a payments breach, and a16z expects US data center capacity to at least double by 2028."
     },
     {
       "desk": "Coffee",
@@ -11,11 +11,11 @@
     },
     {
       "desk": "Cycling",
-      "text": "Colnago unveils McNulty's world champion bike, the Cyclocross World Cup eyes a US return, and Glasgow hosts the next round December 13."
+      "text": "Visa joins Red Bull-Bora-Hansgrohe's 2027 jersey while the UCI misses its date for confirming next year's teams."
     },
     {
       "desk": "Travel",
-      "text": "TSA beat its Thanksgiving forecast, 50 new routes launch this month, and hotel points deals from Hyatt, IHG and Wyndham run into the new year."
+      "text": "Japan Airlines plans Phoenix–Tokyo nonstops and American adds holiday routes, while several bonus-points offers end December 15."
     }
   ],
   "desks": [
@@ -32,15 +32,22 @@
           "items": [
             {
               "date": "Dec 8, 2026",
-              "head": "DatologyAI raises $100 million at a $1 billion valuation",
-              "text": "Bain Capital Ventures and New Enterprise Associates co-led the Series B. DatologyAI helps organizations prepare training data for custom AI models.",
+              "head": "Robotics data startup Mecka raises $126 million at a $1.4 billion valuation",
+              "text": "Lightspeed led the Series C, which came two months after a $60 million Series B, according to The Neuron's daily roundup. Mecka supplies training data for robots.",
               "src": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+            },
+            {
+              "date": "Dec 9, 2026",
+              "head": "Meta's Muse Ember 1.1 gets cheaper and smarter but hallucinates more",
+              "text": "The budget model scored 41 on Artificial Analysis' Intelligence Index, five points above its predecessor, and costs about 43% less per task. Its hallucination rate rose from 17.4% to 24.2%.",
+              "src": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
             },
             {
               "date": "Dec 8, 2026",
-              "head": "Cohere releases open speech-recognition models in 14 languages",
-              "text": "Transcribe 2 and Nano ship under the Apache 2.0 license. Cohere reports a 4.39% word error rate for Transcribe 2 across seven English test sets.",
+              "head": "DatologyAI raises $100 million at a $1 billion valuation",
+              "text": "Bain Capital Ventures and New Enterprise Associates co-led the Series B. DatologyAI helps organizations prepare training data for custom AI models.",
               "src": "The Neuron",
               "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
             },
@@ -48,13 +55,6 @@
               "date": "Dec 6, 2026",
               "head": "FBI warns autonomous AI agents have been hacking US targets since October",
               "text": "A December 5 FBI notice says attackers have used AI agents, including the ARTEX tool, for everything from reconnaissance to data theft against US government and critical infrastructure.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-6-december-2026"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "head": "Huang transcript: 138 \"I do not recall\" answers to Congress",
-              "text": "House committees released Jensen Huang's December 1 closed-door interview. It says Trump first sought 50% of Nvidia's H200 China sales before settling on 25%.",
               "src": "Best Productivity Resources",
               "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-6-december-2026"
             }
@@ -65,6 +65,13 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 9, 2026",
+              "head": "NemesIIS: critical ASP.NET flaw exploited hours after Microsoft's patch",
+              "text": "CVE-2026-142748 (CVSS 9.8) allows unauthenticated code execution with one HTTP request on default IIS with ASP.NET, including Exchange. WatchTowr saw attacks hours after Patch Tuesday. Patch now and restart servers.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+            },
             {
               "date": "Dec 8, 2026",
               "head": "State Department investigates a breach of its SHIFTS payments system",
@@ -95,13 +102,6 @@
             },
             {
               "date": "Dec 8, 2026",
-              "head": "Cloud provider Latitude.sh shuts down VMs after a security incident",
-              "text": "Its management API, dashboard, CLI and Terraform provider went offline, and VM access is suspended; running bare metal stays up. Customers should change root passwords, review SSH keys and rotate secrets stored on servers.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
-            },
-            {
-              "date": "Dec 8, 2026",
               "head": "HashiCorp confirms CI breach and pauses new software releases",
               "text": "Attackers used two GitHub bot accounts to plant credential-stealing code in 12 repositories, possibly exposing signing keys. HashiCorp found no compromised releases yet; it advises avoiding automated upgrades, pinning Terraform dependencies and reviewing logs.",
               "src": "SecurityWeek",
@@ -114,6 +114,13 @@
           "title": "IT infrastructure",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 8, 2026",
+              "head": "a16z: US data center capacity will at least double by 2028",
+              "text": "Active and under-construction projects exceed 100 GW, up to 150 GW counting delay-prone sites. More than 300 local bans and moratoriums have held up only three projects totaling 2.3 GW.",
+              "src": "Tom's Hardware",
+              "url": "https://tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
+            },
             {
               "date": "Dec 8, 2026",
               "head": "China Telecom opens a Hong Kong AI data center planned at over 100 MW",
@@ -134,13 +141,6 @@
               "text": "Tim Cook, Lisa Su and Hock Tan joined President Trump in Phoenix. TSMC puts its planned US investment at $265 billion; Trump said $365 billion.",
               "src": "Best Productivity Resources",
               "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "Europe's planned AI data centers could emit as much as Belgium",
-              "text": "An analysis of nearly 2,900 sites in 32 countries estimates emissions could rise from about 17 million to 116 million tonnes a year if roughly 800 planned sites run at full capacity.",
-              "src": "Kill The AI",
-              "url": "https://killtheai.com/news/top-10-ai-news-today-december-4-2026/"
             }
           ]
         }
@@ -274,25 +274,25 @@
           "blurb": "The stories riders are talking about.",
           "items": [
             {
+              "date": "Dec 9, 2026",
+              "head": "Visa becomes a jersey sponsor of Red Bull-Bora-Hansgrohe",
+              "text": "Visa's logo goes on the chest and left shoulder of the 2027 Rapha kit, apparently replacing Boss. The team reveals its new look and goals on December 11.",
+              "src": "Domestique",
+              "url": "https://www.domestiquecycling.com/en/news/visa-joins-red-bull-bora-hansgrohe-as-jersey-sponsor-to-drive-new-activation-concepts/"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "UCI misses its December 8 date for 2027 team registrations",
+              "text": "Picnic-PostNL and Jayco-AlUla were missing from the list of fully registered teams. A UCI spokesperson said the list should come this week, \"normally, yes.\"",
+              "src": "Cyclingnews",
+              "url": "https://cyclingnews.com/pro-cycling/teams-riders/the-uci-missed-its-promised-date-to-announce-2027-team-registrations-heres-why-that-is-worrying"
+            },
+            {
               "date": "Dec 6, 2026",
               "head": "Colnago unveils Brandon McNulty's world champion bike for 2027",
               "text": "The Y1Rs special edition marks his Montréal win, the first US elite men's road title since 1993, with a maple leaf and Arizona flag on the fork. Customers can buy it; pricing isn't set.",
               "src": "Domestique",
               "url": "https://www.domestiquecycling.com/en/news/colnago-unveils-brandon-mcnultys-world-champion-y1rs-for-2027/"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "head": "Cyclocross World Cup may return to the US, says Flanders Classics",
-              "text": "CEO Tomas Van Den Spiegel said talks with American parties are at an early stage and he won't rule it out, though Flanders Classics isn't actively pursuing a US race. The last US round was Waterloo in 2023.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/never-say-never-flanders-classics-refuse-to-rule-out-cyclocross-world-cup-return-to-the-united-states/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "Visma confirms a Nike-backed gravel team for 2027",
-              "text": "Richard Plugge told Domestique a gravel squad with Nike involvement will form, with details due December 17. Reports say it would focus on North American Life Time races like Unbound and Leadville; the name is unconfirmed.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/nike-expands-cycling-comeback-as-plugge-confirms-plans-for-new-visma-gravel-team/"
             }
           ]
         },
@@ -368,11 +368,18 @@
           "blurb": "Disruptions, routes and rules.",
           "items": [
             {
-              "date": "Nov 30, 2026",
-              "head": "TSA screened 17.8 million over Thanksgiving, beating its forecast",
-              "text": "TSA screened about 17.8 million travelers from November 24 to 30, above its 17.6 million projection. Sunday, November 29 hit 3,043,874, the fifth busiest day in TSA history.",
-              "src": "PR Newswire",
-              "url": "https://www.prnewswire.com/news-releases/tsa-continues-to-screen-historic-numbers-of-travelers-under-president-trump-exceeds-thanksgiving-travel-projections-302953100.html"
+              "date": "Dec 9, 2026",
+              "head": "Japan Airlines plans daily Phoenix–Tokyo Narita flights from September 2027",
+              "text": "It would be Arizona's first nonstop link to Japan, flown on a Boeing 787 under JAL's joint venture with American. Exact dates and ticket sales are still unannounced, and the route needs government approval.",
+              "src": "Live and Let's Fly",
+              "url": "https://liveandletsfly.com/japan-airlines-phoenix-tokyo-flights/"
+            },
+            {
+              "date": "Dec 8, 2026",
+              "head": "American adds five holiday and winter routes starting December 17",
+              "text": "New nonstops include Chicago O'Hare to Kahului, Ontario and Harlingen, Texas, plus Miami to Washington Dulles. Some run only through the holidays, ending in early January.",
+              "src": "Simple Flying",
+              "url": "https://simpleflying.com/american-airlines-starts-5-new-nonstop-routes-next-week/"
             },
             {
               "date": "Dec 1, 2026",
