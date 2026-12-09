@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "An exploited ASP.NET flaw called NemesIIS puts unpatched IIS and Exchange servers at risk, the State Department probes a payments breach, and a16z expects US data center capacity to at least double by 2028."
+      "text": "An exploited ASP.NET flaw called NemesIIS puts unpatched IIS and Exchange servers at risk, cyberattacks knock Woolworths' online shopping offline, and a16z expects US data center capacity to at least double by 2028."
     },
     {
       "desk": "Coffee",
@@ -73,6 +73,13 @@
               "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
             },
             {
+              "date": "Dec 9, 2026",
+              "head": "Woolworths shuts online shopping after a second cyberattack in days",
+              "text": "Australia's biggest grocer has no timeframe to restore online services; JP Morgan says 11 IT systems are offline or manual. Separately, Australia Post confirmed a breach affecting over 5 million customers and 300,000 staff.",
+              "src": "ABC News",
+              "url": "https://abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+            },
+            {
               "date": "Dec 8, 2026",
               "head": "State Department investigates a breach of its SHIFTS payments system",
               "text": "SHIFTS processes payments to foreign companies serving overseas personnel. A spokesperson says the department \"proactively protected sensitive information\" and is using a workaround while it patches. It hasn't named the flaw or the attackers.",
@@ -99,13 +106,6 @@
               "text": "Exploited Exchange flaw CVE-2026-145693 still has no patch, so keep Microsoft's mitigation in place. Two of this month's fixes were publicly disclosed early: a Windows Narrator lock-screen bypass and an Entra Connect privilege escalation.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "HashiCorp confirms CI breach and pauses new software releases",
-              "text": "Attackers used two GitHub bot accounts to plant credential-stealing code in 12 repositories, possibly exposing signing keys. HashiCorp found no compromised releases yet; it advises avoiding automated upgrades, pinning Terraform dependencies and reviewing logs.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
             }
           ]
         },
