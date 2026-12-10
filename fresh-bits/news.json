@@ -1,9 +1,9 @@
 {
-  "updated": "December 9, 2026",
+  "updated": "December 10, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "HashiCorp takes HCP Terraform offline after unauthorized access, exploited flaws in Microsoft's IIS (NemesIIS) and F5 BIG-IP need patching now, and cyberattacks knock Woolworths' online shopping offline."
+      "text": "Exploited flaws in Cisco's email gateway, Fortinet FortiManager, Microsoft IIS and F5 BIG-IP need patching now, while HashiCorp's HCP Terraform stays offline after unauthorized access."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,20 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 10, 2026",
+              "head": "Cisco Secure Email Gateway zero-day exploited for root access",
+              "text": "CVE-2026-131530 lets an unauthenticated attacker send a crafted email that runs commands as root. CISA added it to KEV with a Saturday deadline. Update the Anti-Spam engine to 3.13.3-118 or later and check logs for compromise indicators.",
+              "src": "BleepingComputer",
+              "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks"
+            },
+            {
+              "date": "Dec 10, 2026",
+              "head": "Fortinet FortiManager flaw exploited to run commands without logging in",
+              "text": "Fortinet says CVE-2026-147577 (CVSS 9.6) was exploited in the wild on FortiManager. Versions 8.0.1–8.0.2 and 7.6.8 are affected; upgrade to 8.0.3 or 7.6.9, or restrict the admin interface to known addresses.",
+              "src": "Rescana",
+              "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
+            },
+            {
               "date": "Dec 9, 2026",
               "head": "HashiCorp takes HCP Terraform offline after finding unauthorized access",
               "text": "The hosted service shows a full outage. HashiCorp hasn't said how attackers got in or whether secrets or state were accessed; self-managed Terraform and Vault aren't affected. Inventory stored credentials now so you can rotate fast.",
@@ -92,20 +106,6 @@
               "text": "CVE-2026-145717 (CVSS 9.8) lets unauthenticated attackers run code when APM uses a VDI profile. F5 says it has been exploited, and CISA added it to KEV. Install F5's December hotfix builds or its iRule mitigation.",
               "src": "Pasquale Pillitteri",
               "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "Woolworths shuts online shopping after a second cyberattack in days",
-              "text": "Australia's biggest grocer has no timeframe to restore online services; JP Morgan says 11 IT systems are offline or manual. Separately, Australia Post confirmed a breach affecting over 5 million customers and 300,000 staff.",
-              "src": "ABC News",
-              "url": "https://abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "Hackers probe Ivanti ITSM a day after its CVSS 10 flaw surfaced",
-              "text": "Previdian's honeypots caught attempts to run PowerShell commands, possibly targeting CVE-2026-126124 or two older 9.8 flaws. Exploitation isn't confirmed. Patch to ITSM 2026.3.1.3 or apply the November 2026 on-prem update.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
             }
           ]
         },
