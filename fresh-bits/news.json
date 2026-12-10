@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Exploited flaws in Cisco's email gateway, Fortinet FortiManager, Microsoft IIS and F5 BIG-IP need patching now, while HashiCorp's HCP Terraform stays offline after unauthorized access."
+      "text": "CGI and HashiCorp take hosted platforms offline after intrusions, while exploited flaws in Cisco's email gateway, Fortinet FortiManager, Microsoft IIS and F5 BIG-IP need patching now."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 10, 2026",
+              "head": "CGI takes hosted Advantage systems offline, stalling state payroll",
+              "text": "After spotting someone trying to reach Advantage databases at a Phoenix data center, CGI shut down every hosted environment. Illinois' payroll and vendor-payment system and Iowa's payments are down; CGI has found no data theft so far.",
+              "src": "FOX 32 Chicago",
+              "url": "https://www.fox32chicago.com/news/illinois-sams-outage-cgi-security-investigation"
+            },
+            {
+              "date": "Dec 10, 2026",
               "head": "Cisco Secure Email Gateway zero-day exploited for root access",
               "text": "CVE-2026-131530 lets an unauthenticated attacker send a crafted email that runs commands as root. CISA added it to KEV with a Saturday deadline. Update the Anti-Spam engine to 3.13.3-118 or later and check logs for compromise indicators.",
               "src": "BleepingComputer",
@@ -85,13 +92,6 @@
               "text": "The hosted service shows a full outage. HashiCorp hasn't said how attackers got in or whether secrets or state were accessed; self-managed Terraform and Vault aren't affected. Inventory stored credentials now so you can rotate fast.",
               "src": "Aikido",
               "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "Cyberattacks hit at least 17 US states' unemployment systems",
-              "text": "An unnamed state official told AP that attacks over six days brought claims from deceased people and changed claimants' bank details. At least seven states took portals offline; the Labor Department was briefed Wednesday.",
-              "src": "AP via Spectrum News",
-              "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/cyberattacks-states-unemployment"
             },
             {
               "date": "Dec 9, 2026",
