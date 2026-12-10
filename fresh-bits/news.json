@@ -74,6 +74,13 @@
             },
             {
               "date": "Dec 9, 2026",
+              "head": "Cyberattacks hit at least 17 US states' unemployment systems",
+              "text": "An unnamed state official told AP that attacks over six days brought claims from deceased people and changed claimants' bank details. At least seven states took portals offline; the Labor Department was briefed Wednesday.",
+              "src": "AP via Spectrum News",
+              "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/cyberattacks-states-unemployment"
+            },
+            {
+              "date": "Dec 9, 2026",
               "head": "NemesIIS: critical ASP.NET flaw exploited hours after Microsoft's patch",
               "text": "CVE-2026-142748 (CVSS 9.8) allows unauthenticated code execution with one HTTP request on default IIS with ASP.NET, including Exchange. WatchTowr saw attacks hours after Patch Tuesday. Patch now and restart servers.",
               "src": "SecurityWeek",
@@ -99,13 +106,6 @@
               "text": "Previdian's honeypots caught attempts to run PowerShell commands, possibly targeting CVE-2026-126124 or two older 9.8 flaws. Exploitation isn't confirmed. Patch to ITSM 2026.3.1.3 or apply the November 2026 on-prem update.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "December Patch Tuesday fixes 1,329 flaws but not the Exchange zero-day",
-              "text": "Exploited Exchange flaw CVE-2026-145693 still has no patch, so keep Microsoft's mitigation in place. Two of this month's fixes were publicly disclosed early: a Windows Narrator lock-screen bypass and an Entra Connect privilege escalation.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
             }
           ]
         },
