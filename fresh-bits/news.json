@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Exploited flaws in Microsoft's IIS (NemesIIS) and F5 BIG-IP need patching now, cyberattacks knock Woolworths' online shopping offline, and a16z expects US data center capacity to at least double by 2028."
+      "text": "HashiCorp takes HCP Terraform offline after unauthorized access, exploited flaws in Microsoft's IIS (NemesIIS) and F5 BIG-IP need patching now, and cyberattacks knock Woolworths' online shopping offline."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 9, 2026",
+              "head": "HashiCorp takes HCP Terraform offline after finding unauthorized access",
+              "text": "The hosted service shows a full outage. HashiCorp hasn't said how attackers got in or whether secrets or state were accessed; self-managed Terraform and Vault aren't affected. Inventory stored credentials now so you can rotate fast.",
+              "src": "Aikido",
+              "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"
+            },
+            {
+              "date": "Dec 9, 2026",
               "head": "NemesIIS: critical ASP.NET flaw exploited hours after Microsoft's patch",
               "text": "CVE-2026-142748 (CVSS 9.8) allows unauthenticated code execution with one HTTP request on default IIS with ASP.NET, including Exchange. WatchTowr saw attacks hours after Patch Tuesday. Patch now and restart servers.",
               "src": "SecurityWeek",
@@ -92,13 +99,6 @@
               "text": "Previdian's honeypots caught attempts to run PowerShell commands, possibly targeting CVE-2026-126124 or two older 9.8 flaws. Exploitation isn't confirmed. Patch to ITSM 2026.3.1.3 or apply the November 2026 on-prem update.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "State Department investigates a breach of its SHIFTS payments system",
-              "text": "SHIFTS processes payments to foreign companies serving overseas personnel. A spokesperson says the department \"proactively protected sensitive information\" and is using a workaround while it patches. It hasn't named the flaw or the attackers.",
-              "src": "Federal News Network",
-              "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system"
             },
             {
               "date": "Dec 8, 2026",
