@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "CGI and HashiCorp take hosted platforms offline after intrusions, while exploited flaws in Cisco's email gateway, Fortinet FortiManager, Microsoft IIS and F5 BIG-IP need patching now."
+      "text": "Microsoft rushes an emergency fix for a second exploited IIS zero-day, CGI and HashiCorp take hosted platforms offline after intrusions, and exploited Cisco and Fortinet flaws need patching now."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 10, 2026",
+              "head": "Microsoft ships emergency patch for a second exploited IIS zero-day",
+              "text": "CVE-2026-105519 lets unauthenticated attackers bypass IIS access restrictions, possibly leading to code execution. Microsoft confirms active exploitation and released out-of-band Windows updates such as KB5143584 for Server 2022. Install them and December's .NET update.",
+              "src": "Windows Forum",
+              "url": "https://windowsforum.com/news/windows-10-kb5143583-patches-exploited-iis-flaw-esu-and-ltsc-devices-also-need-net-update.456328/#post-1021190"
+            },
+            {
+              "date": "Dec 10, 2026",
               "head": "CGI takes hosted Advantage systems offline, stalling state payroll",
               "text": "After spotting someone trying to reach Advantage databases at a Phoenix data center, CGI shut down every hosted environment. Illinois' payroll and vendor-payment system and Iowa's payments are down; CGI has found no data theft so far.",
               "src": "FOX 32 Chicago",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-142748 (CVSS 9.8) allows unauthenticated code execution with one HTTP request on default IIS with ASP.NET, including Exchange. WatchTowr saw attacks hours after Patch Tuesday. Patch now and restart servers.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "F5 BIG-IP APM flaw exploited; CISA sets a December 12 deadline",
-              "text": "CVE-2026-145717 (CVSS 9.8) lets unauthenticated attackers run code when APM uses a VDI profile. F5 says it has been exploited, and CISA added it to KEV. Install F5's December hotfix builds or its iRule mitigation.",
-              "src": "Pasquale Pillitteri",
-              "url": "https://pasqualepillitteri.it/en/news/41222/f5-big-ip-apm-cve-2026-145717-exploited"
             }
           ]
         },
