@@ -1,9 +1,9 @@
 {
-  "updated": "December 10, 2026",
+  "updated": "December 11, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "Microsoft rushes an emergency fix for a second exploited IIS zero-day, CGI and HashiCorp take hosted platforms offline after intrusions, and exploited Cisco and Fortinet flaws need patching now."
+      "text": "Microsoft rushes an emergency fix for a second exploited IIS zero-day, CGI and HashiCorp keep hosted platforms offline after intrusions, and attackers target Cisco, Fortinet and Palo Alto gear."
     },
     {
       "desk": "Coffee",
@@ -11,7 +11,7 @@
     },
     {
       "desk": "Cycling",
-      "text": "Visa joins Red Bull-Bora-Hansgrohe's 2027 jersey while the UCI misses its date for confirming next year's teams."
+      "text": "Jayco-GreenEdge appears on the UCI's 2027 WorldTour list as AlUla talks stall, while Visa joins Red Bull-Bora-Hansgrohe's jersey."
     },
     {
       "desk": "Travel",
@@ -81,6 +81,13 @@
             },
             {
               "date": "Dec 10, 2026",
+              "head": "Attackers target a new PAN-OS SAML flaw in Palo Alto firewalls",
+              "text": "CVE-2026-0342 lets unauthenticated attackers crash firewalls or send requests to internal services when SAML authentication is used. Palo Alto has seen attempts. Upgrade to fixed builds such as 12.2.4-h5 or switch away from SAML.",
+              "src": "BleepingComputer",
+              "url": "https://bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks"
+            },
+            {
+              "date": "Dec 10, 2026",
               "head": "Cisco Secure Email Gateway zero-day exploited for root access",
               "text": "CVE-2026-131530 lets an unauthenticated attacker send a crafted email that runs commands as root. CISA added it to KEV with a Saturday deadline. Update the Anti-Spam engine to 3.13.3-118 or later and check logs for compromise indicators.",
               "src": "BleepingComputer",
@@ -99,13 +106,6 @@
               "text": "The hosted service shows a full outage. HashiCorp hasn't said how attackers got in or whether secrets or state were accessed; self-managed Terraform and Vault aren't affected. Inventory stored credentials now so you can rotate fast.",
               "src": "Aikido",
               "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "NemesIIS: critical ASP.NET flaw exploited hours after Microsoft's patch",
-              "text": "CVE-2026-142748 (CVSS 9.8) allows unauthenticated code execution with one HTTP request on default IIS with ASP.NET, including Exchange. WatchTowr saw attacks hours after Patch Tuesday. Patch now and restart servers.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
             }
           ]
         },
@@ -274,6 +274,13 @@
           "blurb": "The stories riders are talking about.",
           "items": [
             {
+              "date": "Dec 11, 2026",
+              "head": "UCI lists Jayco-GreenEdge, not Jayco-AlUla, among 2027 WorldTour teams",
+              "text": "The team registered as Team Jayco GreenEdge, saying AlUla renewal talks have slowed but continue. Escape Collective had reported last month that AlUla would withdraw.",
+              "src": "Cyclingnews",
+              "url": "https://cyclingnews.com/pro-cycling/teams-riders/ucis-list-of-confirmed-2027-worldtour-teams-appears-to-confirm-alulas-exit-from-cycling-sponsorship-with-jayco-greenedge"
+            },
+            {
               "date": "Dec 9, 2026",
               "head": "Visa becomes a jersey sponsor of Red Bull-Bora-Hansgrohe",
               "text": "Visa's logo goes on the chest and left shoulder of the 2027 Rapha kit, apparently replacing Boss. The team reveals its new look and goals on December 11.",
@@ -286,13 +293,6 @@
               "text": "Picnic-PostNL and Jayco-AlUla were missing from the list of fully registered teams. A UCI spokesperson said the list should come this week, \"normally, yes.\"",
               "src": "Cyclingnews",
               "url": "https://cyclingnews.com/pro-cycling/teams-riders/the-uci-missed-its-promised-date-to-announce-2027-team-registrations-heres-why-that-is-worrying"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "head": "Colnago unveils Brandon McNulty's world champion bike for 2027",
-              "text": "The Y1Rs special edition marks his Montréal win, the first US elite men's road title since 1993, with a maple leaf and Arizona flag on the fork. Customers can buy it; pricing isn't set.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/colnago-unveils-brandon-mcnultys-world-champion-y1rs-for-2027/"
             }
           ]
         },
