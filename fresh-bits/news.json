@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Exploited flaws in Microsoft IIS, Vite, Cisco and Fortinet need patching, HCP Terraform and CGI stay offline after intrusions, OpenAI ships GPT-6.3 Astra, and ERCOT finds most planned Texas data centers lack customers."
+      "text": "Vimo, CGI and HashiCorp keep hosted platforms offline after suspicious activity, exploited flaws in Microsoft IIS, Vite and Cisco need patching, OpenAI ships GPT-6.3 Astra, and ERCOT finds most planned Texas data centers lack customers."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 12, 2026",
+              "head": "GetInsured vendor Vimo takes nine state health marketplaces offline",
+              "text": "Vimo shut down its enrollment software December 10 after detecting unusual activity, disrupting ACA sign-ups in states including Illinois, Pennsylvania and Georgia. It couldn't say whether it was a cyberattack; Georgia extended its deadline to December 22.",
+              "src": "Newsy Today (AP)",
+              "url": "https://www.newsy-today.com/unusual-activity-takes-nine-state-health-insurance-marketplaces-offline/"
+            },
+            {
               "date": "Dec 11, 2026",
               "head": "CISA flags exploited Vite dev server flaw letting attackers run code",
               "text": "CVE-2026-140097 (CVSS 9.1) lets unauthenticated attackers read files and run code on Vite dev servers exposed to the network. CISA added it to KEV December 11. Upgrade to fixed releases like 8.3.7 or 7.3.8 and keep dev servers off networks.",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-131530 lets an unauthenticated attacker send a crafted email that runs commands as root. CISA added it to KEV with a Saturday deadline. Update the Anti-Spam engine to 3.13.3-118 or later and check logs for compromise indicators.",
               "src": "BleepingComputer",
               "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks"
-            },
-            {
-              "date": "Dec 10, 2026",
-              "head": "Fortinet FortiManager flaw exploited to run commands without logging in",
-              "text": "Fortinet says CVE-2026-147577 (CVSS 9.6) was exploited in the wild on FortiManager. Versions 8.0.1–8.0.2 and 7.6.8 are affected; upgrade to 8.0.3 or 7.6.9, or restrict the admin interface to known addresses.",
-              "src": "Rescana",
-              "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
             }
           ]
         },
