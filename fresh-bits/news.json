@@ -80,6 +80,13 @@
               "url": "https://www.fox32chicago.com/news/illinois-sams-outage-cgi-security-investigation"
             },
             {
+              "date": "Dec 11, 2026",
+              "head": "HCP Terraform stays suspended; HashiCorp says some customers were impacted",
+              "text": "HashiCorp's December 11 update said a small subset of customers was impacted and notified directly, with no restoration date. Inventory and rotate credentials HCP Terraform could reach, and keep releases pinned.",
+              "src": "Sesame Disk",
+              "url": "https://sesamedisk.com/hcp-terraform-outage-hashicorp-silence"
+            },
+            {
               "date": "Dec 10, 2026",
               "head": "Attackers target a new PAN-OS SAML flaw in Palo Alto firewalls",
               "text": "CVE-2026-0342 lets unauthenticated attackers crash firewalls or send requests to internal services when SAML authentication is used. Palo Alto has seen attempts. Upgrade to fixed builds such as 12.2.4-h5 or switch away from SAML.",
@@ -99,13 +106,6 @@
               "text": "Fortinet says CVE-2026-147577 (CVSS 9.6) was exploited in the wild on FortiManager. Versions 8.0.1–8.0.2 and 7.6.8 are affected; upgrade to 8.0.3 or 7.6.9, or restrict the admin interface to known addresses.",
               "src": "Rescana",
               "url": "https://www.rescana.com/post/fortinet-fortimanager-cve-2026-147577-flaw-exploited-to-run-commands-without-logging-in-upgrade-now"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "HashiCorp takes HCP Terraform offline after finding unauthorized access",
-              "text": "The hosted service shows a full outage. HashiCorp hasn't said how attackers got in or whether secrets or state were accessed; self-managed Terraform and Vault aren't affected. Inventory stored credentials now so you can rotate fast.",
-              "src": "Aikido",
-              "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"
             }
           ]
         },
