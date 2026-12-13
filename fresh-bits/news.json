@@ -1,5 +1,5 @@
 {
-  "updated": "December 12, 2026",
+  "updated": "December 13, 2026",
   "themes": [
     {
       "desk": "Technology",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 13, 2026",
+              "head": "France's Treasury hit by intrusion amid exploited Microsoft server flaws",
+              "text": "An attacker reached the Treasury directorate's systems overnight December 9–10, and some services were taken offline. The ministry hasn't named the flaw; reports point to the exploited ASP.NET or IIS bugs. No data theft identified so far.",
+              "src": "Ministry of Cyber Affairs",
+              "url": "https://ministryofcyberaffairs.com/news/france-treasury-directorate-hit-by-cyberattack-via-critical-microsoft-flaw-b4abab5a-77be-4788-8a22-65e9c4ecd0df"
+            },
+            {
               "date": "Dec 12, 2026",
               "head": "GetInsured vendor Vimo takes nine state health marketplaces offline",
               "text": "Vimo shut down its enrollment software December 10 after detecting unusual activity, disrupting ACA sign-ups in states including Illinois, Pennsylvania and Georgia. It couldn't say whether it was a cyberattack; Georgia extended its deadline to December 22.",
@@ -99,13 +106,6 @@
               "text": "HashiCorp's December 11 update said a small subset of customers was impacted and notified directly, with no restoration date. Inventory and rotate credentials HCP Terraform could reach, and keep releases pinned.",
               "src": "Sesame Disk",
               "url": "https://sesamedisk.com/hcp-terraform-outage-hashicorp-silence"
-            },
-            {
-              "date": "Dec 10, 2026",
-              "head": "Cisco Secure Email Gateway zero-day exploited for root access",
-              "text": "CVE-2026-131530 lets an unauthenticated attacker send a crafted email that runs commands as root. CISA added it to KEV with a Saturday deadline. Update the Anti-Spam engine to 3.13.3-118 or later and check logs for compromise indicators.",
-              "src": "BleepingComputer",
-              "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks"
             }
           ]
         },
