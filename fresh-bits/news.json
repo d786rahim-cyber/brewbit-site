@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 14, 2026",
+              "head": "Azure outage hits virtual machines and storage across several regions",
+              "text": "Microsoft traced the outage, which began around 17:30 UTC December 13, to failing host agents, likely from a recent change; it found no sign of a cyberattack. About 80% of affected VMs had recovered by early December 14.",
+              "src": "Cybersecurity News",
+              "url": "https://cybersecuritynews.com/microsoft-azure-services-outage"
+            },
+            {
               "date": "Dec 13, 2026",
               "head": "France's Treasury hit by intrusion amid exploited Microsoft server flaws",
               "text": "An attacker reached the Treasury directorate's systems overnight December 9–10, and some services were taken offline. The ministry hasn't named the flaw; reports point to the exploited ASP.NET or IIS bugs. No data theft identified so far.",
@@ -92,13 +99,6 @@
               "text": "CVE-2026-105519 lets unauthenticated attackers bypass IIS access restrictions, possibly leading to code execution. Microsoft confirms active exploitation and released out-of-band Windows updates such as KB5143584 for Server 2022. Install them and December's .NET update.",
               "src": "Windows Forum",
               "url": "https://windowsforum.com/news/windows-10-kb5143583-patches-exploited-iis-flaw-esu-and-ltsc-devices-also-need-net-update.456328/#post-1021190"
-            },
-            {
-              "date": "Dec 10, 2026",
-              "head": "CGI takes hosted Advantage systems offline, stalling state payroll",
-              "text": "After spotting someone trying to reach Advantage databases at a Phoenix data center, CGI shut down every hosted environment. Illinois' payroll and vendor-payment system and Iowa's payments are down; CGI has found no data theft so far.",
-              "src": "FOX 32 Chicago",
-              "url": "https://www.fox32chicago.com/news/illinois-sams-outage-cgi-security-investigation"
             },
             {
               "date": "Dec 11, 2026",
