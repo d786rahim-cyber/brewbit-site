@@ -1,13 +1,13 @@
 {
-  "updated": "December 13, 2026",
+  "updated": "December 14, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "Vimo, CGI and HashiCorp keep hosted platforms offline after suspicious activity, exploited flaws in Microsoft IIS, Vite and Cisco need patching, OpenAI ships GPT-6.3 Astra, and ERCOT finds most planned Texas data centers lack customers."
+      "text": "Attackers use the Vite flaw to steal AI coding tool credentials, NemesIIS hits 3,395 servers with ransomware emerging, an Azure outage disrupts VMs, and OpenAI ships GPT-6.3 Astra."
     },
     {
       "desk": "Coffee",
-      "text": "Julius Meinl makes its biggest acquisition, the EU clears Lavazza's vending takeover, and India's crop forecast falls 6.8%."
+      "text": "Nestlé lifts its Chiapas robusta price 23% after protests, Lavazza's Tablì reaches Target, and STLCoffeeFest returns in February."
     },
     {
       "desk": "Cycling",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 14, 2026",
+              "head": "Vite exploit implant steals Claude Code, Codex and cloud credentials",
+              "text": "Lupovis saw attackers use CVE-2026-140097 on exposed Vite dev servers to plant a hidden backdoor that grabs AI coding tool tokens, .env files and cloud keys, then gains root. Patch, revoke AI tool sessions and rotate secrets.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+            },
+            {
+              "date": "Dec 14, 2026",
+              "head": "NemesIIS attacks reach 3,395 servers as ransomware appears",
+              "text": "At least 3,395 servers at about 3,066 organizations were hit via CVE-2026-142748, and Huntress found ransomware on Windows Server 2012 R2 hosts. Install the December 8 .NET update, reboot, and add the December 10 IIS fix.",
+              "src": "Cybersecurity News",
+              "url": "https://cybersecuritynews.com/microsoft-iis-flaw/"
+            },
+            {
+              "date": "Dec 14, 2026",
               "head": "Azure outage hits virtual machines and storage across several regions",
               "text": "Microsoft traced the outage, which began around 17:30 UTC December 13, to failing host agents, likely from a recent change; it found no sign of a cyberattack. About 80% of affected VMs had recovered by early December 14.",
               "src": "Cybersecurity News",
@@ -85,20 +99,6 @@
               "text": "Vimo shut down its enrollment software December 10 after detecting unusual activity, disrupting ACA sign-ups in states including Illinois, Pennsylvania and Georgia. It couldn't say whether it was a cyberattack; Georgia extended its deadline to December 22.",
               "src": "Newsy Today (AP)",
               "url": "https://www.newsy-today.com/unusual-activity-takes-nine-state-health-insurance-marketplaces-offline/"
-            },
-            {
-              "date": "Dec 11, 2026",
-              "head": "CISA flags exploited Vite dev server flaw letting attackers run code",
-              "text": "CVE-2026-140097 (CVSS 9.1) lets unauthenticated attackers read files and run code on Vite dev servers exposed to the network. CISA added it to KEV December 11. Upgrade to fixed releases like 8.3.7 or 7.3.8 and keep dev servers off networks.",
-              "src": "Vinish.Dev",
-              "url": "https://vinish.dev/vite-cve-2026-140097-cisa-kev-exploited"
-            },
-            {
-              "date": "Dec 10, 2026",
-              "head": "Microsoft ships emergency patch for a second exploited IIS zero-day",
-              "text": "CVE-2026-105519 lets unauthenticated attackers bypass IIS access restrictions, possibly leading to code execution. Microsoft confirms active exploitation and released out-of-band Windows updates such as KB5143584 for Server 2022. Install them and December's .NET update.",
-              "src": "Windows Forum",
-              "url": "https://windowsforum.com/news/windows-10-kb5143583-patches-exploited-iis-flaw-esu-and-ltsc-devices-also-need-net-update.456328/#post-1021190"
             },
             {
               "date": "Dec 11, 2026",
@@ -159,25 +159,25 @@
           "blurb": "Prices, companies and rules that shape the cup.",
           "items": [
             {
+              "date": "Dec 11, 2026",
+              "head": "Nestlé raises its Chiapas robusta price 23% after farmer protests",
+              "text": "Nestlé agreed to pay 53 pesos per kilogram of dried robusta cherries, certification premium included, for the 2026-27 harvest, up from an initial 43-peso offer.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
+            },
+            {
+              "date": "Dec 11, 2026",
+              "head": "Lavazza's Tablì single-serve system lands at Target",
+              "text": "Lavazza expanded Tablì to Target's online store and 50 Super Target locations, its first U.S. brick-and-mortar retail partnership for the system.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
+            },
+            {
               "date": "Dec 4, 2026",
               "head": "Julius Meinl makes its largest acquisition, buying two Italian coffee firms",
               "text": "The Austrian roaster bought hospitality roaster Daroma and capsule specialist Neronobile from Mindful Capital Partners, adding about 1.5 million kilograms of annual coffee volume.",
               "src": "Daily Coffee News",
               "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "EU clears Lavazza's takeover of vending operator IVS Group",
-              "text": "The European Commission found no competition concerns in Lavazza taking sole control of the Luxembourg-based vending machine operator. Lavazza had held a 49% stake since 2024.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
-            },
-            {
-              "date": "Nov 30, 2026",
-              "head": "India's coffee crop forecast to fall 6.8% as arabica drops",
-              "text": "A USDA report forecasts 6.17 million bags for 2026/27, with arabica down nearly 20% after a summer rain deficit. Pesticide residues led to about 75 rejected shipments, mostly in Italy and Switzerland.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines"
             }
           ]
         },
@@ -222,18 +222,18 @@
               "url": "https://www.ncausa.org/Industry-Resources/Industry-Calendar"
             },
             {
+              "date": "Feb 27–28, 2027",
+              "head": "STLCoffeeFest, St. Louis",
+              "text": "The third annual festival moves to 18Rails at City Foundry STL, with organizers expecting nearly 2,000 attendees.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
+            },
+            {
               "date": "Mar 4–6, 2027",
               "head": "NCA Convention, Austin, Texas",
               "text": "The National Coffee Association's annual convention comes to the JW Marriott Austin.",
               "src": "National Coffee Association",
               "url": "https://www.ncausa.org/Convention"
-            },
-            {
-              "date": "Apr 9–11, 2027",
-              "head": "World of Coffee New Orleans",
-              "text": "World of Coffee makes a US stop in New Orleans, listed on the NCA industry calendar.",
-              "src": "National Coffee Association",
-              "url": "https://www.ncausa.org/Industry-Resources/Industry-Calendar"
             }
           ],
           "style": "list"
@@ -301,13 +301,6 @@
           "title": "Ride and race calendar",
           "blurb": "US and world events coming up.",
           "items": [
-            {
-              "date": "Dec 13, 2026",
-              "head": "Cyclocross World Cup, Glasgow",
-              "text": "The next round of the 2026-27 UCI Cyclocross World Cup, after the season opened in Ostrava on November 27.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/never-say-never-flanders-classics-refuse-to-rule-out-cyclocross-world-cup-return-to-the-united-states/"
-            },
             {
               "date": "Dec 17, 2026",
               "head": "Visma media day, La Nucía, Spain",
