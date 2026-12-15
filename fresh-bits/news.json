@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "The IIS flaw is tied to breaches at NASA and the Energy Department, Vite attackers steal AI coding tool credentials, and OpenAI launches Skydive for voice control of computers."
+      "text": "A self-spreading NemesIIS worm hits unpatched IIS servers after breaches at NASA and the Energy Department, Vite attackers steal AI coding tool credentials, and OpenAI launches Skydive for voice control of computers."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 15, 2026",
+              "head": "NemesIIS Autohunt worm spreads by itself across unpatched IIS servers",
+              "text": "ESET found malware that scans the internet for vulnerable IIS and ASP.NET servers, infects them and reports back. Install the December 8 .NET and December 10 IIS updates, reboot, check exposed servers and rotate machine keys.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+            },
+            {
+              "date": "Dec 15, 2026",
               "head": "Reuters: IIS flaw used to breach NASA, Energy Department and USPTO",
               "text": "Reuters confirmed about 80 affected agencies from leaked victim data; researchers estimate more than 300. NASA data showed signs of stolen credentials and email files. Patch unpatched IIS servers now and check for compromise.",
               "src": "Seoul Economic Daily (Reuters)",
@@ -78,13 +85,6 @@
               "text": "Lupovis saw attackers use CVE-2026-140097 on exposed Vite dev servers to plant a hidden backdoor that grabs AI coding tool tokens, .env files and cloud keys, then gains root. Patch, revoke AI tool sessions and rotate secrets.",
               "src": "The Hacker News",
               "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-            },
-            {
-              "date": "Dec 14, 2026",
-              "head": "NemesIIS attacks reach 3,395 servers as ransomware appears",
-              "text": "At least 3,395 servers at about 3,066 organizations were hit via CVE-2026-142748, and Huntress found ransomware on Windows Server 2012 R2 hosts. Install the December 8 .NET update, reboot, and add the December 10 IIS fix.",
-              "src": "Cybersecurity News",
-              "url": "https://cybersecuritynews.com/microsoft-iis-flaw/"
             },
             {
               "date": "Dec 14, 2026",
