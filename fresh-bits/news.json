@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Attackers use the Vite flaw to steal AI coding tool credentials, NemesIIS hits 3,395 servers with ransomware emerging, an Azure outage disrupts VMs, and OpenAI ships GPT-6.3 Astra."
+      "text": "The IIS flaw is tied to breaches at NASA and the Energy Department, Vite attackers steal AI coding tool credentials, an Azure outage disrupts VMs, and OpenAI ships GPT-6.3 Astra."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 15, 2026",
+              "head": "Reuters: IIS flaw used to breach NASA, Energy Department and USPTO",
+              "text": "Reuters confirmed about 80 affected agencies from leaked victim data; researchers estimate more than 300. NASA data showed signs of stolen credentials and email files. Patch unpatched IIS servers now and check for compromise.",
+              "src": "Seoul Economic Daily (Reuters)",
+              "url": "https://en.sedaily.com/world/2026/12/15/microsoft-software-flaw-breaches-nasa-us-energy-department"
+            },
+            {
               "date": "Dec 14, 2026",
               "head": "Vite exploit implant steals Claude Code, Codex and cloud credentials",
               "text": "Lupovis saw attackers use CVE-2026-140097 on exposed Vite dev servers to plant a hidden backdoor that grabs AI coding tool tokens, .env files and cloud keys, then gains root. Patch, revoke AI tool sessions and rotate secrets.",
@@ -99,13 +106,6 @@
               "text": "Vimo shut down its enrollment software December 10 after detecting unusual activity, disrupting ACA sign-ups in states including Illinois, Pennsylvania and Georgia. It couldn't say whether it was a cyberattack; Georgia extended its deadline to December 22.",
               "src": "Newsy Today (AP)",
               "url": "https://www.newsy-today.com/unusual-activity-takes-nine-state-health-insurance-marketplaces-offline/"
-            },
-            {
-              "date": "Dec 11, 2026",
-              "head": "HCP Terraform stays suspended; HashiCorp says some customers were impacted",
-              "text": "HashiCorp's December 11 update said a small subset of customers was impacted and notified directly, with no restoration date. Inventory and rotate credentials HCP Terraform could reach, and keep releases pinned.",
-              "src": "Sesame Disk",
-              "url": "https://sesamedisk.com/hcp-terraform-outage-hashicorp-silence"
             }
           ]
         },
