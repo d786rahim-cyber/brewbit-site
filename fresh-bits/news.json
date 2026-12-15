@@ -1,9 +1,9 @@
 {
-  "updated": "December 14, 2026",
+  "updated": "December 15, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "The IIS flaw is tied to breaches at NASA and the Energy Department, Vite attackers steal AI coding tool credentials, an Azure outage disrupts VMs, and OpenAI ships GPT-6.3 Astra."
+      "text": "The IIS flaw is tied to breaches at NASA and the Energy Department, Vite attackers steal AI coding tool credentials, and OpenAI launches Skydive for voice control of computers."
     },
     {
       "desk": "Coffee",
@@ -31,6 +31,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 15, 2026",
+              "head": "OpenAI launches Skydive for voice control of your computer",
+              "text": "OpenAI says it works 10 times faster than ChatGPT's existing computer use. It's in the ChatGPT macOS app for Pro users outside the EEA, UK and Switzerland and all Business Premium users; Windows is coming.",
+              "src": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+            },
+            {
               "date": "Dec 11, 2026",
               "head": "OpenAI releases GPT-6.3 Astra with native audio and video perception",
               "text": "The model rolled out to Plus, Pro, Business, Edu and Enterprise users, according to the AI eNews digest. Its system card reports code execution in Chrome's renderer in 90% of tests, up from 60% for GPT-6.2 Astra.",
@@ -50,13 +57,6 @@
               "text": "The budget model scored 41 on Artificial Analysis' Intelligence Index, five points above its predecessor, and costs about 43% less per task. Its hallucination rate rose from 17.4% to 24.2%.",
               "src": "The Neuron",
               "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "DatologyAI raises $100 million at a $1 billion valuation",
-              "text": "Bain Capital Ventures and New Enterprise Associates co-led the Series B. DatologyAI helps organizations prepare training data for custom AI models.",
-              "src": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
             }
           ]
         },
