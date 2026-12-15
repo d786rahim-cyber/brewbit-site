@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "A self-spreading NemesIIS worm hits unpatched IIS servers after breaches at NASA and the Energy Department, Vite attackers steal AI coding tool credentials, and OpenAI launches Skydive for voice control of computers."
+      "text": "A self-spreading NemesIIS worm hits unpatched IIS servers and breaches Trend Micro, a suspected AI agent exploits a critical Citrix NetScaler flaw, and OpenAI launches Skydive for voice control of computers."
     },
     {
       "desk": "Coffee",
@@ -67,10 +67,24 @@
           "items": [
             {
               "date": "Dec 15, 2026",
+              "head": "Suspected AI agent exploits critical Citrix NetScaler flaw, steals configs",
+              "text": "CVE-2026-141110 (CVSS 9.4) lets unauthenticated attackers bypass authentication via the NetScaler SVM management interface. Defused Cyber saw a six-hour attack. Update to fixed builds like 14.1-73.64 and keep the SVM interface off untrusted networks.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+            },
+            {
+              "date": "Dec 15, 2026",
               "head": "NemesIIS Autohunt worm spreads by itself across unpatched IIS servers",
               "text": "ESET found malware that scans the internet for vulnerable IIS and ASP.NET servers, infects them and reports back. Install the December 8 .NET and December 10 IIS updates, reboot, check exposed servers and rotate machine keys.",
               "src": "BleepingComputer",
               "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+            },
+            {
+              "date": "Dec 15, 2026",
+              "head": "Trend Micro discloses partner portal breach after NemesIIS attack",
+              "text": "Attackers hit a Japan resource server and stole partner portal names, emails, usernames and passwords. Trend Micro reset the affected passwords, saw no unauthorized logins and says its products weren't affected.",
+              "src": "BleepingComputer",
+              "url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
             },
             {
               "date": "Dec 15, 2026",
@@ -92,20 +106,6 @@
               "text": "Microsoft traced the outage, which began around 17:30 UTC December 13, to failing host agents, likely from a recent change; it found no sign of a cyberattack. About 80% of affected VMs had recovered by early December 14.",
               "src": "Cybersecurity News",
               "url": "https://cybersecuritynews.com/microsoft-azure-services-outage"
-            },
-            {
-              "date": "Dec 13, 2026",
-              "head": "France's Treasury hit by intrusion amid exploited Microsoft server flaws",
-              "text": "An attacker reached the Treasury directorate's systems overnight December 9–10, and some services were taken offline. The ministry hasn't named the flaw; reports point to the exploited ASP.NET or IIS bugs. No data theft identified so far.",
-              "src": "Ministry of Cyber Affairs",
-              "url": "https://ministryofcyberaffairs.com/news/france-treasury-directorate-hit-by-cyberattack-via-critical-microsoft-flaw-b4abab5a-77be-4788-8a22-65e9c4ecd0df"
-            },
-            {
-              "date": "Dec 12, 2026",
-              "head": "GetInsured vendor Vimo takes nine state health marketplaces offline",
-              "text": "Vimo shut down its enrollment software December 10 after detecting unusual activity, disrupting ACA sign-ups in states including Illinois, Pennsylvania and Georgia. It couldn't say whether it was a cyberattack; Georgia extended its deadline to December 22.",
-              "src": "Newsy Today (AP)",
-              "url": "https://www.newsy-today.com/unusual-activity-takes-nine-state-health-insurance-marketplaces-offline/"
             }
           ]
         },
