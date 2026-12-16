@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "An OnlyOffice zero-day and a critical Oracle Database flaw lead the security desk, alongside the exploited VMware vCenter bug, the NemesIIS worm and an AI-driven Citrix NetScaler attack."
+      "text": "Attackers are now hitting a max-severity SAP NetWeaver flaw and a FortiWeb firewall bug, on top of an OnlyOffice zero-day, a critical Oracle Database patch and the exploited VMware vCenter flaw."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 16, 2026",
+              "head": "Max-severity SAP NetWeaver login flaw now exploited in attacks",
+              "text": "CVE-2026-120017 lets attackers forge SAML sign-on responses and impersonate users on SAP NetWeaver AS ABAP. Onapsis sees automated attacks targeting accounts like SAP* and DDIC. SAP patched it in November; apply now.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+            },
+            {
+              "date": "Dec 16, 2026",
+              "head": "Attackers hit FortiWeb firewall flaw to plant hidden admin accounts",
+              "text": "CVE-2026-142383, rated 9.8, gives unauthenticated attackers admin control of FortiWeb. Lava's honeypot was hit within two hours. Fortinet patched it December 9, but upgrading won't remove planted accounts: check admins and rotate credentials.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+            },
+            {
+              "date": "Dec 16, 2026",
               "head": "CISA orders fast patching of OnlyOffice flaw exploited as zero-day",
               "text": "CVE-2026-142119, rated 9.8, lets unauthenticated attackers run commands on OnlyOffice Workspace on Linux/Mono. Attackers planted webshells before a fix existed, SecurityWeek reports; upgrade to 12.9.0. Federal agencies must patch by December 18.",
               "src": "SecurityWeek",
@@ -88,24 +102,10 @@
             },
             {
               "date": "Dec 15, 2026",
-              "head": "Suspected AI agent exploits critical Citrix NetScaler flaw, steals configs",
-              "text": "CVE-2026-141110 (CVSS 9.4) lets unauthenticated attackers bypass authentication via the NetScaler SVM management interface. Defused Cyber saw a six-hour attack. Update to fixed builds like 14.1-73.64 and keep the SVM interface off untrusted networks.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
-            },
-            {
-              "date": "Dec 15, 2026",
               "head": "NemesIIS Autohunt worm spreads by itself across unpatched IIS servers",
               "text": "ESET found malware that scans the internet for vulnerable IIS and ASP.NET servers, infects them and reports back. Install the December 8 .NET and December 10 IIS updates, reboot, check exposed servers and rotate machine keys.",
               "src": "BleepingComputer",
               "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
-            },
-            {
-              "date": "Dec 15, 2026",
-              "head": "Trend Micro discloses partner portal breach after NemesIIS attack",
-              "text": "Attackers hit a Japan resource server and stole partner portal names, emails, usernames and passwords. Trend Micro reset the affected passwords, saw no unauthorized logins and says its products weren't affected.",
-              "src": "BleepingComputer",
-              "url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
             }
           ]
         },
