@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "A self-spreading NemesIIS worm hits unpatched IIS servers and breaches Trend Micro, a suspected AI agent exploits a critical Citrix NetScaler flaw, and OpenAI launches Skydive for voice control of computers."
+      "text": "An exploited VMware vCenter flaw joins a self-spreading NemesIIS worm and a critical Citrix NetScaler attack, while OpenAI launches Skydive for voice control of computers."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 16, 2026",
+              "head": "CISA flags exploited VMware vCenter flaw that bypasses SSO login",
+              "text": "CVE-2026-123903 (CVSS 9.8) in vCenter's directory service lets unauthenticated attackers skip authentication and possibly create admin accounts. Federal agencies must fix it by December 18. Upgrade to 9.1.2, 9.0.2.0300 or 8.0 Update 3m.",
+              "src": "Cryptika",
+              "url": "https://www.cryptika.com/cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks/"
+            },
+            {
               "date": "Dec 15, 2026",
               "head": "Suspected AI agent exploits critical Citrix NetScaler flaw, steals configs",
               "text": "CVE-2026-141110 (CVSS 9.4) lets unauthenticated attackers bypass authentication via the NetScaler SVM management interface. Defused Cyber saw a six-hour attack. Update to fixed builds like 14.1-73.64 and keep the SVM interface off untrusted networks.",
@@ -99,13 +106,6 @@
               "text": "Lupovis saw attackers use CVE-2026-140097 on exposed Vite dev servers to plant a hidden backdoor that grabs AI coding tool tokens, .env files and cloud keys, then gains root. Patch, revoke AI tool sessions and rotate secrets.",
               "src": "The Hacker News",
               "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-            },
-            {
-              "date": "Dec 14, 2026",
-              "head": "Azure outage hits virtual machines and storage across several regions",
-              "text": "Microsoft traced the outage, which began around 17:30 UTC December 13, to failing host agents, likely from a recent change; it found no sign of a cyberattack. About 80% of affected VMs had recovered by early December 14.",
-              "src": "Cybersecurity News",
-              "url": "https://cybersecuritynews.com/microsoft-azure-services-outage"
             }
           ]
         },
