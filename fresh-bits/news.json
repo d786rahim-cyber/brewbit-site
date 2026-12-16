@@ -1,9 +1,9 @@
 {
-  "updated": "December 15, 2026",
+  "updated": "December 16, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "An exploited VMware vCenter flaw joins a self-spreading NemesIIS worm and a critical Citrix NetScaler attack, while OpenAI launches Skydive for voice control of computers."
+      "text": "An OnlyOffice zero-day and a critical Oracle Database flaw lead the security desk, alongside the exploited VMware vCenter bug, the NemesIIS worm and an AI-driven Citrix NetScaler attack."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 16, 2026",
+              "head": "CISA orders fast patching of OnlyOffice flaw exploited as zero-day",
+              "text": "CVE-2026-142119, rated 9.8, lets unauthenticated attackers run commands on OnlyOffice Workspace on Linux/Mono. Attackers planted webshells before a fix existed, SecurityWeek reports; upgrade to 12.9.0. Federal agencies must patch by December 18.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+            },
+            {
+              "date": "Dec 16, 2026",
+              "head": "Oracle24Shell: critical Oracle Database flaw patched, unverified exploit scripts appear",
+              "text": "CVE-2026-127507, rated 9.8, hits Oracle Database's XML DB component remotely without login. Oracle patched it December 15; SOCRadar says unverified proof-of-concept scripts surfaced, with no confirmed attacks yet. Update 19c, 21c and 23.x.",
+              "src": "SOCRadar",
+              "url": "https://socradar.io/blog/oracle24shell-cve-2026-127507/"
+            },
+            {
+              "date": "Dec 16, 2026",
               "head": "CISA flags exploited VMware vCenter flaw that bypasses SSO login",
               "text": "CVE-2026-123903 (CVSS 9.8) in vCenter's directory service lets unauthenticated attackers skip authentication and possibly create admin accounts. Federal agencies must fix it by December 18. Upgrade to 9.1.2, 9.0.2.0300 or 8.0 Update 3m.",
               "src": "Cryptika",
@@ -92,20 +106,6 @@
               "text": "Attackers hit a Japan resource server and stole partner portal names, emails, usernames and passwords. Trend Micro reset the affected passwords, saw no unauthorized logins and says its products weren't affected.",
               "src": "BleepingComputer",
               "url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks"
-            },
-            {
-              "date": "Dec 15, 2026",
-              "head": "Reuters: IIS flaw used to breach NASA, Energy Department and USPTO",
-              "text": "Reuters confirmed about 80 affected agencies from leaked victim data; researchers estimate more than 300. NASA data showed signs of stolen credentials and email files. Patch unpatched IIS servers now and check for compromise.",
-              "src": "Seoul Economic Daily (Reuters)",
-              "url": "https://en.sedaily.com/world/2026/12/15/microsoft-software-flaw-breaches-nasa-us-energy-department"
-            },
-            {
-              "date": "Dec 14, 2026",
-              "head": "Vite exploit implant steals Claude Code, Codex and cloud credentials",
-              "text": "Lupovis saw attackers use CVE-2026-140097 on exposed Vite dev servers to plant a hidden backdoor that grabs AI coding tool tokens, .env files and cloud keys, then gains root. Patch, revoke AI tool sessions and rotate secrets.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
             }
           ]
         },
@@ -466,27 +466,6 @@
           "title": "Best deals: airlines, hotels and tour operators",
           "blurb": "Deadlines shown on the left. Confirm terms before booking.",
           "items": [
-            {
-              "date": "Hotel · by Dec 15",
-              "head": "World of Hyatt: 3,000 bonus points per three nights",
-              "text": "Earn up to 36,000 points; stays must be completed by December 15.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
-            },
-            {
-              "date": "Rail · by Dec 15",
-              "head": "Interrail: 25% off first and second-class passes",
-              "text": "Passes stay valid for 11 months after activation.",
-              "src": "AFAR",
-              "url": "https://www.afar.com/magazine/best-black-friday-cyber-monday-travel-deals"
-            },
-            {
-              "date": "Rail · by Dec 15",
-              "head": "Great Rail Journeys: up to $500 off per person",
-              "text": "Savings on select escorted train vacations.",
-              "src": "AFAR",
-              "url": "https://www.afar.com/magazine/travel-tuesday"
-            },
             {
               "date": "Airline · by Dec 31",
               "head": "Flying Blue: Promo Rewards award fares",
