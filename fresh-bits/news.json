@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Attackers are now hitting a max-severity SAP NetWeaver flaw and a FortiWeb firewall bug, on top of an OnlyOffice zero-day, a critical Oracle Database patch and the exploited VMware vCenter flaw."
+      "text": "Attackers are hitting a 10.0-rated Cisco firewall VPN flaw, a max-severity SAP NetWeaver bug and a FortiWeb firewall flaw, on top of an OnlyOffice zero-day and the exploited VMware vCenter flaw."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 16, 2026",
+              "head": "Cisco confirms attacks on 10.0-rated ASA and FTD firewall VPN flaw",
+              "text": "CVE-2026-131524 lets unauthenticated attackers run code as root or crash Cisco ASA and FTD firewalls with SSL or IKEv2 remote-access VPN enabled. Cisco confirmed exploitation December 16, Rapid7 reports; there's no workaround, so install fixed builds.",
+              "src": "Rapid7",
+              "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/"
+            },
+            {
+              "date": "Dec 16, 2026",
               "head": "Max-severity SAP NetWeaver login flaw now exploited in attacks",
               "text": "CVE-2026-120017 lets attackers forge SAML sign-on responses and impersonate users on SAP NetWeaver AS ABAP. Onapsis sees automated attacks targeting accounts like SAP* and DDIC. SAP patched it in November; apply now.",
               "src": "SecurityWeek",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-123903 (CVSS 9.8) in vCenter's directory service lets unauthenticated attackers skip authentication and possibly create admin accounts. Federal agencies must fix it by December 18. Upgrade to 9.1.2, 9.0.2.0300 or 8.0 Update 3m.",
               "src": "Cryptika",
               "url": "https://www.cryptika.com/cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks/"
-            },
-            {
-              "date": "Dec 15, 2026",
-              "head": "NemesIIS Autohunt worm spreads by itself across unpatched IIS servers",
-              "text": "ESET found malware that scans the internet for vulnerable IIS and ASP.NET servers, infects them and reports back. Install the December 8 .NET and December 10 IIS updates, reboot, check exposed servers and rotate machine keys.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
             }
           ]
         },
