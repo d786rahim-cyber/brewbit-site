@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Attackers are hitting a 10.0-rated Cisco firewall VPN flaw, a max-severity SAP NetWeaver bug and a FortiWeb firewall flaw, on top of an OnlyOffice zero-day and the exploited VMware vCenter flaw."
+      "text": "A Barracuda email gateway zero-day and a Justice Department breach via NemesIIS join attacks on Cisco firewall VPNs, SAP NetWeaver, FortiWeb and VMware vCenter."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 16, 2026",
+              "head": "Barracuda email gateway zero-day exploited to gain root access",
+              "text": "CVE-2026-151754, rated 9.2, lets attackers inject commands into Barracuda ESG appliances without logging in. Barracuda saw limited exploitation that planted files and wiped logs. Update to build 9.4.0.033, then check for signs of compromise.",
+              "src": "SecurityOnline",
+              "url": "https://securityonline.info/barracuda-esg-command-injection-cve-2026-151754/"
+            },
+            {
+              "date": "Dec 16, 2026",
+              "head": "Justice Department confirms hack of emergency alert system via NemesIIS",
+              "text": "DOJ took a legacy staff emergency notification system offline after attackers exploited the NemesIIS IIS flaw. Logs suggest access to employees' phone numbers and texts. BleepingComputer ties it to a wider AI-driven wave hitting government servers.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+            },
+            {
+              "date": "Dec 16, 2026",
               "head": "Cisco confirms attacks on 10.0-rated ASA and FTD firewall VPN flaw",
               "text": "CVE-2026-131524 lets unauthenticated attackers run code as root or crash Cisco ASA and FTD firewalls with SSL or IKEv2 remote-access VPN enabled. Cisco confirmed exploitation December 16, Rapid7 reports; there's no workaround, so install fixed builds.",
               "src": "Rapid7",
@@ -85,20 +99,6 @@
               "text": "CVE-2026-142383, rated 9.8, gives unauthenticated attackers admin control of FortiWeb. Lava's honeypot was hit within two hours. Fortinet patched it December 9, but upgrading won't remove planted accounts: check admins and rotate credentials.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "CISA orders fast patching of OnlyOffice flaw exploited as zero-day",
-              "text": "CVE-2026-142119, rated 9.8, lets unauthenticated attackers run commands on OnlyOffice Workspace on Linux/Mono. Attackers planted webshells before a fix existed, SecurityWeek reports; upgrade to 12.9.0. Federal agencies must patch by December 18.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "Oracle24Shell: critical Oracle Database flaw patched, unverified exploit scripts appear",
-              "text": "CVE-2026-127507, rated 9.8, hits Oracle Database's XML DB component remotely without login. Oracle patched it December 15; SOCRadar says unverified proof-of-concept scripts surfaced, with no confirmed attacks yet. Update 19c, 21c and 23.x.",
-              "src": "SOCRadar",
-              "url": "https://socradar.io/blog/oracle24shell-cve-2026-127507/"
             },
             {
               "date": "Dec 16, 2026",
