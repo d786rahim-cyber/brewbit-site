@@ -1,9 +1,9 @@
 {
-  "updated": "December 16, 2026",
+  "updated": "December 17, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "A Barracuda email gateway zero-day and a Justice Department breach via NemesIIS join attacks on Cisco firewall VPNs, SAP NetWeaver, FortiWeb and VMware vCenter."
+      "text": "Attackers are now exploiting Microsoft's IIS2Bleed and a Drupal JSON:API flaw, on top of Barracuda, Cisco firewall and SAP attacks, while Google ships Lyria 4 and Oracle finishes its Abilene AI campus."
     },
     {
       "desk": "Coffee",
@@ -38,25 +38,25 @@
               "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
             },
             {
+              "date": "Dec 15, 2026",
+              "head": "Google's Lyria 4 plans whole songs, then edits single sections",
+              "text": "Lyria 4 builds a timestamped song plan first, so users can rework one section or swap instruments without regenerating the track. It's in Flow Music, the Gemini API and AI Studio, at 10 cents per song for developers.",
+              "src": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+            },
+            {
+              "date": "Dec 15, 2026",
+              "head": "Nvidia releases open Nemotron 3.5 Decision model for agent choices",
+              "text": "The 8B open-weight model scores options instead of writing text, for agent tasks like tool calling, routing and prompt-injection checks. Nvidia estimates about 20% of agent decisions are simple enough for it, VentureBeat reports.",
+              "src": "VentureBeat",
+              "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision"
+            },
+            {
               "date": "Dec 11, 2026",
               "head": "OpenAI releases GPT-6.3 Astra with native audio and video perception",
               "text": "The model rolled out to Plus, Pro, Business, Edu and Enterprise users, according to the AI eNews digest. Its system card reports code execution in Chrome's renderer in 90% of tests, up from 60% for GPT-6.2 Astra.",
               "src": "AI eNews",
               "url": "https://aienews.org/digest/2026-12-12/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "Robotics data startup Mecka raises $126 million at a $1.4 billion valuation",
-              "text": "Lightspeed led the Series C, which came two months after a $60 million Series B, according to The Neuron's daily roundup. Mecka supplies training data for robots.",
-              "src": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "Meta's Muse Ember 1.1 gets cheaper and smarter but hallucinates more",
-              "text": "The budget model scored 41 on Artificial Analysis' Intelligence Index, five points above its predecessor, and costs about 43% less per task. Its hallucination rate rose from 17.4% to 24.2%.",
-              "src": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
             }
           ]
         },
@@ -66,18 +66,25 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 17, 2026",
+              "head": "Microsoft confirms attacks on IIS2Bleed flaw that leaks Windows server memory",
+              "text": "CVE-2026-145705, rated 7.5, lets unauthenticated attackers read heap memory through HTTP.sys, possibly leaking machineKeys that enable code execution. Microsoft confirmed exploitation December 16; CISA set a December 19 federal deadline. Patch, then rotate exposed secrets.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+            },
+            {
+              "date": "Dec 17, 2026",
+              "head": "Drupal warns of actively exploited JSON:API flaw exposing restricted data",
+              "text": "CVE-2026-154269 lets unauthenticated attackers pull restricted data through Drupal's JSON:API module on default setups. Drupal says it's being exploited. Update to 10.6.24, 11.4.15, 11.5.1 or 12.0.1, or disable JSON:API.",
+              "src": "Cyberpress",
+              "url": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
+            },
+            {
               "date": "Dec 16, 2026",
               "head": "Barracuda email gateway zero-day exploited to gain root access",
               "text": "CVE-2026-151754, rated 9.2, lets attackers inject commands into Barracuda ESG appliances without logging in. Barracuda saw limited exploitation that planted files and wiped logs. Update to build 9.4.0.033, then check for signs of compromise.",
               "src": "SecurityOnline",
               "url": "https://securityonline.info/barracuda-esg-command-injection-cve-2026-151754/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "Justice Department confirms hack of emergency alert system via NemesIIS",
-              "text": "DOJ took a legacy staff emergency notification system offline after attackers exploited the NemesIIS IIS flaw. Logs suggest access to employees' phone numbers and texts. BleepingComputer ties it to a wider AI-driven wave hitting government servers.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
             },
             {
               "date": "Dec 16, 2026",
@@ -88,24 +95,17 @@
             },
             {
               "date": "Dec 16, 2026",
+              "head": "Justice Department confirms hack of emergency alert system via NemesIIS",
+              "text": "DOJ took a legacy staff emergency notification system offline after attackers exploited the NemesIIS IIS flaw. Logs suggest access to employees' phone numbers and texts. BleepingComputer ties it to a wider AI-driven wave hitting government servers.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+            },
+            {
+              "date": "Dec 16, 2026",
               "head": "Max-severity SAP NetWeaver login flaw now exploited in attacks",
               "text": "CVE-2026-120017 lets attackers forge SAML sign-on responses and impersonate users on SAP NetWeaver AS ABAP. Onapsis sees automated attacks targeting accounts like SAP* and DDIC. SAP patched it in November; apply now.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "Attackers hit FortiWeb firewall flaw to plant hidden admin accounts",
-              "text": "CVE-2026-142383, rated 9.8, gives unauthenticated attackers admin control of FortiWeb. Lava's honeypot was hit within two hours. Fortinet patched it December 9, but upgrading won't remove planted accounts: check admins and rotate credentials.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "CISA flags exploited VMware vCenter flaw that bypasses SSO login",
-              "text": "CVE-2026-123903 (CVSS 9.8) in vCenter's directory service lets unauthenticated attackers skip authentication and possibly create admin accounts. Federal agencies must fix it by December 18. Upgrade to 9.1.2, 9.0.2.0300 or 8.0 Update 3m.",
-              "src": "Cryptika",
-              "url": "https://www.cryptika.com/cisa-warns-of-critical-vmware-vcenter-vulnerability-exploited-in-attacks/"
             }
           ]
         },
@@ -114,6 +114,13 @@
           "title": "IT infrastructure",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 16, 2026",
+              "head": "Oracle finishes its gigawatt-scale Abilene AI campus ahead of schedule",
+              "text": "Oracle says the Texas AI data center campus is complete early, helping cloud revenue growth. It reported $22.1 billion in fiscal second-quarter revenue, up 38% from a year earlier, KTXS reports.",
+              "src": "KTXS",
+              "url": "https://ktxs.com/news/texas/oracle-announces-completion-of-gigawatt-scale-ai-data-center-campus-in-abilene"
+            },
             {
               "date": "Dec 11, 2026",
               "head": "ERCOT: two-thirds of planned Texas data centers have no customer yet",
@@ -134,13 +141,6 @@
               "text": "It is the carrier's first large self-built AI data center outside mainland China, launched alongside new international AI services.",
               "src": "The Neuron",
               "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "head": "TeraWulf plans $5 billion in bonds for a 401 MW Kentucky campus leased by Anthropic",
-              "text": "The Hawesville, Kentucky site is leased to Anthropic, with Google guaranteeing the rent. Morgan Stanley leads the junk-bond sale, first reported by the FT.",
-              "src": "Best Productivity Resources",
-              "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026"
             }
           ]
         }
