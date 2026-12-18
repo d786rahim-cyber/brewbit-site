@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "The State Department takes systems offline and a cyberattack halts Orlen's gas trading, as attackers exploit Microsoft's IIS2Bleed, Drupal, Barracuda and Cisco firewall flaws; Google ships Lyria 4 and Oracle finishes its Abilene AI campus."
+      "text": "A Redis supply chain breach and an exploited PingAM identity flaw join State Department and Orlen incidents and attacks on Microsoft's IIS2Bleed and Drupal; Google ships Lyria 4 and Oracle finishes its Abilene AI campus."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 17, 2026",
+              "head": "Redis breach: stolen tokens hit GitHub repos and customer backups",
+              "text": "Attackers used compromised GitHub tokens to plant malicious workflows in nine public Redis repositories and stole 8.4 MB of backups from 26 databases. Redis replaced its APT signing key; anyone installing Redis since December 14 should follow its guidance.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+            },
+            {
+              "date": "Dec 17, 2026",
+              "head": "CISA flags exploited Ping Identity PingAM flaw granting elevated access",
+              "text": "CVE-2026-133146 lets unauthenticated attackers register reserved usernames on self-hosted PingAM up to 8.1.1 when self-registration is exposed. CISA set a December 20 federal deadline; restrict self-registration and review new accounts.",
+              "src": "Mallory",
+              "url": "https://mallory.ai/stories/01a2856a-2a59-7f6e-af31-09f41fbdfd79"
+            },
+            {
+              "date": "Dec 17, 2026",
               "head": "State Department takes systems offline over potential security incident",
               "text": "An internal memo obtained by Reuters says the department shut some systems down as a precaution while its incident response team investigates. Officials haven't confirmed an attack or data theft. It follows a wave of AI-powered breaches at US agencies.",
               "src": "Newsweek via AOL",
@@ -92,20 +106,6 @@
               "text": "CVE-2026-154269 lets unauthenticated attackers pull restricted data through Drupal's JSON:API module on default setups. Drupal says it's being exploited. Update to 10.6.24, 11.4.15, 11.5.1 or 12.0.1, or disable JSON:API.",
               "src": "Cyberpress",
               "url": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "Barracuda email gateway zero-day exploited to gain root access",
-              "text": "CVE-2026-151754, rated 9.2, lets attackers inject commands into Barracuda ESG appliances without logging in. Barracuda saw limited exploitation that planted files and wiped logs. Update to build 9.4.0.033, then check for signs of compromise.",
-              "src": "SecurityOnline",
-              "url": "https://securityonline.info/barracuda-esg-command-injection-cve-2026-151754/"
-            },
-            {
-              "date": "Dec 16, 2026",
-              "head": "Cisco confirms attacks on 10.0-rated ASA and FTD firewall VPN flaw",
-              "text": "CVE-2026-131524 lets unauthenticated attackers run code as root or crash Cisco ASA and FTD firewalls with SSL or IKEv2 remote-access VPN enabled. Cisco confirmed exploitation December 16, Rapid7 reports; there's no workaround, so install fixed builds.",
-              "src": "Rapid7",
-              "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/"
             }
           ]
         },
