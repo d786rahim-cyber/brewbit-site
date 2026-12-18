@@ -1,9 +1,9 @@
 {
-  "updated": "December 17, 2026",
+  "updated": "December 18, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "A Redis supply chain breach and an exploited PingAM identity flaw join State Department and Orlen incidents and attacks on Microsoft's IIS2Bleed and Drupal; Google ships Lyria 4 and Oracle finishes its Abilene AI campus."
+      "text": "An exploited ServiceNow AI Platform flaw and a Redis supply chain breach lead the security desk, alongside the PingAM and IIS2Bleed attacks and incidents at the State Department and Orlen."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 18, 2026",
+              "head": "ServiceNow confirms attacks on critical AI Platform sandbox escape",
+              "text": "CVE-2026-138442, rated 9.3, lets unauthenticated attackers run code on ServiceNow AI Platform instances. ServiceNow confirmed limited exploitation before the fix and notified affected customers. Hosted instances are patched; self-hosted customers should update now.",
+              "src": "First Hackers News",
+              "url": "https://firsthackersnews.com/servicenow-ai-platform-critical-vulnerability-cve-2026-138442/"
+            },
+            {
               "date": "Dec 17, 2026",
               "head": "Redis breach: stolen tokens hit GitHub repos and customer backups",
               "text": "Attackers used compromised GitHub tokens to plant malicious workflows in nine public Redis repositories and stole 8.4 MB of backups from 26 databases. Redis replaced its APT signing key; anyone installing Redis since December 14 should follow its guidance.",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-145705, rated 7.5, lets unauthenticated attackers read heap memory through HTTP.sys, possibly leaking machineKeys that enable code execution. Microsoft confirmed exploitation December 16; CISA set a December 19 federal deadline. Patch, then rotate exposed secrets.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-            },
-            {
-              "date": "Dec 17, 2026",
-              "head": "Drupal warns of actively exploited JSON:API flaw exposing restricted data",
-              "text": "CVE-2026-154269 lets unauthenticated attackers pull restricted data through Drupal's JSON:API module on default setups. Drupal says it's being exploited. Update to 10.6.24, 11.4.15, 11.5.1 or 12.0.1, or disable JSON:API.",
-              "src": "Cyberpress",
-              "url": "https://cyberpress.org/critical-drupal-jsonapi-vulnerability/"
             }
           ]
         },
@@ -301,13 +301,6 @@
           "title": "Ride and race calendar",
           "blurb": "US and world events coming up.",
           "items": [
-            {
-              "date": "Dec 17, 2026",
-              "head": "Visma media day, La Nucía, Spain",
-              "text": "Visma-Lease a Bike plans to reveal full details of its new Nike-backed gravel team at its media day.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/nike-expands-cycling-comeback-as-plugge-confirms-plans-for-new-visma-gravel-team/"
-            },
             {
               "date": "Apr 24–25, 2027",
               "head": "Texas MS 150: Houston and Austin to College Station",
