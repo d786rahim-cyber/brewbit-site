@@ -1,9 +1,9 @@
 {
-  "updated": "December 18, 2026",
+  "updated": "December 19, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "FreshBooks pulls its accounting platform offline and ServiceNow confirms an exploited AI Platform flaw, alongside the Redis supply chain breach, PingAM and IIS2Bleed attacks and the State Department incident."
+      "text": "A 1Password breach born from a fake job interview and critical VMware ESX patches join FreshBooks' outage, ServiceNow's exploited AI Platform flaw and the Redis supply chain breach."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,20 @@
           "items": [
             {
               "date": "Dec 18, 2026",
+              "head": "Fake job interview led to 1Password breach of customer account data",
+              "text": "A fake recruiter's coding test let attackers steal a developer's GitHub token, push malicious code and pull names, emails, SRP verifiers and recovery tokens for some US users. 1Password says vaults weren't accessed and the data can't unlock accounts.",
+              "src": "SecurityWeek",
+              "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+            },
+            {
+              "date": "Dec 18, 2026",
+              "head": "Broadcom patches critical VMware ESX flaws, including a VM escape",
+              "text": "Broadcom fixed 13 flaws across ESX, Workstation, Fusion and vCenter. The worst, rated 9.3, let a VM admin with 3D acceleration run code on the host. No exploitation is reported; ESX 8.0 users should install ESXi80U3m.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+            },
+            {
+              "date": "Dec 18, 2026",
               "head": "FreshBooks takes accounting platform offline after security threat",
               "text": "FreshBooks isolated its cloud accounting, invoicing, payments and payroll systems on December 17 after spotting a threat targeting them. It says it has found no sign account data was affected and is targeting weekend restoration, BleepingComputer reports.",
               "src": "BleepingComputer",
@@ -92,20 +106,6 @@
               "text": "CVE-2026-133146 lets unauthenticated attackers register reserved usernames on self-hosted PingAM up to 8.1.1 when self-registration is exposed. CISA set a December 20 federal deadline; restrict self-registration and review new accounts.",
               "src": "Mallory",
               "url": "https://mallory.ai/stories/01a2856a-2a59-7f6e-af31-09f41fbdfd79"
-            },
-            {
-              "date": "Dec 17, 2026",
-              "head": "State Department takes systems offline over potential security incident",
-              "text": "An internal memo obtained by Reuters says the department shut some systems down as a precaution while its incident response team investigates. Officials haven't confirmed an attack or data theft. It follows a wave of AI-powered breaches at US agencies.",
-              "src": "Newsweek via AOL",
-              "url": "https://www.aol.com/articles/us-state-department-probing-security-185039000.html"
-            },
-            {
-              "date": "Dec 17, 2026",
-              "head": "Microsoft confirms attacks on IIS2Bleed flaw that leaks Windows server memory",
-              "text": "CVE-2026-145705, rated 7.5, lets unauthenticated attackers read heap memory through HTTP.sys, possibly leaking machineKeys that enable code execution. Microsoft confirmed exploitation December 16; CISA set a December 19 federal deadline. Patch, then rotate exposed secrets.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
             }
           ]
         },
