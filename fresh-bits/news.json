@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "An exploited ServiceNow AI Platform flaw and a Redis supply chain breach lead the security desk, alongside the PingAM and IIS2Bleed attacks and incidents at the State Department and Orlen."
+      "text": "FreshBooks pulls its accounting platform offline and ServiceNow confirms an exploited AI Platform flaw, alongside the Redis supply chain breach, PingAM and IIS2Bleed attacks and the State Department incident."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 18, 2026",
+              "head": "FreshBooks takes accounting platform offline after security threat",
+              "text": "FreshBooks isolated its cloud accounting, invoicing, payments and payroll systems on December 17 after spotting a threat targeting them. It says it has found no sign account data was affected and is targeting weekend restoration, BleepingComputer reports.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+            },
+            {
+              "date": "Dec 18, 2026",
               "head": "ServiceNow confirms attacks on critical AI Platform sandbox escape",
               "text": "CVE-2026-138442, rated 9.3, lets unauthenticated attackers run code on ServiceNow AI Platform instances. ServiceNow confirmed limited exploitation before the fix and notified affected customers. Hosted instances are patched; self-hosted customers should update now.",
               "src": "First Hackers News",
@@ -92,13 +99,6 @@
               "text": "An internal memo obtained by Reuters says the department shut some systems down as a precaution while its incident response team investigates. Officials haven't confirmed an attack or data theft. It follows a wave of AI-powered breaches at US agencies.",
               "src": "Newsweek via AOL",
               "url": "https://www.aol.com/articles/us-state-department-probing-security-185039000.html"
-            },
-            {
-              "date": "Dec 17, 2026",
-              "head": "Cyberattack forces Poland's Orlen to halt gas trading",
-              "text": "Orlen halted gas trading on the Polish power exchange and cut its Plock refinery off from IT systems, Reuters reports. Refineries kept running, but some petrol-station card payments failed. A spokesperson said the attack likely came 'from the East.'",
-              "src": "Cybernews (Reuters)",
-              "url": "https://cybernews.com/news/orlen-poland-cyberattack-gas-trading-disruption/"
             },
             {
               "date": "Dec 17, 2026",
