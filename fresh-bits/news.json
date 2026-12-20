@@ -1,9 +1,9 @@
 {
-  "updated": "December 19, 2026",
+  "updated": "December 20, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "A critical SonicWall SMA 1000 flaw under suspected attack joins the 1Password breach, critical VMware ESX patches, FreshBooks' outage and ServiceNow's exploited AI Platform flaw."
+      "text": "A CSG Forte security incident knocks out payments for ISPs and towns, as a critical SonicWall flaw draws attacks and FreshBooks, 1Password and VMware stories continue."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 20, 2026",
+              "head": "CSG Forte security incident knocks out payments for ISPs and towns",
+              "text": "Payment processor CSG Forte has been responding to a security incident since December 17, disrupting card, ACH and online bill payments for telecom customers, local governments and software platforms. Recovery is phased, with no restoration estimate.",
+              "src": "OT Ecosystem",
+              "url": "https://otecosystem.com/csg-forte-cyberattack-payment-outage/"
+            },
+            {
               "date": "Dec 18, 2026",
               "head": "SonicWall warns of critical SMA 1000 flaw targeted in attacks",
               "text": "CVE-2026-152654 is an authentication bypass in the SMA 1000 management REST API that can let remote attackers hijack the appliance's operating system. SonicWall sees suspected exploitation attempts; update to 12.4.3-04052 or later.",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-138442, rated 9.3, lets unauthenticated attackers run code on ServiceNow AI Platform instances. ServiceNow confirmed limited exploitation before the fix and notified affected customers. Hosted instances are patched; self-hosted customers should update now.",
               "src": "First Hackers News",
               "url": "https://firsthackersnews.com/servicenow-ai-platform-critical-vulnerability-cve-2026-138442/"
-            },
-            {
-              "date": "Dec 17, 2026",
-              "head": "Redis breach: stolen tokens hit GitHub repos and customer backups",
-              "text": "Attackers used compromised GitHub tokens to plant malicious workflows in nine public Redis repositories and stole 8.4 MB of backups from 26 databases. Redis replaced its APT signing key; anyone installing Redis since December 14 should follow its guidance.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
             }
           ]
         },
