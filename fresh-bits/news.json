@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "A 1Password breach born from a fake job interview and critical VMware ESX patches join FreshBooks' outage, ServiceNow's exploited AI Platform flaw and the Redis supply chain breach."
+      "text": "A critical SonicWall SMA 1000 flaw under suspected attack joins the 1Password breach, critical VMware ESX patches, FreshBooks' outage and ServiceNow's exploited AI Platform flaw."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 18, 2026",
+              "head": "SonicWall warns of critical SMA 1000 flaw targeted in attacks",
+              "text": "CVE-2026-152654 is an authentication bypass in the SMA 1000 management REST API that can let remote attackers hijack the appliance's operating system. SonicWall sees suspected exploitation attempts; update to 12.4.3-04052 or later.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+            },
+            {
+              "date": "Dec 18, 2026",
               "head": "Fake job interview led to 1Password breach of customer account data",
               "text": "A fake recruiter's coding test let attackers steal a developer's GitHub token, push malicious code and pull names, emails, SRP verifiers and recovery tokens for some US users. 1Password says vaults weren't accessed and the data can't unlock accounts.",
               "src": "SecurityWeek",
@@ -99,13 +106,6 @@
               "text": "Attackers used compromised GitHub tokens to plant malicious workflows in nine public Redis repositories and stole 8.4 MB of backups from 26 databases. Redis replaced its APT signing key; anyone installing Redis since December 14 should follow its guidance.",
               "src": "BleepingComputer",
               "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-            },
-            {
-              "date": "Dec 17, 2026",
-              "head": "CISA flags exploited Ping Identity PingAM flaw granting elevated access",
-              "text": "CVE-2026-133146 lets unauthenticated attackers register reserved usernames on self-hosted PingAM up to 8.1.1 when self-registration is exposed. CISA set a December 20 federal deadline; restrict self-registration and review new accounts.",
-              "src": "Mallory",
-              "url": "https://mallory.ai/stories/01a2856a-2a59-7f6e-af31-09f41fbdfd79"
             }
           ]
         },
