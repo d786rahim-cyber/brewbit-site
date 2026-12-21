@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "A critical Keycloak identity flaw suspected in attacks joins the CSG Forte payment outage, a SonicWall SMA 1000 flaw, the 1Password breach and FreshBooks' outage."
+      "text": "AdvancedMD confirms an intrusion behind a platform outage at 14,000 practices, joining a critical Keycloak flaw, the CSG Forte payment outage, a SonicWall SMA 1000 flaw and the 1Password breach."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 21, 2026",
+              "head": "AdvancedMD confirms intrusion behind outage hitting 14,000 medical practices",
+              "text": "AdvancedMD found unauthorized activity and took its whole platform offline December 17, including EHR, ePrescribing and claims, for about 65,000 practitioners. It begins a partial restore December 21; every user must reset their password.",
+              "src": "HOL",
+              "url": "https://hol.org/blog/advancedmd-outage-security-concern"
+            },
+            {
+              "date": "Dec 21, 2026",
               "head": "Critical Keycloak flaw suspected in account hijacking attacks",
               "text": "CVE-2026-127227, rated 9.6, lets an attacker with any brokered login, such as Google or Entra ID, take over local Keycloak accounts including realm admins, without password or MFA. Public exploit code exists; update to Keycloak 26.8.3.",
               "src": "Secure.com",
@@ -92,13 +99,6 @@
               "text": "A fake recruiter's coding test let attackers steal a developer's GitHub token, push malicious code and pull names, emails, SRP verifiers and recovery tokens for some US users. 1Password says vaults weren't accessed and the data can't unlock accounts.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-            },
-            {
-              "date": "Dec 18, 2026",
-              "head": "Broadcom patches critical VMware ESX flaws, including a VM escape",
-              "text": "Broadcom fixed 13 flaws across ESX, Workstation, Fusion and vCenter. The worst, rated 9.3, let a VM admin with 3D acceleration run code on the host. No exploitation is reported; ESX 8.0 users should install ESXi80U3m.",
-              "src": "The Hacker News",
-              "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
             },
             {
               "date": "Dec 18, 2026",
