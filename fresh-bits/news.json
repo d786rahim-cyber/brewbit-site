@@ -1,9 +1,9 @@
 {
-  "updated": "December 20, 2026",
+  "updated": "December 21, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "A CSG Forte security incident knocks out payments for ISPs and towns, as a critical SonicWall flaw draws attacks and FreshBooks, 1Password and VMware stories continue."
+      "text": "A critical Keycloak identity flaw suspected in attacks joins the CSG Forte payment outage, a SonicWall SMA 1000 flaw, the 1Password breach and FreshBooks' outage."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 21, 2026",
+              "head": "Critical Keycloak flaw suspected in account hijacking attacks",
+              "text": "CVE-2026-127227, rated 9.6, lets an attacker with any brokered login, such as Google or Entra ID, take over local Keycloak accounts including realm admins, without password or MFA. Public exploit code exists; update to Keycloak 26.8.3.",
+              "src": "Secure.com",
+              "url": "https://www.secure.com/news/keycloak-vulnerability-cve-2026-127227"
+            },
+            {
               "date": "Dec 20, 2026",
               "head": "CSG Forte security incident knocks out payments for ISPs and towns",
               "text": "Payment processor CSG Forte has been responding to a security incident since December 17, disrupting card, ACH and online bill payments for telecom customers, local governments and software platforms. Recovery is phased, with no restoration estimate.",
@@ -99,13 +106,6 @@
               "text": "FreshBooks isolated its cloud accounting, invoicing, payments and payroll systems on December 17 after spotting a threat targeting them. It says it has found no sign account data was affected and is targeting weekend restoration, BleepingComputer reports.",
               "src": "BleepingComputer",
               "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-            },
-            {
-              "date": "Dec 18, 2026",
-              "head": "ServiceNow confirms attacks on critical AI Platform sandbox escape",
-              "text": "CVE-2026-138442, rated 9.3, lets unauthenticated attackers run code on ServiceNow AI Platform instances. ServiceNow confirmed limited exploitation before the fix and notified affected customers. Hosted instances are patched; self-hosted customers should update now.",
-              "src": "First Hackers News",
-              "url": "https://firsthackersnews.com/servicenow-ai-platform-critical-vulnerability-cve-2026-138442/"
             }
           ]
         },
