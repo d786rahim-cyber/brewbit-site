@@ -1,9 +1,9 @@
 {
-  "updated": "December 21, 2026",
+  "updated": "December 22, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "AdvancedMD confirms an intrusion behind a platform outage at 14,000 practices, joining a critical Keycloak flaw, the CSG Forte payment outage, a SonicWall SMA 1000 flaw and the 1Password breach."
+      "text": "A critical Node.js 26 flaw joins AdvancedMD's outage at 14,000 practices, a Keycloak identity flaw suspected in attacks, the CSG Forte payment outage and a SonicWall SMA 1000 flaw."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 22, 2026",
+              "head": "Critical Node.js 26 flaw lets malformed JSON crash apps or run code",
+              "text": "CVE-2026-143945, rated 9.8, is a use-after-free in V8's JSON.parse that remote, unauthenticated attackers could trigger in Node.js 26 before 26.15.1. Node's team reproduced code execution; no attacks are confirmed. Google Cloud warned users December 21.",
+              "src": "Cybersecurity News",
+              "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"
+            },
+            {
               "date": "Dec 21, 2026",
               "head": "AdvancedMD confirms intrusion behind outage hitting 14,000 medical practices",
               "text": "AdvancedMD found unauthorized activity and took its whole platform offline December 17, including EHR, ePrescribing and claims, for about 65,000 practitioners. It begins a partial restore December 21; every user must reset their password.",
@@ -99,13 +106,6 @@
               "text": "A fake recruiter's coding test let attackers steal a developer's GitHub token, push malicious code and pull names, emails, SRP verifiers and recovery tokens for some US users. 1Password says vaults weren't accessed and the data can't unlock accounts.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-            },
-            {
-              "date": "Dec 18, 2026",
-              "head": "FreshBooks takes accounting platform offline after security threat",
-              "text": "FreshBooks isolated its cloud accounting, invoicing, payments and payroll systems on December 17 after spotting a threat targeting them. It says it has found no sign account data was affected and is targeting weekend restoration, BleepingComputer reports.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
             }
           ]
         },
