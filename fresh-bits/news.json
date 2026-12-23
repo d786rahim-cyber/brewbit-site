@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "CISA orders urgent ServiceNow patching as a critical Node.js flaw, AdvancedMD's outage, a Keycloak identity flaw and the CSG Forte payment outage dominate the security desk."
+      "text": "Ivanti pulls its ITSM Cloud offline after an AI-assisted attack, as CISA orders urgent ServiceNow patching and Node.js, Keycloak, AdvancedMD and CSG Forte stories continue."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 23, 2026",
+              "head": "Ivanti takes ITSM Cloud offline after AI-assisted attack; rotate credentials",
+              "text": "Ivanti pulled its cloud help-desk platform offline on December 20 after attackers, apparently using AI penetration-testing tools, harvested credentials later used in some customer environments. No zero-day was involved; Ivanti urges customers to rotate listed credentials immediately.",
+              "src": "Neowin",
+              "url": "https://www.neowin.net/news/ivanti-takes-itsm-cloud-platform-offline-after-ai-powered-cybersecurity-incident/"
+            },
+            {
+              "date": "Dec 23, 2026",
               "head": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
               "text": "CISA added CVE-2026-138442, a 9.3-rated sandbox escape letting unauthenticated attackers run code, to its exploited list and gave agencies until December 25. ServiceNow saw limited exploitation; self-hosted customers should update promptly.",
               "src": "SecurityWeek",
@@ -99,13 +106,6 @@
               "text": "Payment processor CSG Forte has been responding to a security incident since December 17, disrupting card, ACH and online bill payments for telecom customers, local governments and software platforms. Recovery is phased, with no restoration estimate.",
               "src": "OT Ecosystem",
               "url": "https://otecosystem.com/csg-forte-cyberattack-payment-outage/"
-            },
-            {
-              "date": "Dec 18, 2026",
-              "head": "SonicWall warns of critical SMA 1000 flaw targeted in attacks",
-              "text": "CVE-2026-152654 is an authentication bypass in the SMA 1000 management REST API that can let remote attackers hijack the appliance's operating system. SonicWall sees suspected exploitation attempts; update to 12.4.3-04052 or later.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
             }
           ]
         },
