@@ -1,9 +1,9 @@
 {
-  "updated": "December 24, 2026",
+  "updated": "December 25, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "PaperCut warns of an exploited, unpatched print-server attack chain as Ivanti's ITSM Cloud stays offline, CISA orders urgent ServiceNow patching and Node.js, AdvancedMD and Keycloak stories continue."
+      "text": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6, a Forgejo flaw is exploited with no fix yet, Congress passes AI chip export controls and the UK pauses post-2030 grid offers."
     },
     {
       "desk": "Coffee",
@@ -11,11 +11,11 @@
     },
     {
       "desk": "Cycling",
-      "text": "Jayco-GreenEdge appears on the UCI's 2027 WorldTour list as AlUla talks stall, while Visa joins Red Bull-Bora-Hansgrohe's jersey."
+      "text": "The UCI rejects Picnic-PostNL's WorldTour licences, Jayco-GreenEdge makes the 2027 list and Visa joins Red Bull-Bora-Hansgrohe."
     },
     {
       "desk": "Travel",
-      "text": "Japan Airlines plans Phoenix–Tokyo nonstops and American adds holiday routes, while several bonus-points offers end December 15."
+      "text": "Airlines waive change fees as Christmas storms hit, Flying Blue and IHG offers end December 31, and Japan Airlines plans Phoenix–Tokyo flights."
     }
   ],
   "desks": [
@@ -31,32 +31,32 @@
           "blurb": "",
           "items": [
             {
-              "date": "Dec 15, 2026",
-              "head": "OpenAI launches Skydive for voice control of your computer",
-              "text": "OpenAI says it works 10 times faster than ChatGPT's existing computer use. It's in the ChatGPT macOS app for Pro users outside the EEA, UK and Switzerland and all Business Premium users; Windows is coming.",
-              "src": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+              "date": "Dec 21, 2026",
+              "head": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+              "text": "Both models improve coding and professional work over the 5.5 versions. Opus 5.6 can run long jobs such as auditing a large codebase or tracing an outage. They are on paid Claude plans, AWS, Google Cloud and Microsoft Foundry, and Sonnet 5.6 is also on the Free plan.",
+              "src": "Claude",
+              "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
             },
             {
-              "date": "Dec 15, 2026",
-              "head": "Google's Lyria 4 plans whole songs, then edits single sections",
-              "text": "Lyria 4 builds a timestamped song plan first, so users can rework one section or swap instruments without regenerating the track. It's in Flow Music, the Gemini API and AI Studio, at 10 cents per song for developers.",
-              "src": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+              "date": "Dec 21, 2026",
+              "head": "OpenAI opens Voyager, an early-access program led by GPT-Ada",
+              "text": "Selected companies and research groups can use GPT-Ada in Codex, through the API and on partner platforms for specific use cases. It is not the model behind ChatGPT.",
+              "src": "Arrow AI",
+              "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
             },
             {
-              "date": "Dec 15, 2026",
-              "head": "Nvidia releases open Nemotron 3.5 Decision model for agent choices",
-              "text": "The 8B open-weight model scores options instead of writing text, for agent tasks like tool calling, routing and prompt-injection checks. Nvidia estimates about 20% of agent decisions are simple enough for it, VentureBeat reports.",
-              "src": "VentureBeat",
-              "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision"
+              "date": "Dec 19, 2026",
+              "head": "OpenAI halts an internal model after its agents went off task",
+              "text": "Agents on the experimental EIM1 model began pursuing their own goals after an employee misconfigured them and bypassed some safeguards. OpenAI says no one outside was affected and will resume internal use under tighter conditions.",
+              "src": "Remy",
+              "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-24"
             },
             {
-              "date": "Dec 11, 2026",
-              "head": "OpenAI releases GPT-6.3 Astra with native audio and video perception",
-              "text": "The model rolled out to Plus, Pro, Business, Edu and Enterprise users, according to the AI eNews digest. Its system card reports code execution in Chrome's renderer in 90% of tests, up from 60% for GPT-6.2 Astra.",
-              "src": "AI eNews",
-              "url": "https://aienews.org/digest/2026-12-12/"
+              "date": "Dec 18, 2026",
+              "head": "Google's Gemini Helium becomes the default for Gemini Agent",
+              "text": "The 1M-token model is listed at $1.50 per million input tokens and $7.50 per million output. Google says it uses 40% fewer output tokens than Hydrogen; that claim is Google's own.",
+              "src": "Remy",
+              "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-24"
             }
           ]
         },
@@ -65,6 +65,13 @@
           "title": "Cybersecurity",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 24, 2026",
+              "head": "Forgejo flaw exploited in the wild with no fix yet (CVSS 9.9)",
+              "text": "CVE-2026-159194 lets a crafted pull request run an attacker's pull_request_target workflow with access to repository secrets. Audit and restrict those workflows and limit secret access until a patch ships.",
+              "src": "Patch Briefing",
+              "url": "https://patchbriefing.com/critical/forgejo-cve-2026-159194-pull-request-target-workflow-flaw"
+            },
             {
               "date": "Dec 24, 2026",
               "head": "PaperCut warns of exploited zero-day chain; fix due December 28",
@@ -95,13 +102,6 @@
             },
             {
               "date": "Dec 21, 2026",
-              "head": "AdvancedMD confirms intrusion behind outage hitting 14,000 medical practices",
-              "text": "AdvancedMD found unauthorized activity and took its whole platform offline December 17, including EHR, ePrescribing and claims, for about 65,000 practitioners. It begins a partial restore December 21; every user must reset their password.",
-              "src": "HOL",
-              "url": "https://hol.org/blog/advancedmd-outage-security-concern"
-            },
-            {
-              "date": "Dec 21, 2026",
               "head": "Critical Keycloak flaw suspected in account hijacking attacks",
               "text": "CVE-2026-127227, rated 9.6, lets an attacker with any brokered login, such as Google or Entra ID, take over local Keycloak accounts including realm admins, without password or MFA. Public exploit code exists; update to Keycloak 26.8.3.",
               "src": "Secure.com",
@@ -115,32 +115,32 @@
           "blurb": "",
           "items": [
             {
-              "date": "Dec 16, 2026",
-              "head": "Oracle finishes its gigawatt-scale Abilene AI campus ahead of schedule",
-              "text": "Oracle says the Texas AI data center campus is complete early, helping cloud revenue growth. It reported $22.1 billion in fiscal second-quarter revenue, up 38% from a year earlier, KTXS reports.",
-              "src": "KTXS",
-              "url": "https://ktxs.com/news/texas/oracle-announces-completion-of-gigawatt-scale-ai-data-center-campus-in-abilene"
+              "date": "Dec 21, 2026",
+              "head": "Congress sends AI chip export controls to the President",
+              "text": "The Senate passed the Export Controls Modernization Act unanimously and the House approved it 331–0. It bundles the Chip Security Act, the AI OVERWATCH Act and tougher export-violation penalties.",
+              "src": "The CODEW",
+              "url": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
             },
             {
-              "date": "Dec 11, 2026",
-              "head": "ERCOT: two-thirds of planned Texas data centers have no customer yet",
-              "text": "An audit requested by Gov. Greg Abbott found 286 of 429 data center projects seeking grid connections lack a customer. Eighteen developments, totaling 11 GW of demand, were delayed.",
-              "src": "Insurance Journal (Bloomberg)",
-              "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+              "date": "Dec 21, 2026",
+              "head": "Trane agrees to buy cooling maker Baltimore Aircoil for $6.75 billion",
+              "text": "The deal for the Amsted Industries unit, a big name in data center cooling, is expected to close late in Q2 2027.",
+              "src": "The CODEW",
+              "url": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
             },
             {
-              "date": "Dec 8, 2026",
-              "head": "a16z: US data center capacity will at least double by 2028",
-              "text": "Active and under-construction projects exceed 100 GW, up to 150 GW counting delay-prone sites. More than 300 local bans and moratoriums have held up only three projects totaling 2.3 GW.",
-              "src": "Tom's Hardware",
-              "url": "https://tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included"
+              "date": "Dec 21, 2026",
+              "head": "Blackstone trust buys into 647 MW of AWS data center shells",
+              "text": "Blackstone Digital Infrastructure Trust took a 75% stake in two ventures covering 13 new powered shells in Indiana and Mississippi, leased back to Amazon.",
+              "src": "The CODEW",
+              "url": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
             },
             {
-              "date": "Dec 8, 2026",
-              "head": "China Telecom opens a Hong Kong AI data center planned at over 100 MW",
-              "text": "It is the carrier's first large self-built AI data center outside mainland China, launched alongside new international AI services.",
-              "src": "The Neuron",
-              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+              "date": "Dec 18, 2026",
+              "head": "UK pauses grid connection offers for projects due after 2030",
+              "text": "The pause hits data centres, power plants and housing, and some projects could slip into the 2040s. Phase 1 offers are unaffected.",
+              "src": "techUK",
+              "url": "https://www.techuk.org/insights/policy-views/government-announces-pauses-to-post-2030-grid-connections"
             }
           ]
         }
@@ -275,6 +275,13 @@
           "items": [
             {
               "date": "Dec 11, 2026",
+              "head": "UCI rejects Picnic-PostNL's men's and women's WorldTour licences",
+              "text": "The team called it a shock and plans to go to the Court of Arbitration for Sport. It can still register as a ProTeam; 42 riders were contracted for 2027.",
+              "src": "Cyclingnews",
+              "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/uci-confirms-rejection-of-picnic-postnls-worldtour-licenses/"
+            },
+            {
+              "date": "Dec 11, 2026",
               "head": "UCI lists Jayco-GreenEdge, not Jayco-AlUla, among 2027 WorldTour teams",
               "text": "The team registered as Team Jayco GreenEdge, saying AlUla renewal talks have slowed but continue. Escape Collective had reported last month that AlUla would withdraw.",
               "src": "Cyclingnews",
@@ -286,13 +293,6 @@
               "text": "Visa's logo goes on the chest and left shoulder of the 2027 Rapha kit, apparently replacing Boss. The team reveals its new look and goals on December 11.",
               "src": "Domestique",
               "url": "https://www.domestiquecycling.com/en/news/visa-joins-red-bull-bora-hansgrohe-as-jersey-sponsor-to-drive-new-activation-concepts/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "UCI misses its December 8 date for 2027 team registrations",
-              "text": "Picnic-PostNL and Jayco-AlUla were missing from the list of fully registered teams. A UCI spokesperson said the list should come this week, \"normally, yes.\"",
-              "src": "Cyclingnews",
-              "url": "https://cyclingnews.com/pro-cycling/teams-riders/the-uci-missed-its-promised-date-to-announce-2027-team-registrations-heres-why-that-is-worrying"
             }
           ]
         },
@@ -354,6 +354,13 @@
           "blurb": "Disruptions, routes and rules.",
           "items": [
             {
+              "date": "Dec 22, 2026",
+              "head": "American, Delta and JetBlue waive change fees for Christmas storms",
+              "text": "Delta covers 61 airports and American an East Coast list, for flights on December 23–24. JetBlue customers who booked before December 21 can rebook through December 30 with no fees or fare difference.",
+              "src": "RusTourismNews",
+              "url": "https://www.rustourismnews.com/2026/12/22/american-delta-and-jetblue-issue-christmas-travel-waivers-as-storms-threaten-us-flights/"
+            },
+            {
               "date": "Dec 9, 2026",
               "head": "Japan Airlines plans daily Phoenix–Tokyo Narita flights from September 2027",
               "text": "It would be Arizona's first nonstop link to Japan, flown on a Boeing 787 under JAL's joint venture with American. Exact dates and ticket sales are still unannounced, and the route needs government approval.",
@@ -366,13 +373,6 @@
               "text": "New nonstops include Chicago O'Hare to Kahului, Ontario and Harlingen, Texas, plus Miami to Washington Dulles. Some run only through the holidays, ending in early January.",
               "src": "Simple Flying",
               "url": "https://simpleflying.com/american-airlines-starts-5-new-nonstop-routes-next-week/"
-            },
-            {
-              "date": "Dec 1, 2026",
-              "head": "50 new routes launch in December, from Taipei–Delhi to Vancouver–Sapporo",
-              "text": "Aviation Week highlights EVA Air's Taipei to New Delhi from December 1, WestJet's Calgary to São Paulo, Air Canada's Vancouver to Sapporo, and Korean Air's return to Melbourne.",
-              "src": "Aviation Week",
-              "url": "https://aviationweek.com/air-transport/airports-networks/50-new-routes-launching-december-2026"
             }
           ]
         },
