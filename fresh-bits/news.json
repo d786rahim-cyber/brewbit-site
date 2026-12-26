@@ -1,9 +1,9 @@
 {
-  "updated": "December 25, 2026",
+  "updated": "December 26, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6, a Forgejo flaw is exploited with no fix yet, Congress passes AI chip export controls and the UK pauses post-2030 grid offers."
+      "text": "Blackboard takes its LMS offline worldwide over a security incident, as a Forgejo flaw is exploited with no fix and PaperCut, Ivanti and ServiceNow stories continue; Anthropic ships Claude Opus 5.6 and Sonnet 5.6."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 26, 2026",
+              "head": "Blackboard takes its LMS offline worldwide over a security incident",
+              "text": "Blackboard pulled its SaaS learning platform offline on December 26 as a precaution while investigating a security incident. Universities including KU Leuven and Antwerp lost access. No cause, attacker or restoration time has been given.",
+              "src": "HOL",
+              "url": "https://hol.org/blog/blackboard-lms-offline-security-incident"
+            },
+            {
               "date": "Dec 24, 2026",
               "head": "Forgejo flaw exploited in the wild with no fix yet (CVSS 9.9)",
               "text": "CVE-2026-159194 lets a crafted pull request run an attacker's pull_request_target workflow with access to repository secrets. Audit and restrict those workflows and limit secret access until a patch ships.",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-143945, rated 9.8, is a use-after-free in V8's JSON.parse that remote, unauthenticated attackers could trigger in Node.js 26 before 26.15.1. Node's team reproduced code execution; no attacks are confirmed. Google Cloud warned users December 21.",
               "src": "Cybersecurity News",
               "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"
-            },
-            {
-              "date": "Dec 21, 2026",
-              "head": "Critical Keycloak flaw suspected in account hijacking attacks",
-              "text": "CVE-2026-127227, rated 9.6, lets an attacker with any brokered login, such as Google or Entra ID, take over local Keycloak accounts including realm admins, without password or MFA. Public exploit code exists; update to Keycloak 26.8.3.",
-              "src": "Secure.com",
-              "url": "https://www.secure.com/news/keycloak-vulnerability-cve-2026-127227"
             }
           ]
         },
