@@ -3,7 +3,7 @@
   "themes": [
     {
       "desk": "Technology",
-      "text": "Blackboard takes its LMS offline worldwide over a security incident, as a Forgejo flaw is exploited with no fix and PaperCut, Ivanti and ServiceNow stories continue; Anthropic ships Claude Opus 5.6 and Sonnet 5.6."
+      "text": "PointClickCare and Blackboard take their platforms offline over security incidents, as a Forgejo flaw is exploited with no fix and PaperCut, Ivanti and ServiceNow stories continue."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Dec 26, 2026",
+              "head": "PointClickCare takes senior care EHR offline after suspicious activity",
+              "text": "PointClickCare pulled its Senior Care EHR offline on December 25 after detecting suspicious activity, telling facilities to switch to downtime procedures and prepare for an extended interruption. Its network spans about 27,000 facilities; no cyberattack is confirmed yet.",
+              "src": "TMCnet",
+              "url": "https://insight.tmcnet.com/insight/nursing-home-ehr-outage-at-pointclickcare-exceeds-26-hours-3c863d"
+            },
+            {
+              "date": "Dec 26, 2026",
               "head": "Blackboard takes its LMS offline worldwide over a security incident",
               "text": "Blackboard pulled its SaaS learning platform offline on December 26 as a precaution while investigating a security incident. Universities including KU Leuven and Antwerp lost access. No cause, attacker or restoration time has been given.",
               "src": "HOL",
@@ -99,13 +106,6 @@
               "text": "CISA added CVE-2026-138442, a 9.3-rated sandbox escape letting unauthenticated attackers run code, to its exploited list and gave agencies until December 25. ServiceNow saw limited exploitation; self-hosted customers should update promptly.",
               "src": "SecurityWeek",
               "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
-            },
-            {
-              "date": "Dec 22, 2026",
-              "head": "Critical Node.js 26 flaw lets malformed JSON crash apps or run code",
-              "text": "CVE-2026-143945, rated 9.8, is a use-after-free in V8's JSON.parse that remote, unauthenticated attackers could trigger in Node.js 26 before 26.15.1. Node's team reproduced code execution; no attacks are confirmed. Google Cloud warned users December 21.",
-              "src": "Cybersecurity News",
-              "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/"
             }
           ]
         },
