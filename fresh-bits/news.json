@@ -1,9 +1,9 @@
 {
-  "updated": "December 26, 2026",
+  "updated": "December 27, 2026",
   "themes": [
     {
       "desk": "Technology",
-      "text": "PointClickCare and Blackboard take their platforms offline over security incidents, as a Forgejo flaw is exploited with no fix and PaperCut, Ivanti and ServiceNow stories continue."
+      "text": "HaloPSA pulls hosted instances offline after a public exploit, as PointClickCare and Blackboard outages continue and Forgejo, PaperCut and Ivanti stories remain open."
     },
     {
       "desk": "Coffee",
@@ -66,6 +66,13 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 27, 2026",
+              "head": "HaloPSA pulls hosted instances offline after public Halo2Shell exploit",
+              "text": "A public exploit chain, rated 9.8 by its researcher, lets unauthenticated attackers reach code execution on HaloPSA servers, an MSP ticketing tool. Halo took hosted instances offline and is shipping fixes; on-prem customers should go offline or block the affected endpoints.",
+              "src": "ForeThreat",
+              "url": "https://forethreat.com/news/halopsa-halo2shell-unauthenticated-rce-dec-2026/"
+            },
+            {
               "date": "Dec 26, 2026",
               "head": "PointClickCare takes senior care EHR offline after suspicious activity",
               "text": "PointClickCare pulled its Senior Care EHR offline on December 25 after detecting suspicious activity, telling facilities to switch to downtime procedures and prepare for an extended interruption. Its network spans about 27,000 facilities; no cyberattack is confirmed yet.",
@@ -99,13 +106,6 @@
               "text": "Ivanti pulled its cloud help-desk platform offline on December 20 after attackers, apparently using AI penetration-testing tools, harvested credentials later used in some customer environments. No zero-day was involved; Ivanti urges customers to rotate listed credentials immediately.",
               "src": "Neowin",
               "url": "https://www.neowin.net/news/ivanti-takes-itsm-cloud-platform-offline-after-ai-powered-cybersecurity-incident/"
-            },
-            {
-              "date": "Dec 23, 2026",
-              "head": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
-              "text": "CISA added CVE-2026-138442, a 9.3-rated sandbox escape letting unauthenticated attackers run code, to its exploited list and gave agencies until December 25. ServiceNow saw limited exploitation; self-hosted customers should update promptly.",
-              "src": "SecurityWeek",
-              "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
             }
           ]
         },
