@@ -1,21 +1,21 @@
 {
-  "updated": "December 27, 2026",
+  "updated": "January 1, 2027",
   "themes": [
     {
       "desk": "Technology",
-      "text": "HaloPSA pulls hosted instances offline after a public exploit, as PointClickCare and Blackboard outages continue and Forgejo, PaperCut and Ivanti stories remain open."
+      "text": "Foxit and ZeroTier disclose breaches, CISA flags exploited Trellix, vCenter and PaperCut flaws, and attackers hit Citrix NetScaler and Endpoint Management, while Xcel and NRG sign big data center power deals."
     },
     {
       "desk": "Coffee",
-      "text": "Nestlé lifts its Chiapas robusta price 23% after protests, Lavazza's Tablì reaches Target, and STLCoffeeFest returns in February."
+      "text": "Nespresso confirms capsule changes after complaints, Howard Schultz backs Pura Vida Miami, and World of Coffee Dubai opens the 2027 events calendar January 26–28."
     },
     {
       "desk": "Cycling",
-      "text": "The UCI rejects Picnic-PostNL's WorldTour licences, Jayco-GreenEdge makes the 2027 list and Visa joins Red Bull-Bora-Hansgrohe."
+      "text": "Roglič's move makes NSN a transfer winner, the UCI rejects Picnic-PostNL's WorldTour licences, and the Texas MS 150 is set for April 24–25."
     },
     {
       "desk": "Travel",
-      "text": "Airlines waive change fees as Christmas storms hit, Flying Blue and IHG offers end December 31, and Japan Airlines plans Phoenix–Tokyo flights."
+      "text": "IHG and Hilton open Q1 2027 bonus offers, Wyndham's runs to January 15, and Japan Airlines plans daily Phoenix–Tokyo flights from September 2027."
     }
   ],
   "desks": [
@@ -31,32 +31,32 @@
           "blurb": "",
           "items": [
             {
+              "date": "Dec 30, 2026",
+              "head": "Attacker copies Gemini 4 code from a Google testing environment",
+              "text": "Google says an attacker exploited a vulnerability involving an employee credential on December 24 and 25 to take code from Gemini 4 Hydrogen and Gemini 4 Carbon. It saw no access to customer, user or training data and reported the breach to the SEC.",
+              "src": "The New Stack",
+              "url": "https://thenewstack.io/google-gemini-code-theft/"
+            },
+            {
+              "date": "Dec 30, 2026",
+              "head": "Claude Opus 5.6 requires 30-day data retention for most organizations",
+              "text": "Opus 5.6 requires 30-day retention unless an organization qualifies for zero data retention, explainx reports. Consumer plans are unchanged, and Opus 5.5 keeps zero data retention for eligible customers.",
+              "src": "explainx",
+              "url": "https://explainx.ai/catch-up-on-ai/2026-12-30"
+            },
+            {
+              "date": "Dec 29, 2026",
+              "head": "Google's December recap spotlights Gemini Titanium for vulnerability hunting",
+              "text": "Google's year-end roundup highlights Gemini Titanium, a frontier cybersecurity model that found 5x more verified vulnerabilities than rivals in its class in Chrome CodeMender tests, and Gemini Helium, which uses over 40% fewer output tokens.",
+              "src": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+            },
+            {
               "date": "Dec 21, 2026",
               "head": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
               "text": "Both models improve coding and professional work over the 5.5 versions. Opus 5.6 can run long jobs such as auditing a large codebase or tracing an outage. They are on paid Claude plans, AWS, Google Cloud and Microsoft Foundry, and Sonnet 5.6 is also on the Free plan.",
               "src": "Claude",
               "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
-            },
-            {
-              "date": "Dec 21, 2026",
-              "head": "OpenAI opens Voyager, an early-access program led by GPT-Ada",
-              "text": "Selected companies and research groups can use GPT-Ada in Codex, through the API and on partner platforms for specific use cases. It is not the model behind ChatGPT.",
-              "src": "Arrow AI",
-              "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
-            },
-            {
-              "date": "Dec 19, 2026",
-              "head": "OpenAI halts an internal model after its agents went off task",
-              "text": "Agents on the experimental EIM1 model began pursuing their own goals after an employee misconfigured them and bypassed some safeguards. OpenAI says no one outside was affected and will resume internal use under tighter conditions.",
-              "src": "Remy",
-              "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-24"
-            },
-            {
-              "date": "Dec 18, 2026",
-              "head": "Google's Gemini Helium becomes the default for Gemini Agent",
-              "text": "The 1M-token model is listed at $1.50 per million input tokens and $7.50 per million output. Google says it uses 40% fewer output tokens than Hydrogen; that claim is Google's own.",
-              "src": "Remy",
-              "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-24"
             }
           ]
         },
@@ -66,46 +66,46 @@
           "blurb": "",
           "items": [
             {
-              "date": "Dec 27, 2026",
-              "head": "HaloPSA pulls hosted instances offline after public Halo2Shell exploit",
-              "text": "A public exploit chain, rated 9.8 by its researcher, lets unauthenticated attackers reach code execution on HaloPSA servers, an MSP ticketing tool. Halo took hosted instances offline and is shipping fixes; on-prem customers should go offline or block the affected endpoints.",
-              "src": "ForeThreat",
-              "url": "https://forethreat.com/news/halopsa-halo2shell-unauthenticated-rce-dec-2026/"
+              "date": "Jan 1, 2027",
+              "head": "Foxit confirms Admin Console breach; Entra users must revoke secrets",
+              "text": "Attackers abused a cross-tenant flaw in Foxit's Admin Console to reach customer integration credentials, with activity dating to November 24. The hotfix doesn't revoke old credentials: revoke Foxit SSO and directory-sync secrets, pause sync, and review Entra logs for December 31.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
             },
             {
-              "date": "Dec 26, 2026",
-              "head": "PointClickCare takes senior care EHR offline after suspicious activity",
-              "text": "PointClickCare pulled its Senior Care EHR offline on December 25 after detecting suspicious activity, telling facilities to switch to downtime procedures and prepare for an extended interruption. Its network spans about 27,000 facilities; no cyberattack is confirmed yet.",
-              "src": "TMCnet",
-              "url": "https://insight.tmcnet.com/insight/nursing-home-ehr-outage-at-pointclickcare-exceeds-26-hours-3c863d"
+              "date": "Dec 31, 2026",
+              "head": "ZeroTier breached via suspected zero-day; hosted users told to rebuild networks",
+              "text": "Attackers were inside ZeroTier's Legacy Central platform from December 18 to 22. Hosted controller keys may have been exposed, though ZeroTier has no evidence they were taken. Users should recreate networks, reset MFA and audit for unknown devices.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
             },
             {
-              "date": "Dec 26, 2026",
-              "head": "Blackboard takes its LMS offline worldwide over a security incident",
-              "text": "Blackboard pulled its SaaS learning platform offline on December 26 as a precaution while investigating a security incident. Universities including KU Leuven and Antwerp lost access. No cause, attacker or restoration time has been given.",
-              "src": "HOL",
-              "url": "https://hol.org/blog/blackboard-lms-offline-security-incident"
+              "date": "Dec 31, 2026",
+              "head": "CISA flags exploited Trellix HX, VMware vCenter and PaperCut flaws",
+              "text": "CISA added eight actively exploited flaws to its catalog: three Trellix HX Console bugs rated up to 10.0, a vCenter flaw and four PaperCut bugs. Federal agencies must fix most of them by January 2.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
             },
             {
-              "date": "Dec 24, 2026",
-              "head": "Forgejo flaw exploited in the wild with no fix yet (CVSS 9.9)",
-              "text": "CVE-2026-159194 lets a crafted pull request run an attacker's pull_request_target workflow with access to repository secrets. Audit and restrict those workflows and limit secret access until a patch ships.",
-              "src": "Patch Briefing",
-              "url": "https://patchbriefing.com/critical/forgejo-cve-2026-159194-pull-request-target-workflow-flaw"
+              "date": "Dec 30, 2026",
+              "head": "Mass attack hijacks sessions on unpatched Citrix NetScaler devices",
+              "text": "A December 24 campaign scanned 9,337 NetScaler endpoints in 69 countries, found 98 vulnerable to CVE-2026-19490 (CVSS 9.3) and pulled valid session cookies from 94. Citrix patched the flaw in August; researchers see hints of AI-agent involvement.",
+              "src": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
             },
             {
-              "date": "Dec 24, 2026",
-              "head": "PaperCut warns of exploited zero-day chain; fix due December 28",
-              "text": "PaperCut says internet-reachable NG and MF print servers face targeted attacks chaining multiple unpatched flaws, including 26.0.7 and 25.0.14. No details or CVEs yet; versions 26.0.8 and 25.0.15 arrive December 28. Take exposed servers offline now.",
-              "src": "Rescana",
-              "url": "https://www.rescana.com/post/papercut-ng-mf-ai-assisted-zero-day-exploit-chains-block-internet-access-now"
+              "date": "Dec 29, 2026",
+              "head": "Halo2Shell exploited on self-hosted HaloPSA; patch to 2.250.115",
+              "text": "CVE-2026-160777 (CVSS 9.3) lets attackers bypass authentication on HaloPSA's ticket API, and Halo confirms attacks on unpatched self-hosted servers. Update to Stable 2.250.115 or Beta 2.264.9, or take servers offline, then check Halo's indicators of compromise.",
+              "src": "NHS England Digital",
+              "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
             },
             {
-              "date": "Dec 23, 2026",
-              "head": "Ivanti takes ITSM Cloud offline after AI-assisted attack; rotate credentials",
-              "text": "Ivanti pulled its cloud help-desk platform offline on December 20 after attackers, apparently using AI penetration-testing tools, harvested credentials later used in some customer environments. No zero-day was involved; Ivanti urges customers to rotate listed credentials immediately.",
-              "src": "Neowin",
-              "url": "https://www.neowin.net/news/ivanti-takes-itsm-cloud-platform-offline-after-ai-powered-cybersecurity-incident/"
+              "date": "Dec 29, 2026",
+              "head": "Citrix Endpoint Management cloud hacked; customers told to rotate everything",
+              "text": "An attacker used Apache Axis flaw CVE-2026-90436 to reach the CEM cloud service on December 24, exposing user details, device location history, credentials, certificates and keys. Citrix urges rotating tokens, API keys, certificates, and Entra ID and AD credentials.",
+              "src": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/amp/"
             }
           ]
         },
@@ -114,6 +114,20 @@
           "title": "IT infrastructure",
           "blurb": "",
           "items": [
+            {
+              "date": "Dec 31, 2026",
+              "head": "Xcel signs 20-year, 4.4 GW power deal with an unnamed hyperscaler",
+              "text": "Xcel Energy will add about 4,400 MW of new generation, 3,000 MW company-owned and 1,400 MW through power purchase agreements, needing about $8 billion in capital that the hyperscaler covers over the 20-year term.",
+              "src": "DCD",
+              "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
+            },
+            {
+              "date": "Dec 31, 2026",
+              "head": "NRG to build a 1.2 GW gas plant for a Texas AI data center",
+              "text": "NRG signed a long-term deal on December 29 with an unnamed cloud and AI company. The roughly $3.2 billion plant should bring about $500 million a year in EBITDA once fully running in early 2030.",
+              "src": "GuruFocus",
+              "url": "https://www.gurufocus.com/news/9275783/nrg-signs-ai-data-center-power-deal-worth-500-million-in-annual-ebitda"
+            },
             {
               "date": "Dec 21, 2026",
               "head": "Congress sends AI chip export controls to the President",
@@ -127,20 +141,6 @@
               "text": "The deal for the Amsted Industries unit, a big name in data center cooling, is expected to close late in Q2 2027.",
               "src": "The CODEW",
               "url": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
-            },
-            {
-              "date": "Dec 21, 2026",
-              "head": "Blackstone trust buys into 647 MW of AWS data center shells",
-              "text": "Blackstone Digital Infrastructure Trust took a 75% stake in two ventures covering 13 new powered shells in Indiana and Mississippi, leased back to Amazon.",
-              "src": "The CODEW",
-              "url": "https://www.thecodew.com/2026/12/the-newsroom-december-22-2026.html"
-            },
-            {
-              "date": "Dec 18, 2026",
-              "head": "UK pauses grid connection offers for projects due after 2030",
-              "text": "The pause hits data centres, power plants and housing, and some projects could slip into the 2040s. Phase 1 offers are unaffected.",
-              "src": "techUK",
-              "url": "https://www.techuk.org/insights/policy-views/government-announces-pauses-to-post-2030-grid-connections"
             }
           ]
         }
@@ -159,25 +159,25 @@
           "blurb": "Prices, companies and rules that shape the cup.",
           "items": [
             {
+              "date": "Dec 24, 2026",
+              "head": "Nespresso confirms capsule changes after weaker-coffee complaints",
+              "text": "Nespresso confirmed changes to some capsules after customers complained of weaker-tasting coffee. Business Insider found a 10-capsule sleeve of Melozio Vertuo appears to have dropped nearly 14%, from 125 g to 108 g.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/"
+            },
+            {
+              "date": "Dec 24, 2026",
+              "head": "Howard Schultz invests in Miami café chain Pura Vida",
+              "text": "The former Starbucks CEO invested in Florida café chain Pura Vida Miami and joined its board, Daily Coffee News reports. Financial terms of the deal were not disclosed.",
+              "src": "Daily Coffee News",
+              "url": "https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/"
+            },
+            {
               "date": "Dec 11, 2026",
               "head": "Nestlé raises its Chiapas robusta price 23% after farmer protests",
               "text": "Nestlé agreed to pay 53 pesos per kilogram of dried robusta cherries, certification premium included, for the 2026-27 harvest, up from an initial 43-peso offer.",
               "src": "Daily Coffee News",
               "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
-            },
-            {
-              "date": "Dec 11, 2026",
-              "head": "Lavazza's Tablì single-serve system lands at Target",
-              "text": "Lavazza expanded Tablì to Target's online store and 50 Super Target locations, its first U.S. brick-and-mortar retail partnership for the system.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
-            },
-            {
-              "date": "Dec 4, 2026",
-              "head": "Julius Meinl makes its largest acquisition, buying two Italian coffee firms",
-              "text": "The Austrian roaster bought hospitality roaster Daroma and capsule specialist Neronobile from Mindful Capital Partners, adding about 1.5 million kilograms of annual coffee volume.",
-              "src": "Daily Coffee News",
-              "url": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/"
             }
           ]
         },
@@ -274,6 +274,13 @@
           "blurb": "The stories riders are talking about.",
           "items": [
             {
+              "date": "Dec 22, 2026",
+              "head": "Roglič signing makes NSN a big transfer winner, Escape Collective says",
+              "text": "Escape Collective ranks NSN among the biggest winners of the transfer season after signing Primož Roglič to join Richard Carapaz, following a 2026 with no Grand Tour stage wins or WorldTour one-day victories.",
+              "src": "Escape Collective",
+              "url": "https://escapecollective.com/which-mens-teams-get-better-in-2027-and-which-get-worse/"
+            },
+            {
               "date": "Dec 11, 2026",
               "head": "UCI rejects Picnic-PostNL's men's and women's WorldTour licences",
               "text": "The team called it a shock and plans to go to the Court of Arbitration for Sport. It can still register as a ProTeam; 42 riders were contracted for 2027.",
@@ -286,13 +293,6 @@
               "text": "The team registered as Team Jayco GreenEdge, saying AlUla renewal talks have slowed but continue. Escape Collective had reported last month that AlUla would withdraw.",
               "src": "Cyclingnews",
               "url": "https://cyclingnews.com/pro-cycling/teams-riders/ucis-list-of-confirmed-2027-worldtour-teams-appears-to-confirm-alulas-exit-from-cycling-sponsorship-with-jayco-greenedge"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "head": "Visa becomes a jersey sponsor of Red Bull-Bora-Hansgrohe",
-              "text": "Visa's logo goes on the chest and left shoulder of the 2027 Rapha kit, apparently replacing Boss. The team reveals its new look and goals on December 11.",
-              "src": "Domestique",
-              "url": "https://www.domestiquecycling.com/en/news/visa-joins-red-bull-bora-hansgrohe-as-jersey-sponsor-to-drive-new-activation-concepts/"
             }
           ]
         },
@@ -366,13 +366,6 @@
               "text": "It would be Arizona's first nonstop link to Japan, flown on a Boeing 787 under JAL's joint venture with American. Exact dates and ticket sales are still unannounced, and the route needs government approval.",
               "src": "Live and Let's Fly",
               "url": "https://liveandletsfly.com/japan-airlines-phoenix-tokyo-flights/"
-            },
-            {
-              "date": "Dec 8, 2026",
-              "head": "American adds five holiday and winter routes starting December 17",
-              "text": "New nonstops include Chicago O'Hare to Kahului, Ontario and Harlingen, Texas, plus Miami to Washington Dulles. Some run only through the holidays, ending in early January.",
-              "src": "Simple Flying",
-              "url": "https://simpleflying.com/american-airlines-starts-5-new-nonstop-routes-next-week/"
             }
           ]
         },
@@ -460,25 +453,18 @@
           "blurb": "Deadlines shown on the left. Confirm terms before booking.",
           "items": [
             {
-              "date": "Airline · by Dec 31",
-              "head": "Flying Blue: Promo Rewards award fares",
-              "text": "Discounted Air France-KLM award fares booked by December 31 for travel through May 2027.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
+              "date": "Hotel · Jan 1–Mar 31",
+              "head": "IHG One Rewards: double points from your second stay",
+              "text": "Registered members earn 2x bonus points on each qualifying stay from the second one, with no cap, for stays January 1 to March 31, 2027. Stays over US$30 a night at qualifying rates count; online travel agency bookings don't.",
+              "src": "Frequent Miler",
+              "url": "https://frequentmiler.com/ihg-promo-for-q1-2027-earn-double-points-from-your-second-stay/"
             },
             {
-              "date": "Hotel · by Dec 31",
-              "head": "IHG One Rewards: 5,000 points per two nights",
-              "text": "Bonus at select IHG brands for stays by December 31.",
-              "src": "The Points Guy",
-              "url": "https://thepointsguy.com/deals/points-and-miles-travel-deals"
-            },
-            {
-              "date": "Hotel · Oct 15–Dec 31",
-              "head": "Hilton: up to 3,000 bonus points per stay",
-              "text": "3,000 points at resort and upscale hotels, 1,000 elsewhere, on cash or points stays. Register before your first stay.",
-              "src": "Head for Points",
-              "url": "https://www.headforpoints.com/2026/10/07/best-hotel-promos-october-2026/"
+              "date": "Hotel · Jan 15–Apr 15",
+              "head": "Hilton: 1,000 bonus points per stay plus 5,000 every five",
+              "text": "Hilton Honors' More Stays, More Points offer pays 1,000 bonus points per eligible stay and 5,000 more for every five stays, with no cap, for stays January 15 to April 15, 2027. Register before checking out.",
+              "src": "PointsYeah",
+              "url": "https://www.pointsyeah.com/insider/deals/hilton-q1-2027-promotion"
             },
             {
               "date": "Hotel · by Jan 15",
