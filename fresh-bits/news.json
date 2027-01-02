@@ -1,9 +1,9 @@
 {
-  "updated": "January 1, 2027",
+  "updated": "January 2, 2027",
   "themes": [
     {
       "desk": "Technology",
-      "text": "Foxit and ZeroTier disclose breaches, CISA flags exploited Trellix, vCenter and PaperCut flaws, and attackers hit Citrix NetScaler and Endpoint Management, while Xcel and NRG sign big data center power deals."
+      "text": "Signed Nuclei templates ship credential stealers, Foxit and ZeroTier disclose breaches, CISA flags exploited Trellix, vCenter and PaperCut flaws, and attackers hit Citrix NetScaler, while Xcel and NRG sign big data center power deals."
     },
     {
       "desk": "Coffee",
@@ -67,6 +67,13 @@
           "items": [
             {
               "date": "Jan 1, 2027",
+              "head": "Signed Nuclei templates shipped credential stealers in supply chain attack",
+              "text": "A CI flaw let a token leak and 83 probe templates get signed; seven in release v10.5.6 stole hosts' environment variables and cloud tokens, Secure reports. Check for v10.5.6, rotate CI secrets and pin GitHub Actions to commits.",
+              "src": "Secure",
+              "url": "https://www.secure.com/news/nuclei-templates-supply-chain-attack"
+            },
+            {
+              "date": "Jan 1, 2027",
               "head": "Foxit confirms Admin Console breach; Entra users must revoke secrets",
               "text": "Attackers abused a cross-tenant flaw in Foxit's Admin Console to reach customer integration credentials, with activity dating to November 24. The hotfix doesn't revoke old credentials: revoke Foxit SSO and directory-sync secrets, pause sync, and review Entra logs for December 31.",
               "src": "The Hacker News",
@@ -99,13 +106,6 @@
               "text": "CVE-2026-160777 (CVSS 9.3) lets attackers bypass authentication on HaloPSA's ticket API, and Halo confirms attacks on unpatched self-hosted servers. Update to Stable 2.250.115 or Beta 2.264.9, or take servers offline, then check Halo's indicators of compromise.",
               "src": "NHS England Digital",
               "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
-            },
-            {
-              "date": "Dec 29, 2026",
-              "head": "Citrix Endpoint Management cloud hacked; customers told to rotate everything",
-              "text": "An attacker used Apache Axis flaw CVE-2026-90436 to reach the CEM cloud service on December 24, exposing user details, device location history, credentials, certificates and keys. Citrix urges rotating tokens, API keys, certificates, and Entra ID and AD credentials.",
-              "src": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/amp/"
             }
           ]
         },
